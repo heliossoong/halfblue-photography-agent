@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 600 400" role="img">
+<title>构图示意 · 树下远景</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#82b6cd"/><stop offset=".62" stop-color="#fff1cd"/></linearGradient>
+<linearGradient id="hill" x2=".14" y2="1"><stop stop-color="#9db570"/><stop offset="1" stop-color="#245650"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fffeda"/><stop offset="1" stop-color="#ffda8a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#sky)"/>
+<circle cx="488" cy="142" r="157" fill="url(#glow)"/><circle cx="488" cy="142" r="31" fill="#fffbe0"/>
+<path d="M0 204Q124 138 230 199T600 181V400H0" fill="#638b7f"/>
+<path d="M0 212Q180 236 318 200T600 207V400H0" fill="url(#hill)"/>
+<path d="M0 261Q210 210 421 272T600 262V400H0" fill="#182f38" opacity=".15"/><path d="M73 303L120 154 76 45 138 125 215 60 150 156 113 300" fill="#39494a"/><path d="M0 0H404Q400 78 292 63Q248 128 113 97Q84 151 0 165" fill="#28574e"/><path d="M92 301L271 362 480 361 132 292" fill="#223f40" opacity=".32"/><g transform="translate(237 201) scale(0.52)">
+ <path d="M-25 82Q-42 -5 0 0Q37 -6 28 72Z" fill="#32384a"/>
+ <path d="M-14 18Q6 23 13 6L20 17 20 21 27 28 21 29 22 33 20 34 21 39Q22 45 10 43L12 56H-7V40Q-16 33 -14 18" fill="#da956a"/>
+ <path d="M-15 122L-16 207M12 122L22 199" stroke="#da956a" stroke-width="12" stroke-linecap="round"/>
+ <path d="M-16 49Q-33 55 -26 90L-54 165Q1 182 53 165L22 91Q37 48 10 48Z" fill="#fff6e1"/>
+ <path d="M-17 69L-13 97 23 111M17 66L29 93 24 110" fill="none" stroke="#da956a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M-9 49Q-29 46 -34 74L-11 86 5 58M10 48L21 80 36 69Q27 45 10 48" fill="#fff6e1"/>
+ 
+ </g><rect x="20" y="20" width="190" height="37" rx="18" fill="#182b41" opacity=".84"/><text x="115" y="45" font-size="19" font-family="sans-serif" text-anchor="middle" fill="white">示意图 · 树下远景</text></svg>

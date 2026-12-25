@@ -1,0 +1,39 @@
+.hb-shoot-dates { color: var(--photo-ink, #17243a); font: inherit; }
+.hb-date-label { display: block; color: var(--photo-muted, #506079); font-size: .875rem; margin-bottom: 4px; }
+.hb-shoot-dates summary { display: block; list-style: none; cursor: pointer; position: relative; border: 1px solid #d1d1d1; border-radius: 9px; padding: 8px 28px 8px 10px; min-height: 38px; font-size: .875rem; line-height: 20px; overflow-wrap: anywhere; }
+.hb-shoot-dates summary::-webkit-details-marker { display: none; }
+.hb-shoot-dates summary::after { content: ""; position: absolute; top: 14px; right: 13px; width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+.hb-shoot-dates[open] summary::after { top: 17px; transform: rotate(225deg); }
+.hb-shoot-dates summary[aria-disabled="true"] { color: #747b84; cursor: default; }
+.hb-shoot-dates :is(summary, button):focus-visible { outline: 2px solid var(--photo-theme, #2468b0); outline-offset: -2px; }
+.hb-calendar { margin: 6px 0 0; }
+.hb-calendar-heading { display: flex; justify-content: space-between; align-items: center; }
+.hb-calendar-heading strong { font-size: .94rem; }
+.hb-calendar button { appearance: none; border: 0; border-radius: 8px; color: inherit; background: transparent; font: inherit; line-height: 1; cursor: pointer; padding: 0; }
+.hb-calendar-heading button { min-width: 36px; height: 30px; font-size: 24px; }
+.hb-calendar-week, .hb-calendar-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; }
+.hb-calendar-week { font-size: .75rem; color: #68717e; margin: 4px 0; }
+.hb-calendar-days button { display: grid; place-items: center; height: 34px; font-size: .875rem; font-variant-numeric: tabular-nums; }
+.hb-calendar-days button[aria-current="date"] > span { text-decoration: underline; text-underline-offset: 4px; }
+.hb-calendar button:disabled { color: #a2a7ae; cursor: default; }
+.hb-calendar-heading button:enabled:hover { background: #e9eef5; }
+.hb-calendar-days button > span {
+  display: grid;
+  place-items: center;
+  width: min(30px, 100%);
+  aspect-ratio: 1;
+  border-radius: 8px;
+}
+.hb-calendar-days button[aria-pressed="false"]:enabled:hover > span {
+  background: var(--photo-theme-soft, #eaf1ff);
+}
+.hb-calendar-days button[aria-pressed="true"] > span {
+  background: var(--photo-theme, #2468b0);
+  color: white;
+}
+.hb-calendar-days button[aria-pressed="true"]:focus-visible { outline: none; }
+.hb-calendar-days button[aria-pressed="true"]:focus-visible > span {
+  outline: 2px solid var(--photo-ink, #17243a);
+  outline-offset: 1px;
+}
+[data-testid="stPopoverBody"]:has(.hb-shoot-dates[open]) { max-height: calc(100dvh - 40px); overflow-y: auto; }

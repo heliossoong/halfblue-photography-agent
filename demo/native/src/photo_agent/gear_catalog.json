@@ -1,0 +1,4971 @@
+[
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone Duo",
+    "aliases": [
+      "iPhone Duo",
+      "苹果 iPhone Duo",
+      "苹果 Duo",
+      "Apple Duo"
+    ],
+    "source": "Apple · iPhone Duo 技术规格",
+    "url": "https://www.apple.com.cn/iphone-duo/specs/",
+    "series": "iPhone Duo",
+    "generation": 1,
+    "specs": {
+      "可用镜头": "4800 万像素融合式主摄、4800 万像素融合式超广角",
+      "焦段": "等效 13 mm（超广角）、26 mm（主摄）；52 mm 为主摄裁切",
+      "镜头光圈": "主摄 f/1.6；超广角 f/2.2",
+      "照片格式": "HEIF、JPEG",
+      "拍摄模式": "自动模式（原生相机）",
+      "拍摄功能": "Duo 双屏预览、智能拍摄、追踪对焦、夜景、人像、微距；主摄传感器位移防抖",
+      "视频": "主摄最高 4K 杜比视界 120 fps；同步双拍最高 4K 30 fps",
+      "操作能力": "原生相机支持曝光补偿、手动控制焦点及锁定拍摄镜头，依拍摄模式而定"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机工具使用指南",
+        "url": "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/27/ios/27"
+      },
+      "操作能力": {
+        "source": "Apple · iPhone 相机工具使用指南",
+        "url": "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/27/ios/27"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone Air",
+    "aliases": [
+      "iPhone Air",
+      "苹果 iPhone Air",
+      "苹果 Air"
+    ],
+    "source": "Apple · iPhone Air 技术规格",
+    "url": "https://www.apple.com.cn/iphone-air/specs/",
+    "series": "iPhone Air",
+    "generation": 1,
+    "specs": {
+      "可用镜头": "4800 万像素融合式主摄",
+      "焦段": "主摄等效 26 mm；52 mm 为主摄裁切",
+      "镜头光圈": "主摄 f/1.6",
+      "照片格式": "HEIF、JPEG",
+      "拍摄模式": "自动模式（原生相机）",
+      "拍摄功能": "夜景、人像、实况照片；主摄传感器位移防抖",
+      "视频": "最高 4K 杜比视界 60 fps；运动模式最高 2.8K 60 fps"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机工具使用指南",
+        "url": "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/27/ios/27"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone 17",
+    "aliases": [
+      "iPhone 17",
+      "苹果 17",
+      "苹果 iPhone 17"
+    ],
+    "source": "Apple · iPhone 17 技术规格",
+    "url": "https://www.apple.com.cn/iphone-17/specs/",
+    "series": "iPhone",
+    "generation": 17,
+    "specs": {
+      "可用镜头": "4800 万像素融合式主摄、4800 万像素融合式超广角",
+      "焦段": "等效 13 mm（超广角）、26 mm（主摄）；52 mm 为主摄裁切",
+      "镜头光圈": "主摄 f/1.6；超广角 f/2.2",
+      "照片格式": "HEIF、JPEG",
+      "拍摄模式": "自动模式（原生相机）",
+      "拍摄功能": "夜景、人像、微距、空间照片；主摄传感器位移防抖",
+      "视频": "最高 4K 杜比视界 60 fps；运动模式最高 2.8K 60 fps"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机工具使用指南",
+        "url": "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/27/ios/27"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone 16 Plus",
+    "aliases": [
+      "iPhone 16 Plus",
+      "苹果 16 Plus",
+      "苹果 iPhone 16 Plus"
+    ],
+    "source": "Apple · iPhone 16 Plus 技术规格",
+    "url": "https://support.apple.com/zh-cn/121030",
+    "series": "iPhone",
+    "generation": 16,
+    "specs": {
+      "可用镜头": "4800 万像素融合式主摄、1200 万像素超广角",
+      "焦段": "等效 13 mm（超广角）、26 mm（主摄）；52 mm 为主摄裁切",
+      "镜头光圈": "主摄 f/1.6；超广角 f/2.2",
+      "照片格式": "HEIF、JPEG",
+      "拍摄模式": "自动模式（原生相机）",
+      "拍摄功能": "夜景、人像、微距和实况照片；主摄传感器位移防抖",
+      "视频": "最高 4K 杜比视界 60 fps；电影效果模式最高 4K 30 fps"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机工具使用指南",
+        "url": "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/27/ios/27"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone 17e",
+    "aliases": [
+      "iPhone 17e",
+      "苹果 17e",
+      "苹果 iPhone 17e"
+    ],
+    "source": "Apple · iPhone 17e 技术规格",
+    "url": "https://www.apple.com.cn/iphone-17e/specs/",
+    "series": "iPhone e",
+    "generation": 17,
+    "specs": {
+      "可用镜头": "4800 万像素融合式主摄",
+      "焦段": "主摄等效 26 mm；52 mm 为主摄裁切",
+      "镜头光圈": "主摄 f/1.6",
+      "照片格式": "HEIF、JPEG",
+      "拍摄模式": "自动模式（原生相机）",
+      "拍摄功能": "夜景、人像、实况照片；主摄光学防抖",
+      "视频": "最高 4K 杜比视界 60 fps；1080p 慢动作最高 240 fps"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机工具使用指南",
+        "url": "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/27/ios/27"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone 16e",
+    "aliases": [
+      "iPhone 16e",
+      "苹果 16e",
+      "苹果 iPhone 16e"
+    ],
+    "source": "Apple · iPhone 16e 技术规格",
+    "url": "https://support.apple.com/zh-cn/122208",
+    "series": "iPhone e",
+    "generation": 16,
+    "specs": {
+      "可用镜头": "4800 万像素融合式主摄",
+      "焦段": "主摄等效 26 mm；52 mm 为主摄裁切",
+      "镜头光圈": "主摄 f/1.6",
+      "照片格式": "HEIF、JPEG",
+      "拍摄模式": "自动模式（原生相机）",
+      "拍摄功能": "夜景、人像、实况照片；主摄光学防抖",
+      "视频": "最高 4K 杜比视界 60 fps；1080p 慢动作最高 240 fps"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机工具使用指南",
+        "url": "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/27/ios/27"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone 18 Pro",
+    "aliases": [
+      "iPhone 18 Pro",
+      "苹果 18 Pro",
+      "苹果 iPhone 18 Pro"
+    ],
+    "source": "Apple 中国 · iPhone 18 Pro 技术规格",
+    "url": "https://support.apple.com/zh-cn/148590",
+    "series": "iPhone Pro",
+    "generation": 18,
+    "specs": {
+      "可用镜头": "4800 万像素超广角、主摄、4× 长焦",
+      "焦段": "等效 13、24、100 mm；48 mm 与 200 mm 由主摄及长焦裁切获得",
+      "镜头光圈": "超广角 f/2.2；主摄 f/1.48、f/1.8、f/2.8、f/4.0 四档可变光圈；长焦 f/2.8",
+      "照片格式": "HEIF、JPEG、DNG（Apple ProRAW）",
+      "拍摄模式": "自动模式、专业模式（iOS 27 原生相机 Pro 级控制选项）",
+      "拍摄功能": "人像、夜间、微距和连拍；主摄及长焦支持传感器位移防抖",
+      "视频": "主摄 4K 杜比视界最高 120 fps；4K 120 fps ProRes 需外置存储",
+      "操作能力": "RAW、手动快门、手动光圈、白平衡、直方图",
+      "高级拍摄条件": "在原生相机启用 Pro 级控制后可调整快门、白平衡，主摄支持手动调光圈"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · 在 iPhone 上使用高级相机工具",
+        "url": "https://support.apple.com/zh-cn/guide/iphone/ipht182e41vsz41/27/ios/27"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone 18 Pro Max",
+    "aliases": [
+      "iPhone 18 Pro Max",
+      "苹果 18 Pro Max",
+      "苹果 iPhone 18 Pro Max"
+    ],
+    "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+    "url": "https://support.apple.com/zh-cn/148591",
+    "series": "iPhone Pro",
+    "generation": 18,
+    "specs": {
+      "可用镜头": "4800 万像素超广角、主摄、4× 长焦",
+      "焦段": "等效 13、24、100 mm；48 mm 与 200 mm 由主摄及长焦裁切获得",
+      "镜头光圈": "超广角 f/2.2；主摄 f/1.48、f/1.8、f/2.8、f/4.0 四档可变光圈；长焦 f/2.8",
+      "照片格式": "HEIF、JPEG、DNG（Apple ProRAW）",
+      "拍摄模式": "自动模式、专业模式（iOS 27 原生相机 Pro 级控制选项）",
+      "拍摄功能": "人像、夜间、微距和连拍；主摄及长焦支持传感器位移防抖",
+      "视频": "主摄 4K 杜比视界最高 120 fps；4K 120 fps ProRes 需外置存储",
+      "操作能力": "RAW、手动快门、手动光圈、白平衡、直方图",
+      "高级拍摄条件": "在原生相机启用 Pro 级控制后可调整快门、白平衡，主摄支持手动调光圈"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · 在 iPhone 上使用高级相机工具",
+        "url": "https://support.apple.com/zh-cn/guide/iphone/ipht182e41vsz41/27/ios/27"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone 17 Pro",
+    "aliases": [
+      "iPhone 17 Pro",
+      "苹果 17 Pro",
+      "苹果 iPhone 17 Pro"
+    ],
+    "source": "Apple 中国 · iPhone 17 Pro 技术规格",
+    "url": "https://support.apple.com/zh-cn/125090",
+    "series": "iPhone Pro",
+    "generation": 17,
+    "specs": {
+      "可用镜头": "4800 万像素超广角、主摄、4× 长焦",
+      "焦段": "等效 13、24、100 mm；48 mm 与 200 mm 由主摄及长焦裁切获得",
+      "镜头光圈": "超广角 f/2.2；主摄 f/1.78；长焦 f/2.8",
+      "照片格式": "HEIF、JPEG、DNG（Apple ProRAW）",
+      "拍摄模式": "自动模式（Apple 原生相机的拍照模式）",
+      "拍摄功能": "人像、夜间、微距和连拍；主摄及长焦支持传感器位移防抖",
+      "视频": "主摄 4K 杜比视界最高 120 fps；4K 120 fps ProRes 需外置存储",
+      "操作能力": "RAW"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机使用手册",
+        "url": "https://support.apple.com/en-euro/guide/iphone/iph3dc593597/ios"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "Apple",
+    "model": "Apple iPhone 17 Pro Max",
+    "aliases": [
+      "iPhone 17 Pro Max",
+      "苹果 17 Pro Max",
+      "苹果 iPhone 17 Pro Max"
+    ],
+    "source": "Apple 中国 · iPhone 17 Pro Max 技术规格",
+    "url": "https://support.apple.com/zh-cn/125091",
+    "series": "iPhone Pro",
+    "generation": 17,
+    "specs": {
+      "可用镜头": "4800 万像素超广角、主摄、4× 长焦",
+      "焦段": "等效 13、24、100 mm；48 mm 与 200 mm 由主摄及长焦裁切获得",
+      "镜头光圈": "超广角 f/2.2；主摄 f/1.78；长焦 f/2.8",
+      "照片格式": "HEIF、JPEG、DNG（Apple ProRAW）",
+      "拍摄模式": "自动模式（Apple 原生相机的拍照模式）",
+      "拍摄功能": "人像、夜间、微距和连拍；主摄及长焦支持传感器位移防抖",
+      "视频": "主摄 4K 杜比视界最高 120 fps；4K 120 fps ProRes 需外置存储",
+      "操作能力": "RAW"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机使用手册",
+        "url": "https://support.apple.com/en-euro/guide/iphone/iph3dc593597/ios"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "数字旗舰",
+    "generation": 17,
+    "model": "小米 17",
+    "aliases": [
+      "17",
+      "Xiaomi 17"
+    ],
+    "source": "小米官网 · Xiaomi 17 影像规格",
+    "url": "https://www.mi.com/global/product/xiaomi-17/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、5000 万超广角、5000 万浮动长焦",
+      "焦段": "等效 17 mm 超广角、23 mm 主摄、60 mm 长焦",
+      "镜头光圈": "主摄 f/1.67，超广角 f/2.4，长焦 f/2.0",
+      "防抖": "主摄、长焦支持光学防抖",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "人像、超微距、长曝光、运动追焦",
+      "照片格式": "JPEG、HEIF，支持 RAW",
+      "操作能力": "RAW",
+      "视频": "8K 30 fps；4K 杜比视界最高 60 fps；4K Log 最高 60 fps"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "数字旗舰",
+    "generation": 17,
+    "model": "小米 17 Max",
+    "aliases": [
+      "17 Max",
+      "Xiaomi 17 Max"
+    ],
+    "source": "小米官网 · Xiaomi 17 Max 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-17-max/specs",
+    "specs": {
+      "可用镜头": "徕卡后置三摄，含 2 亿像素主摄及潜望长焦",
+      "拍摄功能": "大师人像、超清实况"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "T 系列",
+    "generation": 17,
+    "model": "小米 17T",
+    "aliases": [
+      "17T",
+      "Xiaomi 17T"
+    ],
+    "source": "小米官网 · Xiaomi 17T 影像规格",
+    "url": "https://www.mi.com/global/product/xiaomi-17t/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1200 万超广角、5000 万潜望长焦",
+      "焦段": "等效 15 mm 超广角、23 mm 主摄、115 mm 长焦",
+      "镜头光圈": "主摄 f/1.7，超广角 f/2.2，长焦 f/3.0",
+      "防抖": "主摄、长焦支持光学防抖",
+      "拍摄模式": "自动模式、专业模式",
+      "拍摄功能": "人像、超微距、全景、长曝光、运动追焦",
+      "照片格式": "JPEG、HEIF，专业模式支持 RAW",
+      "操作能力": "RAW",
+      "视频": "4K HDR10+ 和 Log 最高 60 fps"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "数字旗舰",
+    "generation": 18,
+    "model": "小米 18 Pro Max",
+    "aliases": [
+      "18 Pro Max",
+      "Xiaomi 18 Pro Max"
+    ],
+    "source": "小米官网 · Xiaomi 18 Pro Max 影像规格",
+    "url": "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
+    "specs": {
+      "可用镜头": "2 亿像素主摄、5000 万像素超广角、2 亿像素潜望长焦",
+      "焦段": "等效 17 mm 超广角、23 mm 主摄、75 mm 长焦",
+      "镜头光圈": "主摄 f/1.67，超广角及长焦 f/2.4",
+      "防抖": "主摄、长焦有光学防抖",
+      "拍摄功能": "人像、超微距、长曝光、背屏预览",
+      "照片格式": "JPEG、HEIF，支持 RAW",
+      "操作能力": "RAW"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "Leica Camera · Xiaomi 18 Pro 系列发布资料",
+        "url": "https://leica-camera.com/en-AU/press/xiaomi-and-leica-present-xiaomi-18-pro-series"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "数字旗舰",
+    "generation": 18,
+    "model": "小米 18 Pro",
+    "aliases": [
+      "18 Pro",
+      "Xiaomi 18 Pro"
+    ],
+    "source": "小米官网 · Xiaomi 18 Pro 影像规格",
+    "url": "https://www.mi.com/global/product/xiaomi-18-pro/specs/",
+    "specs": {
+      "可用镜头": "2 亿像素主摄、5000 万像素超广角、2 亿像素潜望长焦",
+      "焦段": "等效 17 mm 超广角、23 mm 主摄、75 mm 长焦",
+      "镜头光圈": "主摄 f/1.67，超广角及长焦 f/2.4",
+      "防抖": "主摄、长焦有光学防抖",
+      "拍摄功能": "人像、超微距、长曝光、背屏预览",
+      "照片格式": "JPEG、HEIF，支持 RAW",
+      "操作能力": "RAW"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "Leica Camera · Xiaomi 18 Pro 系列发布资料",
+        "url": "https://leica-camera.com/en-AU/press/xiaomi-and-leica-present-xiaomi-18-pro-series"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "数字旗舰",
+    "generation": 17,
+    "model": "小米 17 Ultra 徕卡版",
+    "aliases": [
+      "17 Ultra 徕卡版",
+      "Xiaomi 17 Ultra 徕卡版",
+      "Xiaomi 17 Ultra by Leica"
+    ],
+    "source": "小米官网 · Xiaomi 17 Ultra 徕卡版 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-17-ultra-byleica/specs",
+    "specs": {
+      "可用镜头": "5000 万像素主摄、5000 万像素超广角、2 亿像素光学变焦长焦",
+      "焦段": "等效 14 mm 超广角、23 mm 主摄、75–100 mm 长焦",
+      "镜头光圈": "主摄 f/1.67，超广角 f/2.2，长焦 f/2.39–2.96",
+      "防抖": "主摄、长焦有光学防抖",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW",
+      "拍摄功能": "人像、长曝光、超微距；长焦支持 2 亿像素模式",
+      "照片格式": "JPEG、HEIF；另支持 RAW",
+      "特色控制": "大环可用于调节变焦，具体操作以设备设置为准"
+    },
+    "spec_sources": {
+      "特色控制": {
+        "source": "小米集团 2025 年报 · Xiaomi 17 Ultra 徕卡版",
+        "url": "https://ir.mi.com/static-files/640b163f-dacb-4612-a32d-45919fd84089"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "数字旗舰",
+    "generation": 17,
+    "model": "小米 17 Ultra",
+    "aliases": [
+      "17 Ultra",
+      "Xiaomi 17 Ultra"
+    ],
+    "source": "小米官网 · Xiaomi 17 Ultra 影像规格",
+    "url": "https://www.mi.com/global/product/xiaomi-17-ultra/specs/",
+    "specs": {
+      "可用镜头": "5000 万像素主摄、5000 万像素超广角、2 亿像素光学变焦长焦",
+      "焦段": "等效 14 mm 超广角、23 mm 主摄、75–100 mm 长焦",
+      "镜头光圈": "主摄 f/1.67，超广角 f/2.2，长焦 f/2.39–2.96",
+      "防抖": "主摄、长焦有光学防抖",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW",
+      "拍摄功能": "人像、长曝光、超微距；长焦支持 2 亿像素模式",
+      "照片格式": "JPEG、HEIF；另支持 RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "数字旗舰",
+    "generation": 17,
+    "model": "小米 17 Pro Max",
+    "aliases": [
+      "17 Pro Max",
+      "Xiaomi 17 Pro Max"
+    ],
+    "source": "小米官网 · Xiaomi 17 Pro Max 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-17-pro-max/specs",
+    "specs": {
+      "可用镜头": "徕卡主摄、潜望长焦及超广角",
+      "拍摄功能": "背屏可预览后摄自拍；支持人像拍摄",
+      "光学变焦": "长焦标称 5×"
+    },
+    "spec_sources": {
+      "拍摄功能": {
+        "source": "小米集团 2025 年度报告 · Xiaomi 17 Pro 系列",
+        "url": "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/5-29-08/Xiaomi%202025%20AR_EN.pdf"
+      },
+      "光学变焦": {
+        "source": "小米中国商城 · 小米 17 Pro 系列影像资料",
+        "url": "https://www.mi.com/a/h/96933.html?sign=b7650fe8c553d0721ebe39d9f7c569f3"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "数字旗舰",
+    "generation": 17,
+    "model": "小米 17 Pro",
+    "aliases": [
+      "17 Pro",
+      "Xiaomi 17 Pro"
+    ],
+    "source": "小米官网 · Xiaomi 17 Pro 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-17-pro/specs",
+    "specs": {
+      "可用镜头": "徕卡主摄、潜望长焦及超广角",
+      "拍摄功能": "背屏可预览后摄自拍；支持人像拍摄",
+      "光学变焦": "长焦标称 5×"
+    },
+    "spec_sources": {
+      "拍摄功能": {
+        "source": "小米集团 2025 年度报告 · Xiaomi 17 Pro 系列",
+        "url": "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/5-29-08/Xiaomi%202025%20AR_EN.pdf"
+      },
+      "光学变焦": {
+        "source": "小米中国商城 · 小米 17 Pro 系列影像资料",
+        "url": "https://www.mi.com/a/h/96933.html?sign=b7650fe8c553d0721ebe39d9f7c569f3"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 90,
+    "model": "华为 Mate 90",
+    "aliases": [
+      "Mate 90",
+      "HUAWEI Mate 90"
+    ],
+    "source": "华为官网 · HUAWEI Mate 90 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate90/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、5000 万长焦；第三代红枫原色摄像头",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、88 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角及长焦 f/2.2",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "超级夜景、微距、人像、流光快门、星空",
+      "视频": "最高 4K，支持 Log",
+      "操作能力": "RAW",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 80,
+    "model": "华为 Mate 80",
+    "aliases": [
+      "Mate 80",
+      "HUAWEI Mate 80"
+    ],
+    "source": "华为官网 · HUAWEI Mate 80 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、1200 万潜望长焦；第二代红枫原色摄像头",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、125 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，长焦 f/3.4",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "超级夜景、微距、人像、流光快门、星空",
+      "视频": "最高 4K，支持 Log",
+      "操作能力": "RAW",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura",
+    "generation": 90,
+    "model": "华为 Pura 90",
+    "aliases": [
+      "Pura 90",
+      "HUAWEI Pura 90"
+    ],
+    "source": "华为官网 · HUAWEI Pura 90 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura90/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1250 万超广角、5000 万潜望长焦；红枫原色摄像头",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、88 mm 长焦",
+      "镜头光圈": "主摄 f/1.8，超广角及长焦 f/2.2",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "夜景、微距、人像、流光快门",
+      "视频": "最高 4K，视频 AIS 防抖",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura",
+    "generation": 90,
+    "model": "华为 Pura 90 Plus",
+    "aliases": [
+      "Pura 90 Plus",
+      "HUAWEI Pura 90 Plus"
+    ],
+    "source": "华为官网 · HUAWEI Pura 90 Plus 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura90-plus/specs/",
+    "specs": {
+      "可用镜头": "5000 万一英寸主摄、4000 万超广角、4800 万微距长焦；红枫原色摄像头",
+      "焦段": "等效 22.5 mm 主摄、13 mm 超广角、92.5 mm 长焦",
+      "镜头光圈": "主摄 f/1.6–4.0，超广角 f/2.2，长焦 f/2.1",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "超级夜景、微距、人像、流光快门、星空",
+      "视频": "最高 4K，支持视频 AIS 防抖和 Log",
+      "操作能力": "RAW",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura",
+    "generation": 80,
+    "model": "华为 Pura 80",
+    "aliases": [
+      "Pura 80",
+      "HUAWEI Pura 80"
+    ],
+    "source": "华为官网 · HUAWEI Pura 80 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura80/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1300 万超广角、1200 万潜望长焦；红枫原色摄像头",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、125 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，长焦 f/3.4",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "夜景、微距、人像、流光快门",
+      "视频": "最高 4K，视频 AIS 防抖",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura X",
+    "generation": "X View",
+    "model": "华为 Pura X View",
+    "aliases": [
+      "Pura X View",
+      "HUAWEI Pura X View"
+    ],
+    "source": "华为官网 · HUAWEI Pura X View 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura-x-view/specs/",
+    "specs": {
+      "可用镜头": "2 亿主摄、800 万超广角微距、5000 万潜望长焦；第二代红枫原色摄像头",
+      "焦段": "等效 23 mm 主摄、16 mm 超广角、88 mm 长焦",
+      "镜头光圈": "主摄 f/1.8，超广角 f/2.2，长焦 f/2.6",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "超级夜景、微距、人像、流光快门、星空",
+      "视频": "最高 4K，支持视频 AIS 防抖和 Log",
+      "操作能力": "RAW",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura X",
+    "generation": "X Max",
+    "model": "华为 Pura X Max 典藏版",
+    "aliases": [
+      "Pura X Max 典藏版",
+      "HUAWEI Pura X Max 典藏版"
+    ],
+    "source": "华为官网 · HUAWEI Pura X Max 典藏版 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura-x-max/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1250 万超广角、5000 万潜望长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、81 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角及长焦 f/2.2",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "后置自拍、双屏同显、微距、夜景、人像",
+      "视频": "最高 4K，支持 Log",
+      "操作能力": "RAW",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura X",
+    "generation": "X",
+    "model": "华为 Pura X 典藏版",
+    "aliases": [
+      "Pura X 典藏版",
+      "HUAWEI Pura X 典藏版"
+    ],
+    "source": "华为官网 · HUAWEI Pura X 典藏版 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura-x/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角微距、800 万长焦；红枫原色摄像头",
+      "焦段": "等效 23 mm 主摄、13 mm 超广角、80 mm 长焦",
+      "镜头光圈": "主摄 f/1.6，超广角 f/2.2，长焦 f/2.4",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "长焦画中画、微距、夜景、人像",
+      "视频": "最高 4K",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate X",
+    "generation": 6,
+    "model": "华为 Mate X6 典藏版",
+    "aliases": [
+      "Mate X6 典藏版",
+      "HUAWEI Mate X6 典藏版"
+    ],
+    "source": "华为官网 · HUAWEI Mate X6 典藏版 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate-x6/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、4800 万长焦微距；红枫原色摄像头",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、90 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，长焦 f/3.0",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "夜景、微距、人像、长焦画中画、后置自拍",
+      "视频": "最高 4K",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova",
+    "generation": 16,
+    "model": "华为 nova 16",
+    "aliases": [
+      "nova 16",
+      "HUAWEI nova 16"
+    ],
+    "source": "华为官网 · HUAWEI nova 16 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/nova16/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、5000 万潜望长焦；红枫原色镜头",
+      "焦段": "等效 23 mm 主摄、88 mm 长焦",
+      "镜头光圈": "主摄 f/1.9，长焦 f/2.6",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "人像、舞台、夜景、延时、长焦画中画",
+      "视频": "最高 4K",
+      "防抖": "长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova",
+    "generation": 16,
+    "model": "华为 nova 16z",
+    "aliases": [
+      "nova 16z",
+      "HUAWEI nova 16z"
+    ],
+    "source": "华为官网 · HUAWEI nova 16z 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/nova16-z/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1200 万人像长焦；红枫原色镜头",
+      "焦段": "等效 23 mm 主摄、69 mm 长焦",
+      "镜头光圈": "主摄 f/1.9，长焦 f/2.4",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "人像、舞台、夜景、延时、长焦画中画",
+      "视频": "最高 4K",
+      "防抖": "长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova",
+    "generation": 16,
+    "model": "华为 nova 16 SE",
+    "aliases": [
+      "nova 16 SE",
+      "HUAWEI nova 16 SE"
+    ],
+    "source": "华为官网 · HUAWEI nova 16 SE 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/nova16-se/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄；红枫原色镜头",
+      "镜头光圈": "主摄 f/1.9",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "夜景、人像、全景、延时",
+      "视频": "最高 4K",
+      "数字变焦": "最高 10×"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova",
+    "generation": 15,
+    "model": "华为 nova 15",
+    "aliases": [
+      "nova 15",
+      "HUAWEI nova 15"
+    ],
+    "source": "华为官网 · HUAWEI nova 15 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/nova15/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1200 万人像长焦；红枫原色镜头",
+      "焦段": "等效 23 mm 主摄、69 mm 长焦",
+      "镜头光圈": "主摄 f/1.9，长焦 f/2.4",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "人像、舞台、夜景、延时、长焦画中画",
+      "视频": "最高 4K",
+      "防抖": "长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pocket",
+    "generation": 2,
+    "model": "华为 Pocket 2 优享版",
+    "aliases": [
+      "Pocket 2 优享版",
+      "HUAWEI Pocket 2 优享版"
+    ],
+    "source": "华为官网 · HUAWEI Pocket 2 优享版 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pocket-2-youxiangban/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1200 万超广角、800 万长焦、200 万超光谱",
+      "焦段": "等效 23 mm 主摄、13 mm 超广角、80 mm 长焦",
+      "镜头光圈": "主摄 f/1.6，超广角 f/2.2，长焦 f/2.4，超光谱 f/2.0",
+      "拍摄模式": "专业模式",
+      "拍摄功能": "荧光摄影、镜像智拍、微距、夜景、人像",
+      "视频": "最高 4K，视频 AIS 防抖",
+      "防抖": "主摄、长焦支持光学防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova Flip",
+    "generation": "Flip S",
+    "model": "华为 nova Flip S",
+    "aliases": [
+      "nova Flip S",
+      "HUAWEI nova Flip S"
+    ],
+    "source": "华为官网 · nova Flip S 专业相机使用说明",
+    "url": "https://consumer.huawei.com/cn/support/content/zh-cn16123321/",
+    "specs": {
+      "拍摄模式": "专业模式",
+      "操作能力": "可调 ISO 感光度和对焦"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova Flip",
+    "generation": "Flip",
+    "model": "华为 nova Flip",
+    "aliases": [
+      "nova Flip",
+      "HUAWEI nova Flip"
+    ],
+    "source": "华为官网 · nova Flip 专业相机使用说明",
+    "url": "https://consumer.huawei.com/cn/support/content/zh-cn16123321/",
+    "specs": {
+      "拍摄模式": "专业模式",
+      "操作能力": "可调 ISO 感光度和对焦"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pocket",
+    "generation": 2,
+    "model": "华为 Pocket 2",
+    "aliases": [
+      "Pocket 2",
+      "HUAWEI Pocket 2"
+    ],
+    "source": "华为官网 · Pocket 2 快拍模式说明",
+    "url": "https://consumer.huawei.com/cn/support/content/zh-cn15889059/",
+    "specs": {
+      "拍摄模式": "快拍模式",
+      "拍摄功能": "快拍用于缩短启动相机到拍下画面的操作"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pocket",
+    "generation": 2,
+    "model": "华为 Pocket 2 艺术定制版",
+    "aliases": [
+      "Pocket 2 艺术定制版",
+      "HUAWEI Pocket 2 艺术定制版"
+    ],
+    "source": "华为官网 · Pocket 2 艺术定制版 快拍模式说明",
+    "url": "https://consumer.huawei.com/cn/support/content/zh-cn15889059/",
+    "specs": {
+      "拍摄模式": "快拍模式",
+      "拍摄功能": "快拍用于缩短启动相机到拍下画面的操作"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pocket",
+    "generation": "S",
+    "model": "华为 Pocket S",
+    "aliases": [
+      "Pocket S",
+      "HUAWEI Pocket S"
+    ],
+    "source": "华为官网 · Pocket S 快拍模式说明",
+    "url": "https://consumer.huawei.com/cn/support/content/zh-cn15889059/",
+    "specs": {
+      "拍摄模式": "快拍模式",
+      "拍摄功能": "快拍用于缩短启动相机到拍下画面的操作"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 90,
+    "model": "华为 Mate 90 RS 非凡大师",
+    "aliases": [
+      "Mate 90 RS 非凡大师",
+      "HUAWEI Mate 90 RS 非凡大师",
+      "Mate 90 RS",
+      "HUAWEI Mate 90 RS Ultimate Design"
+    ],
+    "source": "华为官网 · HUAWEI Mate 90 RS 非凡大师 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate90-rs-ultimate-design/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、2 亿微距长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、89 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，长焦 f/2.6",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 90,
+    "model": "华为 Mate 90 Pro Max 典藏版",
+    "aliases": [
+      "Mate 90 Pro Max 典藏版",
+      "HUAWEI Mate 90 Pro Max 典藏版"
+    ],
+    "source": "华为官网 · HUAWEI Mate 90 Pro Max 典藏版 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、2 亿微距长焦",
+      "焦段": "内置镜头等效 24 mm 主摄、13 mm 超广角、89 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，长焦 f/2.6",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 90,
+    "model": "华为 Mate 90 Pro Max",
+    "aliases": [
+      "Mate 90 Pro Max",
+      "HUAWEI Mate 90 Pro Max"
+    ],
+    "source": "华为官网 · HUAWEI Mate 90 Pro Max 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、2 亿微距长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、89 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，长焦 f/2.6",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 90,
+    "model": "华为 Mate 90 Pro",
+    "aliases": [
+      "Mate 90 Pro",
+      "HUAWEI Mate 90 Pro"
+    ],
+    "source": "华为官网 · HUAWEI Mate 90 Pro 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate90-pro/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、5000 万微距长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、90 mm 长焦",
+      "镜头光圈": "超广角 f/2.2，长焦 f/2.1",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 80,
+    "model": "华为 Mate 80 RS 非凡大师",
+    "aliases": [
+      "Mate 80 RS 非凡大师",
+      "HUAWEI Mate 80 RS 非凡大师",
+      "Mate 80 RS",
+      "HUAWEI Mate 80 RS Ultimate Design"
+    ],
+    "source": "华为官网 · HUAWEI Mate 80 RS 非凡大师 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate80-rs-ultimate-design/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、5000 万微距长焦、5000 万超长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、90.5 mm 微距长焦、140 mm 超长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，微距长焦 f/2.1，超长焦 f/3.2",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 80,
+    "model": "华为 Mate 80 Pro Max 风驰版",
+    "aliases": [
+      "Mate 80 Pro Max 风驰版",
+      "HUAWEI Mate 80 Pro Max 风驰版"
+    ],
+    "source": "华为官网 · HUAWEI Mate 80 Pro Max 风驰版 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、5000 万微距长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、90.5 mm 长焦",
+      "镜头光圈": "超广角 f/2.2，长焦 f/2.1",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 80,
+    "model": "华为 Mate 80 Pro Max",
+    "aliases": [
+      "Mate 80 Pro Max",
+      "HUAWEI Mate 80 Pro Max"
+    ],
+    "source": "华为官网 · HUAWEI Mate 80 Pro Max 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、5000 万微距长焦、5000 万超长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、90.5 mm 微距长焦、140 mm 超长焦",
+      "镜头光圈": "超广角 f/2.2，微距长焦 f/2.1，超长焦 f/3.2",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate",
+    "generation": 80,
+    "model": "华为 Mate 80 Pro",
+    "aliases": [
+      "Mate 80 Pro",
+      "HUAWEI Mate 80 Pro"
+    ],
+    "source": "华为官网 · HUAWEI Mate 80 Pro 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、4800 万微距长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、92.5 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，长焦 f/2.1",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura",
+    "generation": 90,
+    "model": "华为 Pura 90 Pro Max",
+    "aliases": [
+      "Pura 90 Pro Max",
+      "HUAWEI Pura 90 Pro Max"
+    ],
+    "source": "华为官网 · HUAWEI Pura 90 Pro Max 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、2 亿微距长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、89 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，长焦 f/2.6",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura",
+    "generation": 90,
+    "model": "华为 Pura 90 Pro",
+    "aliases": [
+      "Pura 90 Pro",
+      "HUAWEI Pura 90 Pro"
+    ],
+    "source": "华为官网 · HUAWEI Pura 90 Pro 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura90-pro/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1250 万超广角、5000 万微距长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、90.5 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角 f/2.2，长焦 f/2.1",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura",
+    "generation": 80,
+    "model": "华为 Pura 80 Ultra",
+    "aliases": [
+      "Pura 80 Ultra",
+      "HUAWEI Pura 80 Ultra"
+    ],
+    "source": "华为官网 · HUAWEI Pura 80 Ultra 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura80-ultra/specs/",
+    "specs": {
+      "可用镜头": "主摄、4000 万超广角、5000 万长焦、1250 万超长焦",
+      "焦段": "等效 22.5 mm 主摄、13 mm 超广角、83 mm 长焦、212 mm 超长焦",
+      "镜头光圈": "超广角 f/2.2，长焦 f/2.4，超长焦 f/3.6",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura",
+    "generation": 80,
+    "model": "华为 Pura 80 Pro+",
+    "aliases": [
+      "Pura 80 Pro+",
+      "HUAWEI Pura 80 Pro+",
+      "Pura 80 Pro Plus",
+      "华为 Pura 80 Pro Plus",
+      "HUAWEI Pura 80 Pro Plus"
+    ],
+    "source": "华为官网 · HUAWEI Pura 80 Pro+ 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura80-pro-plus/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、4800 万微距长焦",
+      "焦段": "等效 22.5 mm 主摄、13 mm 超广角、92.5 mm 长焦",
+      "镜头光圈": "超广角 f/2.2，长焦 f/2.1",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura",
+    "generation": 80,
+    "model": "华为 Pura 80 Pro",
+    "aliases": [
+      "Pura 80 Pro",
+      "HUAWEI Pura 80 Pro"
+    ],
+    "source": "华为官网 · HUAWEI Pura 80 Pro 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura80-pro/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、4800 万微距长焦",
+      "焦段": "等效 22.5 mm 主摄、13 mm 超广角、92.5 mm 长焦",
+      "镜头光圈": "超广角 f/2.2，长焦 f/2.1",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "T 系列",
+    "generation": 17,
+    "model": "小米 17T Pro",
+    "aliases": [
+      "17T Pro",
+      "Xiaomi 17T Pro"
+    ],
+    "source": "小米官网 · Xiaomi 17T Pro 影像规格",
+    "url": "https://www.mi.com/global/product/xiaomi-17t-pro/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1200 万超广角、5000 万潜望长焦",
+      "焦段": "等效 15 mm 超广角、23 mm 主摄、115 mm 长焦",
+      "镜头光圈": "主摄 f/1.67，超广角 f/2.2，长焦 f/3.0",
+      "防抖": "主摄和长焦有光学防抖",
+      "拍摄模式": "专业模式",
+      "照片格式": "JPEG、HEIF，专业模式支持 RAW",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "Civi",
+    "generation": 5,
+    "model": "小米 Civi 5 Pro",
+    "aliases": [
+      "Civi 5 Pro",
+      "Xiaomi Civi 5 Pro"
+    ],
+    "source": "小米官网 · Xiaomi Civi 5 Pro 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-civi-5-pro/specs",
+    "specs": {
+      "可用镜头": "5000 万主摄、1200 万超广角、5000 万浮动长焦",
+      "焦段": "等效 15 mm 超广角、60 mm 长焦",
+      "镜头光圈": "超广角 f/2.2，长焦 f/2.0",
+      "最近对焦距离": "长焦 10 cm"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "Civi",
+    "generation": 4,
+    "model": "小米 Civi 4 Pro",
+    "aliases": [
+      "Civi 4 Pro",
+      "Xiaomi Civi 4 Pro"
+    ],
+    "source": "小米官网 · Xiaomi Civi 4 Pro 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+    "specs": {
+      "拍摄功能": "徕卡人像；前置双摄支持广角取景",
+      "可用镜头": "徕卡后置三摄，摄像头像素为 5000 万、5000 万、1200 万"
+    },
+    "spec_sources": {
+      "可用镜头": {
+        "source": "小米中国商城 · 手机型号影像规格摘要",
+        "url": "https://m.mi.com/search/list"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "大折叠",
+    "generation": 18,
+    "model": "小米 18 Fold",
+    "aliases": [
+      "18 Fold",
+      "Xiaomi 18 Fold"
+    ],
+    "source": "小米官网 · Xiaomi 18 Fold 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-18-fold/specs",
+    "specs": {
+      "可用镜头": "徕卡后置三摄，摄像头像素为 2 亿、5000 万、5000 万",
+      "拍摄功能": "折叠形态，可使用内外屏"
+    },
+    "spec_sources": {
+      "可用镜头": {
+        "source": "小米中国商城 · 手机型号影像规格摘要",
+        "url": "https://m.mi.com/search/list"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "大折叠",
+    "generation": 4,
+    "model": "小米 MIX Fold 4",
+    "aliases": [
+      "MIX Fold 4",
+      "Xiaomi MIX Fold 4"
+    ],
+    "source": "小米官网 · Xiaomi MIX Fold 4 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-mix-fold-4/specs",
+    "specs": {
+      "可用镜头": "徕卡四摄，包括 5000 万主摄及 5000 万浮动长焦",
+      "焦段": "等效 23 mm 主摄、47 mm 浮动长焦",
+      "镜头光圈": "主摄 f/1.7，浮动长焦 f/2.0",
+      "最近对焦距离": "47 mm 浮动长焦 9 cm"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "MIX Flip",
+    "generation": 2,
+    "model": "小米 MIX Flip 2",
+    "aliases": [
+      "MIX Flip 2",
+      "Xiaomi MIX Flip 2"
+    ],
+    "source": "小米官网 · Xiaomi MIX Flip 2 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+    "specs": {
+      "可用镜头": "5000 万徕卡主摄、5000 万徕卡超广角",
+      "拍摄功能": "支持徕卡折叠街拍"
+    },
+    "spec_sources": {
+      "可用镜头": {
+        "source": "小米集团 2025 中期报告 · MIX Flip 2",
+        "url": "https://ir.mi.com/static-files/29a59068-f19f-4199-9114-4450211c9461"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "小米",
+    "series": "MIX Flip",
+    "generation": 1,
+    "model": "小米 MIX Flip",
+    "aliases": [
+      "MIX Flip",
+      "Xiaomi MIX Flip"
+    ],
+    "source": "小米官网 · Xiaomi MIX Flip 影像规格",
+    "url": "https://www.mi.com/prod/xiaomi-mix-flip/specs",
+    "specs": {
+      "可用镜头": "5000 万徕卡主摄和 5000 万浮动长焦",
+      "焦段": "等效 23 mm 主摄、47 mm 长焦",
+      "镜头光圈": "主摄 f/1.7，长焦 f/2.0",
+      "防抖": "主摄有光学防抖",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW",
+      "照片格式": "JPEG、HEIF、DNG",
+      "拍摄功能": "夜景、人像、长曝光"
+    },
+    "spec_sources": {
+      "可用镜头": {
+        "source": "小米官方 · MIX Flip 完整影像规格",
+        "url": "https://www.mi.com/sg/product/xiaomi-mix-flip/specs/"
+      },
+      "焦段": {
+        "source": "小米官方 · MIX Flip 完整影像规格",
+        "url": "https://www.mi.com/sg/product/xiaomi-mix-flip/specs/"
+      },
+      "镜头光圈": {
+        "source": "小米官方 · MIX Flip 完整影像规格",
+        "url": "https://www.mi.com/sg/product/xiaomi-mix-flip/specs/"
+      },
+      "防抖": {
+        "source": "小米官方 · MIX Flip 完整影像规格",
+        "url": "https://www.mi.com/sg/product/xiaomi-mix-flip/specs/"
+      },
+      "拍摄模式": {
+        "source": "小米官方 · MIX Flip 完整影像规格",
+        "url": "https://www.mi.com/sg/product/xiaomi-mix-flip/specs/"
+      },
+      "操作能力": {
+        "source": "小米官方 · MIX Flip 完整影像规格",
+        "url": "https://www.mi.com/sg/product/xiaomi-mix-flip/specs/"
+      },
+      "照片格式": {
+        "source": "小米官方 · MIX Flip 完整影像规格",
+        "url": "https://www.mi.com/sg/product/xiaomi-mix-flip/specs/"
+      },
+      "拍摄功能": {
+        "source": "小米官方 · MIX Flip 完整影像规格",
+        "url": "https://www.mi.com/sg/product/xiaomi-mix-flip/specs/"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate X",
+    "generation": 7,
+    "model": "华为 Mate X7 典藏版",
+    "aliases": [
+      "Mate X7 典藏版",
+      "HUAWEI Mate X7 典藏版"
+    ],
+    "source": "华为官网 · HUAWEI Mate X7 典藏版 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate-x7/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、5000 万微距长焦",
+      "焦段": "等效 23 mm 主摄、13 mm 超广角、81 mm 长焦",
+      "镜头光圈": "主摄 f/1.49–4.0 十档可变光圈，超广角 f/2.2，长焦 f/2.2",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate X",
+    "generation": 7,
+    "model": "华为 Mate X7",
+    "aliases": [
+      "Mate X7",
+      "HUAWEI Mate X7"
+    ],
+    "source": "华为官网 · HUAWEI Mate X7 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate-x7/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、5000 万微距长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、81 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0 十档可变光圈，超广角 f/2.2，长焦 f/2.2",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate X",
+    "generation": 6,
+    "model": "华为 Mate X6",
+    "aliases": [
+      "Mate X6",
+      "HUAWEI Mate X6"
+    ],
+    "source": "华为官网 · HUAWEI Mate X6 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate-x6/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、4800 万微距长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、90 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0 十档可变光圈，超广角 f/2.2，长焦 f/3.0",
+      "拍摄模式": "专业模式"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate XT",
+    "generation": "XT 2",
+    "model": "华为 Mate XT 2 非凡大师",
+    "aliases": [
+      "Mate XT 2 非凡大师",
+      "HUAWEI Mate XT 2 非凡大师",
+      "Mate XT 2",
+      "HUAWEI Mate XT 2 Ultimate Design"
+    ],
+    "source": "华为官网 · HUAWEI Mate XT 2 非凡大师 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate-xt-2-ultimate-design/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、5000 万微距长焦",
+      "焦段": "等效 23 mm 主摄、13 mm 超广角、81 mm 长焦",
+      "镜头光圈": "主摄 f/1.49–4.0 连续可变光圈，超广角和长焦 f/2.2",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Mate XT",
+    "generation": "XTs",
+    "model": "华为 Mate XTs 非凡大师",
+    "aliases": [
+      "Mate XTs 非凡大师",
+      "HUAWEI Mate XTs 非凡大师",
+      "Mate XTs",
+      "HUAWEI Mate XTs Ultimate Design"
+    ],
+    "source": "华为官网 · HUAWEI Mate XTs 非凡大师 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/mate-xts-ultimate-design/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角、1200 万潜望长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、125 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0 十档可变光圈，超广角 f/2.2，长焦 f/3.4",
+      "拍摄模式": "专业模式"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura X",
+    "generation": "X Max",
+    "model": "华为 Pura X Max",
+    "aliases": [
+      "Pura X Max",
+      "HUAWEI Pura X Max"
+    ],
+    "source": "华为官网 · HUAWEI Pura X Max 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura-x-max/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1250 万超广角、5000 万潜望长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、81 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0 十档可变光圈，超广角和长焦 f/2.2",
+      "拍摄模式": "专业模式",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "Pura X",
+    "generation": "X",
+    "model": "华为 Pura X",
+    "aliases": [
+      "Pura X",
+      "HUAWEI Pura X"
+    ],
+    "source": "华为官网 · HUAWEI Pura X 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/pura-x/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、4000 万超广角微距、800 万长焦",
+      "焦段": "等效 23 mm 主摄、13 mm 超广角、80 mm 长焦",
+      "镜头光圈": "主摄 f/1.6，超广角 f/2.2，长焦 f/2.4",
+      "拍摄模式": "专业模式"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova",
+    "generation": 16,
+    "model": "华为 nova 16 Ultra",
+    "aliases": [
+      "nova 16 Ultra",
+      "HUAWEI nova 16 Ultra"
+    ],
+    "source": "华为官网 · HUAWEI nova 16 Ultra 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/nova16-ultra/specs/",
+    "specs": {
+      "可用镜头": "主摄、5000 万超广角微距、5000 万潜望长焦",
+      "焦段": "等效 23 mm 主摄、13 mm 超广角、88 mm 长焦",
+      "镜头光圈": "超广角和长焦 f/2.2",
+      "拍摄模式": "专业模式"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova",
+    "generation": 16,
+    "model": "华为 nova 16 Pro",
+    "aliases": [
+      "nova 16 Pro",
+      "HUAWEI nova 16 Pro"
+    ],
+    "source": "华为官网 · HUAWEI nova 16 Pro 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/nova16-pro/specs/",
+    "specs": {
+      "可用镜头": "主摄、5000 万超广角微距、5000 万潜望长焦",
+      "焦段": "等效 23 mm 主摄、13 mm 超广角、88 mm 长焦",
+      "镜头光圈": "超广角 f/2.2，长焦 f/2.6",
+      "拍摄模式": "专业模式"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova",
+    "generation": 15,
+    "model": "华为 nova 15 Ultra",
+    "aliases": [
+      "nova 15 Ultra",
+      "HUAWEI nova 15 Ultra"
+    ],
+    "source": "华为官网 · HUAWEI nova 15 Ultra 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/nova15-ultra/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、5000 万超广角微距、5000 万潜望长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、88 mm 长焦",
+      "镜头光圈": "主摄 f/1.4–4.0，超广角和长焦 f/2.2",
+      "拍摄模式": "专业模式"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "华为",
+    "series": "nova",
+    "generation": 15,
+    "model": "华为 nova 15 Pro",
+    "aliases": [
+      "nova 15 Pro",
+      "HUAWEI nova 15 Pro"
+    ],
+    "source": "华为官网 · HUAWEI nova 15 Pro 影像规格",
+    "url": "https://consumer.huawei.com/cn/phones/nova15-pro/specs/",
+    "specs": {
+      "可用镜头": "5000 万主摄、1300 万超广角微距、1200 万人像长焦",
+      "焦段": "等效 24 mm 主摄、13 mm 超广角、69 mm 长焦",
+      "镜头光圈": "主摄 f/1.8，超广角 f/2.2，长焦 f/2.4",
+      "拍摄模式": "专业模式"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Find X10",
+    "aliases": [
+      "Find X10",
+      "PMW110"
+    ],
+    "series": "Find X",
+    "generation": 10,
+    "source": "OPPO · Find X10 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-find-x/find-x10/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 15、23、65 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.6、长焦 f/2.6",
+      "后摄像素": "超广角 5000 万，主摄和长焦各 2 亿",
+      "拍摄模式": "自动模式、专业模式（大师模式）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、长曝光、XPAN 和哈苏超清",
+      "照片格式": "JPEG、HEIF、RAW",
+      "视频": "后置最高 8K 30 fps；4K 最高 120 fps，支持杜比视界",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Find X10 E",
+    "aliases": [
+      "Find X10 E",
+      "PNA110"
+    ],
+    "series": "Find X",
+    "generation": 10,
+    "source": "OPPO · Find X10 E 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-find-x/find-x10-e/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 15、23、73 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.6、长焦 f/2.6",
+      "后摄像素": "超广角、主摄和长焦各 5000 万",
+      "拍摄模式": "自动模式、专业模式（大师模式）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、长曝光、XPAN 和高像素拍摄",
+      "照片格式": "JPEG、HEIF、RAW",
+      "视频": "后置最高 4K 60 fps，支持杜比视界",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Find X9",
+    "aliases": [
+      "Find X9",
+      "PLJ110"
+    ],
+    "series": "Find X",
+    "generation": 9,
+    "source": "OPPO · Find X9 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 15、23、73 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.6、长焦 f/2.6",
+      "后摄像素": "超广角、主摄和长焦各 5000 万",
+      "拍摄模式": "自动模式、专业模式（大师模式）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、长曝光、XPAN 和哈苏超清",
+      "照片格式": "JPEG、HEIF、RAW",
+      "视频": "后置最高 4K 120 fps，支持 HDR",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Reno17",
+    "aliases": [
+      "Reno17",
+      "PYK110"
+    ],
+    "series": "Reno",
+    "generation": 17,
+    "source": "OPPO · Reno17 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-reno/reno17/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 16、26、80 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.8、长焦 f/2.8",
+      "后摄像素": "超广角、主摄和长焦各 5000 万",
+      "拍摄模式": "自动模式",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像和高像素拍摄",
+      "照片格式": "JPEG、HEIF",
+      "视频": "后置最高 4K 60 fps，支持 HDR 与专业视频"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Reno16",
+    "aliases": [
+      "Reno16"
+    ],
+    "series": "Reno",
+    "generation": 16,
+    "source": "OPPO · Reno16 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-reno/reno16/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 16、24、80 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.8、长焦 f/2.8",
+      "后摄像素": "超广角 5000 万，主摄 2 亿，长焦 5000 万",
+      "拍摄模式": "自动模式",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像和高像素拍摄",
+      "照片格式": "JPEG、HEIF",
+      "视频": "后置最高 4K 60 fps，支持 HDR 与专业视频"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Find X10 Pro Max",
+    "aliases": [
+      "Find X10 Pro Max"
+    ],
+    "series": "Find X",
+    "generation": 10,
+    "source": "OPPO · Find X10 Pro Max 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-find-x/find-x10-pro-max/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 13、24、70 mm",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.5、长焦 f/2.1",
+      "后摄像素": "超广角、主摄、长焦各 2 亿",
+      "拍摄模式": "自动模式、专业模式（大师模式）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、长曝光、XPAN、哈苏超清",
+      "照片格式": "JPEG、HEIF、RAW",
+      "视频": "最高 8K 30 fps；4K 最高 120 fps，支持杜比视界",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Find X9 Pro",
+    "aliases": [
+      "Find X9 Pro"
+    ],
+    "series": "Find X",
+    "generation": 9,
+    "source": "OPPO · Find X9 Pro 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 15、23、70 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.5、长焦 f/2.1",
+      "后摄像素": "超广角和主摄各 5000 万，长焦 2 亿",
+      "拍摄模式": "自动模式、专业模式（大师模式）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、长曝光、XPAN、哈苏超清",
+      "照片格式": "JPEG、HEIF、RAW",
+      "视频": "4K 最高 120 fps，支持专业视频和 HDR",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Find X9s Pro",
+    "aliases": [
+      "Find X9s Pro"
+    ],
+    "series": "Find X",
+    "generation": 9,
+    "source": "OPPO · Find X9s Pro 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9s-pro/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 15、23、65 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.6、长焦 f/2.6",
+      "后摄像素": "超广角 5000 万，主摄和长焦各 2 亿",
+      "拍摄模式": "自动模式、专业模式（大师模式）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、长曝光、XPAN、哈苏超清",
+      "照片格式": "JPEG、HEIF、RAW",
+      "视频": "最高 8K 30 fps；4K 最高 120 fps，支持杜比视界",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Find X9 Ultra",
+    "aliases": [
+      "Find X9 Ultra"
+    ],
+    "series": "Find X",
+    "generation": 9,
+    "source": "OPPO · Find X9 Ultra 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦、超长焦",
+      "焦段": "等效 14、23、70、230 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.5、长焦 f/2.2、超长焦 f/3.5",
+      "后摄像素": "超广角、超长焦各 5000 万，主摄、长焦各 2 亿",
+      "拍摄模式": "自动模式、专业模式（大师模式）",
+      "拍摄功能": "主摄和两颗长焦支持光学防抖；支持夜景、人像、长曝光、XPAN、哈苏超清",
+      "照片格式": "JPEG、HEIF、RAW",
+      "视频": "最高 8K 30 fps；4K 最高 120 fps，支持杜比视界",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Find N6",
+    "aliases": [
+      "Find N6"
+    ],
+    "series": "Find N",
+    "generation": 6,
+    "source": "OPPO · Find N6 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 15、23、70 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.8、长焦 f/2.7",
+      "后摄像素": "超广角、长焦各 5000 万，主摄 2 亿",
+      "拍摄模式": "自动模式、专业模式（大师模式）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、长曝光、XPAN、哈苏超清",
+      "照片格式": "JPEG、HEIF、RAW",
+      "视频": "4K 最高 120 fps；支持杜比视界",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Find N5",
+    "aliases": [
+      "Find N5"
+    ],
+    "series": "Find N",
+    "generation": 5,
+    "source": "OPPO · Find N5 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 15、21、70 mm",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.8、长焦 f/2.7",
+      "后摄像素": "超广角 800 万，主摄和长焦各 5000 万",
+      "拍摄模式": "自动模式、专业模式（大师模式）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、长曝光、XPAN；RAW 由大师模式提供",
+      "照片格式": "JPEG、HEIF、RAW（大师模式）",
+      "视频": "4K 最高 60 fps，支持 HDR 和视频防抖",
+      "操作能力": "RAW"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Reno17 Pro",
+    "aliases": [
+      "Reno17 Pro"
+    ],
+    "series": "Reno",
+    "generation": 17,
+    "source": "OPPO · Reno17 Pro 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-reno/reno17-pro/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 16、24、80 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.8、长焦 f/2.8",
+      "后摄像素": "超广角和长焦各 5000 万，主摄 2 亿",
+      "拍摄模式": "自动模式",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像和高像素拍照",
+      "照片格式": "JPEG、HEIF",
+      "视频": "4K 最高 60 fps，支持专业视频"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "OPPO",
+    "model": "OPPO Reno16 Pro",
+    "aliases": [
+      "Reno16 Pro"
+    ],
+    "series": "Reno",
+    "generation": 16,
+    "source": "OPPO · Reno16 Pro 中国大陆官方规格",
+    "url": "https://www.oppo.com/cn/smartphones/series-reno/reno16-pro/specs/",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "焦段": "等效 16、24、80 mm",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.8、长焦 f/2.8",
+      "后摄像素": "超广角和长焦各 5000 万，主摄 2 亿",
+      "拍摄模式": "自动模式",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像和高像素拍照",
+      "照片格式": "JPEG、HEIF",
+      "视频": "4K 最高 60 fps，支持专业视频"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo S30",
+    "aliases": [
+      "S30",
+      "V2464A"
+    ],
+    "series": "S",
+    "generation": 30,
+    "source": "vivo · S30 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/s30",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.88、长焦 f/2.65",
+      "后摄像素": "主摄和长焦各 5000 万；超广角视角 106°",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、星空、抓拍",
+      "视频": "最高 4K"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X500",
+    "aliases": [
+      "X500"
+    ],
+    "series": "X",
+    "generation": 500,
+    "source": "vivo · X500 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/x500",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.68、长焦 f/2.55",
+      "后摄像素": "超广角和主摄各 5000 万，长焦 6400 万",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持风光与夜景、人像、舞台、专业拍照与专业录像 Pro",
+      "视频": "最高 8K；慢动作最高 4K",
+      "焦段": "等效 15、23、72 mm"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "vivo · X500 中国大陆官方产品介绍",
+        "url": "https://www.vivo.com.cn/vivo/x500/"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X300",
+    "aliases": [
+      "X300"
+    ],
+    "series": "X",
+    "generation": 300,
+    "source": "vivo · X300 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/x300",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.68、长焦 f/2.57",
+      "后摄像素": "超广角 5000 万，主摄 2 亿，长焦 5000 万",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持风光与夜景、人像、舞台和抓拍",
+      "视频": "最高 4K；慢动作最高 4K",
+      "焦段": "等效 15、23、70 mm"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "vivo · X300 中国大陆官方产品介绍",
+        "url": "https://www.vivo.com.cn/vivo/x300/specs"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X300s",
+    "aliases": [
+      "X300s"
+    ],
+    "series": "X",
+    "generation": 300,
+    "source": "vivo · X300s 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/x300s",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.68、长焦 f/2.57",
+      "后摄像素": "超广角 5000 万，主摄 2 亿，长焦 5000 万",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持风光与夜景、人像、舞台、专业拍照与专业录像 Pro",
+      "视频": "最高 4K；慢动作最高 4K",
+      "焦段": "超广角等效 15 mm；长焦等效 70 mm"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "vivo · X300s 中国大陆官方产品介绍",
+        "url": "https://www.vivo.com.cn/vivo/x300s/"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X300 E",
+    "aliases": [
+      "X300 E"
+    ],
+    "series": "X",
+    "generation": 300,
+    "source": "vivo · X300 E 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/x300e",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.88、长焦 f/2.65",
+      "后摄像素": "超广角 800 万，主摄和长焦各 5000 万",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持风光、人文、人像、舞台和抓拍",
+      "视频": "最高 4K；慢动作最高 4K"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo S60",
+    "aliases": [
+      "S60"
+    ],
+    "series": "S",
+    "generation": 60,
+    "source": "vivo · S60 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/s60",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.75、长焦 f/2.65",
+      "后摄像素": "主摄和长焦各 5000 万；超广角视角 110°",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持实况、夜景、人像、抓拍",
+      "视频": "最高 4K"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo S60 元气版",
+    "aliases": [
+      "S60 元气版"
+    ],
+    "series": "S",
+    "generation": 60,
+    "source": "vivo · S60 元气版 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/s60e",
+    "specs": {
+      "可用镜头": "超广角、主摄",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.88",
+      "后摄像素": "主摄 5000 万；超广角视角 110°",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄支持光学防抖；支持实况、夜景、人像、抓拍",
+      "视频": "最高 4K"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo S50",
+    "aliases": [
+      "S50"
+    ],
+    "series": "S",
+    "generation": 50,
+    "source": "vivo · S50 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/s50",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.88、长焦 f/2.65",
+      "后摄像素": "主摄和长焦各 5000 万；超广角视角 110°",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持实况、夜景、人像、星空、抓拍",
+      "视频": "最高 4K"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X500 Pro Max",
+    "aliases": [
+      "X500 Pro Max"
+    ],
+    "series": "X",
+    "generation": 500,
+    "source": "vivo · X500 Pro Max 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/x500promax",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "后摄像素": "超广角和主摄各 5000 万，长焦 2 亿",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.57、长焦 f/2.67",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、舞台和专业拍照",
+      "视频": "最高 8K；电影工坊的超级慢速模式支持 4K 240 fps",
+      "焦段": "主摄等效 24 mm、长焦等效 85 mm"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "vivo · X500 Pro Max 中国大陆产品介绍",
+        "url": "https://www.vivo.com.cn/vivo/x500promax"
+      },
+      "视频": {
+        "source": "vivo · X500 Pro Max 中国大陆产品介绍",
+        "url": "https://www.vivo.com.cn/vivo/x500promax"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X500 Pro",
+    "aliases": [
+      "X500 Pro"
+    ],
+    "series": "X",
+    "generation": 500,
+    "source": "vivo · X500 Pro 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/x500pro",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "后摄像素": "超广角和主摄各 5000 万，长焦 6400 万",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.57、长焦 f/2.52",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、舞台和专业拍照",
+      "视频": "最高 8K；支持 4K 慢动作",
+      "焦段": "主摄等效 24 mm、长焦等效 85 mm"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "vivo · X500 Pro 中国大陆产品介绍",
+        "url": "https://www.vivo.com.cn/vivo/x500pro"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X300 Ultra",
+    "aliases": [
+      "X300 Ultra"
+    ],
+    "series": "X",
+    "generation": 300,
+    "source": "vivo · X300 Ultra 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/x300ultra",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "后摄像素": "超广角 5000 万，主摄和长焦各 2 亿",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.85、长焦 f/2.67",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "后置三摄均支持光学防抖；支持夜景、人像、舞台和专业拍照",
+      "视频": "最高 8K；支持 4K 慢动作",
+      "焦段": "等效 14、35、85 mm"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X300 Pro",
+    "aliases": [
+      "X300 Pro"
+    ],
+    "series": "X",
+    "generation": 300,
+    "source": "vivo · X300 Pro 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/x300pro",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "后摄像素": "超广角和主摄各 5000 万，长焦 2 亿",
+      "镜头光圈": "超广角 f/2.0、主摄 f/1.57、长焦 f/2.67",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、舞台和专业拍照",
+      "视频": "最高 8K；支持 4K 慢动作",
+      "焦段": "等效 15、24、85 mm"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "vivo · X300 Pro 中国大陆产品介绍",
+        "url": "https://www.vivo.com.cn/vivo/x300pro/"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X Fold6",
+    "aliases": [
+      "X Fold6",
+      "X Fold 6"
+    ],
+    "series": "X Fold",
+    "generation": 6,
+    "source": "vivo · X Fold6 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/xfold6",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "后摄像素": "超广角和长焦各 5000 万，主摄 2 亿",
+      "镜头光圈": "超广角 f/2.05、主摄 f/1.68、长焦 f/2.57",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、舞台和专业拍照",
+      "视频": "最高 8K；支持 4K 慢动作",
+      "焦段": "超广角等效 16 mm、长焦等效 70 mm"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "vivo · X Fold6 中国大陆产品介绍",
+        "url": "https://www.vivo.com.cn/vivo/xfold6/"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo X Fold5",
+    "aliases": [
+      "X Fold5",
+      "X Fold 5"
+    ],
+    "series": "X Fold",
+    "generation": 5,
+    "source": "vivo · X Fold5 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/xfold5",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "后摄像素": "超广角、主摄、长焦各 5000 万",
+      "镜头光圈": "超广角 f/2.05、主摄 f/1.57、长焦 f/2.55",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和长焦支持光学防抖；支持夜景、人像、舞台和专业拍照",
+      "视频": "最高 8K；支持 1080p 慢动作",
+      "焦段": "超广角等效 15 mm；长焦支持 3 倍光学变焦"
+    },
+    "spec_sources": {
+      "焦段": {
+        "source": "vivo · X Fold5 中国大陆产品介绍",
+        "url": "https://www.vivo.com.cn/vivo/xfold5/"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "model": "vivo S50 Pro mini",
+    "aliases": [
+      "S50 Pro mini"
+    ],
+    "series": "S",
+    "generation": 50,
+    "source": "vivo · S50 Pro mini 中国大陆官方规格",
+    "url": "https://www.vivo.com.cn/vivo/param/s50promini",
+    "specs": {
+      "可用镜头": "超广角、主摄、长焦",
+      "后摄像素": "主摄和潜望长焦各 5000 万；另有 110° 超广角",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.57、长焦 f/2.65",
+      "拍摄模式": "自动模式、专业模式（原生相机）",
+      "拍摄功能": "主摄和潜望长焦支持光学防抖与自动对焦；支持夜景、人像、抓拍、舞台、星空和专业拍照",
+      "视频": "最高 4K；前后置均支持电子视频防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "brand": "vivo",
+    "series": "S",
+    "generation": 30,
+    "model": "vivo S30 Pro mini",
+    "aliases": [
+      "S30 Pro mini",
+      "vivo S30Pro mini",
+      "V2465A"
+    ],
+    "source": "vivo 中国 · S30 Pro mini 技术规格",
+    "url": "https://www.vivo.com.cn/vivo/param/s30promini",
+    "specs": {
+      "可用镜头": "主摄、潜望长焦、106° 超广角",
+      "后摄像素": "主摄与潜望长焦各 5000 万",
+      "镜头光圈": "主摄 f/1.88；潜望长焦 f/2.65；超广角 f/2.2",
+      "拍摄模式": "自动模式、专业模式（原生后置相机）",
+      "拍摄功能": "人像、夜景、抓拍；主摄和潜望长焦支持光学防抖",
+      "视频": "最高 4K；前后摄均支持视频电子防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Canon",
+    "model": "Canon EOS R5 Mark II",
+    "aliases": [
+      "EOS R5 Mark II",
+      "Canon R5 II",
+      "R5 II",
+      "R5M2",
+      "佳能 R5 Mark II",
+      "佳能 R5 二代"
+    ],
+    "source": "Canon · EOS R5 Mark II 官方规格",
+    "url": "https://www.canon.com.cn/product/r5ii/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "传感器": "全画幅背照堆栈式 CMOS，最高约 4500 万有效像素",
+      "拍摄模式": "场景智能自动、P、Tv、Av、M、B 门",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–25600，可扩展至 50–102400；高光色调优先及 HDR 等模式有限制",
+      "照片快门": "机械快门或电子前帘 1/8000–30 秒；电子快门最快 1/32000 秒，受曝光模式及设置限制；支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW、C-RAW",
+      "机身防抖": "支持机身防抖，可与镜头光学防抖联动"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Canon",
+    "model": "Canon EOS R6 Mark II",
+    "aliases": [
+      "EOS R6 Mark II",
+      "Canon R6 II",
+      "R6 II",
+      "R6M2",
+      "佳能 R6 Mark II",
+      "佳能 R6 二代"
+    ],
+    "source": "Canon · EOS R6 Mark II 官方规格",
+    "url": "https://www.canon.com.cn/product/r6ii/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "传感器": "全画幅 CMOS，约 2420 万有效像素",
+      "拍摄模式": "场景智能自动、P、Tv、Av、M、B 门",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–102400，可扩展至 50–204800；高光色调优先及 HDR 等模式有限制",
+      "照片快门": "机械快门或电子前帘 1/8000–30 秒；电子快门最快 1/16000 秒（限 Tv 或 M 等符合条件时）；支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW、C-RAW",
+      "机身防抖": "支持机身防抖，可与镜头光学防抖联动"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Canon",
+    "model": "Canon EOS R7",
+    "aliases": [
+      "EOS R7",
+      "Canon R7",
+      "R7",
+      "佳能 R7"
+    ],
+    "source": "Canon · EOS R7 官方规格",
+    "url": "https://www.canon.com.cn/product/r7/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "传感器": "APS-C CMOS，约 3250 万有效像素",
+      "拍摄模式": "场景智能自动、P、Tv、Av、M、B 门",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–32000，可扩展至 51200；高光色调优先及 HDR 等模式有限制",
+      "照片快门": "机械快门或电子前帘 1/8000–30 秒；电子快门最快 1/16000 秒（限 Tv 或 M 等符合条件时）；支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW、C-RAW",
+      "机身防抖": "支持机身防抖，可与镜头光学防抖联动"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Canon",
+    "model": "Canon EOS R50 V",
+    "aliases": [
+      "EOS R50 V",
+      "Canon R50 V",
+      "R50 V",
+      "佳能 R50 V"
+    ],
+    "source": "Canon · EOS R50 V 官方规格",
+    "url": "https://www.canon.com.cn/product/r50v/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "传感器": "APS-C CMOS，约 2420 万有效像素",
+      "拍摄模式": "场景智能自动、P、Tv、Av、M、B 门",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–32000，可扩展至 51200；高光色调优先及 HDR 等模式有限制",
+      "照片快门": "电子前帘 1/4000–30 秒；电子快门 1/8000–30 秒；支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW、C-RAW",
+      "机身防抖": "无机身传感器位移防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Canon",
+    "model": "Canon EOS R10",
+    "aliases": [
+      "EOS R10",
+      "Canon R10",
+      "佳能 EOS R10",
+      "佳能 R10",
+      "R10"
+    ],
+    "source": "Canon · Canon EOS R10 官方规格",
+    "url": "https://www.canon.com.cn/product/r10/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "传感器": "APS-C CMOS，约 2420 万有效像素",
+      "拍摄模式": "场景智能自动、P、Tv、Av、M、B 门",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–32000，可扩展至 51200；高光色调优先和 HDR PQ 下有限制",
+      "照片快门": "机械快门或电子前帘 1/4000–30 秒；电子快门最快 1/16000 秒，具体受模式限制；支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW、C-RAW",
+      "机身防抖": "无"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Canon",
+    "model": "Canon EOS R8",
+    "aliases": [
+      "EOS R8",
+      "Canon R8",
+      "佳能 EOS R8",
+      "佳能 R8",
+      "R8"
+    ],
+    "source": "Canon · Canon EOS R8 官方规格",
+    "url": "https://www.canon.com.cn/product/r8/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "传感器": "全画幅 CMOS，约 2420 万有效像素",
+      "拍摄模式": "场景智能自动、P、Tv、Av、M、B 门",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–102400，可扩展至 50–204800；高光色调优先和 HDR PQ 下有限制",
+      "照片快门": "电子前帘 1/4000–30 秒；电子快门最快 1/16000 秒（仅 Tv 或 M 等符合条件时）；支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW、C-RAW",
+      "机身防抖": "无"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Canon",
+    "model": "Canon EOS R8 Mark II",
+    "aliases": [
+      "EOS R8 Mark II",
+      "Canon R8 Mark II",
+      "佳能 EOS R8 Mark II",
+      "佳能 R8 Mark II",
+      "R8 Mark II",
+      "R8 II",
+      "R8M2"
+    ],
+    "source": "Canon · Canon EOS R8 Mark II 官方规格",
+    "url": "https://www.canon.com.cn/product/r8ii/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "传感器": "全画幅 CMOS，约 2420 万有效像素",
+      "拍摄模式": "场景智能自动、P、Tv、Av、M、B 门",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–102400，可扩展至 50–204800；高光色调优先和 HDR PQ 下有限制",
+      "照片快门": "电子前帘 1/4000–30 秒；电子快门最快 1/16000 秒，受曝光模式及设置限制；支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW、C-RAW",
+      "机身防抖": "支持，能与兼容镜头的光学防抖联动"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Canon",
+    "model": "Canon EOS R6 Mark III",
+    "aliases": [
+      "EOS R6 Mark III",
+      "Canon R6 Mark III",
+      "佳能 EOS R6 Mark III",
+      "佳能 R6 Mark III",
+      "R6 Mark III",
+      "R6 III",
+      "R6M3"
+    ],
+    "source": "Canon · Canon EOS R6 Mark III 官方规格",
+    "url": "https://www.canon.com.cn/product/r6iii/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "传感器": "全画幅 CMOS，约 3250 万有效像素",
+      "拍摄模式": "场景智能自动、P、Tv、Av、M、B 门",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–64000，可扩展至 50–102400；高光色调优先和 HDR PQ 下有限制",
+      "照片快门": "机械或电子前帘 1/8000–30 秒；电子快门最快 1/16000 秒，受曝光模式及设置限制；支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW、C-RAW",
+      "机身防抖": "支持机身防抖，具体效果随镜头和条件变化"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Sony",
+    "model": "Sony α7R VI",
+    "aliases": [
+      "Alpha 7R VI",
+      "A7R VI",
+      "A7R6",
+      "ILCE-7RM6",
+      "索尼 A7R6"
+    ],
+    "source": "Sony · α7R VI 官方规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7rm6/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "传感器": "全画幅全堆栈式 Exmor RS CMOS，照片最高约 6680 万有效像素",
+      "拍摄模式": "智能自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–32000，可扩展至 50–102400；自动 100–12800，可设上下限",
+      "照片快门": "机械和电子快门 1/8000–30 秒；机械快门支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW（ARW）",
+      "机身防抖": "五轴传感器位移防抖，效果随镜头和条件变化"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Sony · α7R VI 官方使用手册",
+        "url": "https://helpguide.sony.net/ilc/2620/v1/en/contents/202h_still_movie_sq_dial.html"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Sony",
+    "model": "Sony α7R V",
+    "aliases": [
+      "Alpha 7R V",
+      "A7R V",
+      "A7R5",
+      "ILCE-7RM5",
+      "索尼 A7R5"
+    ],
+    "source": "Sony · α7R V 官方规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-body/ilce-7rm5/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "传感器": "全画幅背照式 Exmor R CMOS，照片最高约 6100 万有效像素",
+      "拍摄模式": "智能自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–32000，可扩展至 50–102400；自动 100–12800，可设上下限",
+      "照片快门": "机械或电子快门 1/8000–30 秒；机械快门支持 B 门",
+      "照片格式": "JPEG、HEIF、RAW（ARW）",
+      "机身防抖": "五轴传感器位移防抖，效果随镜头和条件变化"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Sony",
+    "model": "Sony ZV-E10 II",
+    "aliases": [
+      "ZV-E10 II",
+      "ZV-E10M2",
+      "索尼 ZV-E10 二代"
+    ],
+    "source": "Sony · ZV-E10 II 官方规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-zv-e-series/zv-e10m2/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "传感器": "APS-C 背照式 Exmor R CMOS，照片最高约 2600 万有效像素",
+      "拍摄模式": "智能自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–32000，可扩展至 50–102400；自动 100–6400，可设上下限",
+      "照片快门": "电子快门 1/8000–30 秒",
+      "照片格式": "JPEG、HEIF、RAW（ARW）",
+      "机身防抖": "照片可用镜头防抖；视频另支持电子防抖"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Sony ZV-E10 II 官方使用手册",
+        "url": "https://helpguide.sony.net/ilc/2430/v1/en/contents/221h_shootingmode.html"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Sony",
+    "model": "Sony α6700",
+    "aliases": [
+      "A6700",
+      "索尼 A6700",
+      "索尼 α6700",
+      "Sony A6700",
+      "Alpha 6700",
+      "ILCE-6700"
+    ],
+    "source": "Sony · α6700 官方规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-6000-series/ilce-6700/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "传感器": "APS-C 背照式 CMOS，约 2600 万有效像素",
+      "拍摄模式": "智能自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–32000，可扩展至 50–102400；自动 100–6400，可设上下限",
+      "照片快门": "机械快门 1/4000–30 秒、B 门；电子快门 1/8000–30 秒",
+      "照片格式": "JPEG、HEIF、RAW",
+      "机身防抖": "五轴传感器位移，效果随镜头变化"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Sony",
+    "model": "Sony α7C II",
+    "aliases": [
+      "Sony A7C II",
+      "Alpha 7C II",
+      "索尼 A7C II",
+      "索尼 α7C II",
+      "A7C2",
+      "A7C II",
+      "ILCE-7CM2"
+    ],
+    "source": "Sony · α7C II 官方规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7cm2/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "传感器": "全画幅背照式 CMOS，约 3300 万有效像素",
+      "拍摄模式": "智能自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–51200，可扩展至 50–204800；自动 100–12800，可设上下限",
+      "照片快门": "机械快门 1/4000–30 秒、B 门；电子快门 1/8000–30 秒",
+      "照片格式": "JPEG、HEIF、RAW",
+      "机身防抖": "五轴传感器位移，效果随镜头变化"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Sony · α7C II 官方使用手册",
+        "url": "https://service.sony.com.cn/Enjoyment/ILCE-7CM2/02.html"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Sony",
+    "model": "Sony α7 V",
+    "aliases": [
+      "Sony A7 V",
+      "索尼 A7 V",
+      "索尼 α7 V",
+      "A7 V",
+      "A7M5",
+      "Alpha 7 V",
+      "ILCE-7M5"
+    ],
+    "source": "Sony · α7 V 官方规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m5/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "传感器": "全画幅部分堆栈式 CMOS，约 3300 万有效像素",
+      "拍摄模式": "智能自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–51200，可扩展至 50–204800；自动 100–12800，可设上下限",
+      "照片快门": "机械快门 1/8000–30 秒、B 门；电子快门 1/16000–30 秒",
+      "照片格式": "JPEG、HEIF、RAW",
+      "机身防抖": "五轴传感器位移，效果随镜头变化"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Sony · α7 V 官方使用手册",
+        "url": "https://helpguide.sony.net/ilc/2540/v1/en/print.pdf"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Nikon",
+    "model": "Nikon Z 8",
+    "aliases": [
+      "Z 8",
+      "Z8",
+      "尼康 Z8"
+    ],
+    "source": "Nikon · Z 8 官方规格",
+    "url": "https://onlinemanual.nikonimglib.com/z8/en/specifications_375.html",
+    "specs": {
+      "卡口": "Nikon Z",
+      "传感器": "FX 全画幅堆栈式 CMOS，约 4570 万有效像素",
+      "拍摄模式": "P、S、A、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 64–25600，可扩展至等效 32–102400；HLG 时最低为 400",
+      "照片快门": "电子快门 1/32000–30 秒；M 档可延长至 900 秒，支持 B 门和 T 门",
+      "照片格式": "JPEG、HEIF、NEF（RAW）",
+      "机身防抖": "五轴机身传感器位移防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Nikon",
+    "model": "Nikon Z fc",
+    "aliases": [
+      "Z fc",
+      "Zfc",
+      "尼康 Z fc"
+    ],
+    "source": "Nikon · Z fc 官方规格",
+    "url": "https://onlinemanual.nikonimglib.com/zfc/en/pages/15-08.html",
+    "specs": {
+      "卡口": "Nikon Z",
+      "传感器": "DX（APS-C）CMOS，约 2090 万有效像素",
+      "拍摄模式": "自动、P、S、A、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–51200，可扩展至等效 204800",
+      "照片快门": "快门拨盘 1/4000–4 秒；主指令拨盘 1/4000–30 秒，M 档可延长至 900 秒；支持 B 门和 T 门",
+      "照片格式": "JPEG、NEF（RAW）",
+      "机身防抖": "照片可用兼容镜头防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Nikon",
+    "model": "Nikon Z 30",
+    "aliases": [
+      "Z 30",
+      "Z30",
+      "尼康 Z30"
+    ],
+    "source": "Nikon · Z 30 官方规格",
+    "url": "https://onlinemanual.nikonimglib.com/z30/en/15-08.html",
+    "specs": {
+      "卡口": "Nikon Z",
+      "传感器": "DX（APS-C）CMOS，约 2090 万有效像素",
+      "拍摄模式": "自动、P、S、A、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–51200，可扩展至等效 204800",
+      "照片快门": "1/4000–30 秒，支持 B 门和 T 门",
+      "照片格式": "JPEG、NEF（RAW）",
+      "机身防抖": "照片可用兼容镜头防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Nikon",
+    "model": "Nikon Z50II",
+    "aliases": [
+      "Z50II",
+      "Z50 II",
+      "Z50 2",
+      "尼康 Z50II",
+      "尼康 Z50 II"
+    ],
+    "source": "Nikon · Nikon Z50II 官方规格",
+    "url": "https://www.nikonusa.com/p/z50ii/1786/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "传感器": "DX（APS-C）CMOS，约 2090 万有效像素",
+      "拍摄模式": "自动、P、S、A、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–51200；可上扩至等效 204800；HLG 时最低为 400",
+      "照片快门": "1/4000–30 秒，M 档可延长至 900 秒；支持 B 门和 T 门",
+      "照片格式": "JPEG、NEF（RAW）",
+      "机身防抖": "无传感器位移防抖，可使用兼容的镜头防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Nikon",
+    "model": "Nikon Z5II",
+    "aliases": [
+      "Z5II",
+      "Z5 II",
+      "Z5 2",
+      "尼康 Z5II",
+      "尼康 Z5 II"
+    ],
+    "source": "Nikon · Nikon Z5II 官方规格",
+    "url": "https://www.nikonusa.com/p/z5ii/2018/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "传感器": "FX 全画幅背照式 CMOS，约 2450 万有效像素",
+      "拍摄模式": "自动、P、S、A、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–64000，可扩展至等效 50–204800；HLG 时最低为 400",
+      "照片快门": "机械和电子快门 1/8000–30 秒；电子前帘最快 1/2000 秒；M 档可延长至 900 秒，支持 B 门和 T 门",
+      "照片格式": "JPEG、NEF（RAW）",
+      "机身防抖": "机身传感器位移防抖，效果随镜头和设置变化"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Nikon",
+    "model": "Nikon Z6III",
+    "aliases": [
+      "Z6III",
+      "Z6 III",
+      "Z6 3",
+      "尼康 Z6III",
+      "尼康 Z6 III"
+    ],
+    "source": "Nikon · Nikon Z6III 官方规格",
+    "url": "https://www.nikonusa.com/p/z6iii/1890/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "传感器": "FX 全画幅部分堆栈式 CMOS，约 2450 万有效像素",
+      "拍摄模式": "自动、P、S、A、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–64000，可扩展至等效 50–204800；HLG 时最低为 400",
+      "照片快门": "机械快门最快 1/8000 秒，电子快门最快 1/16000 秒；常规最慢 30 秒，M 档可延长至 900 秒，支持 B 门和 T 门",
+      "照片格式": "JPEG、NEF（RAW）",
+      "机身防抖": "五轴机身防抖，具体效果随镜头和设置变化"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "Nikon",
+    "model": "Nikon Z f",
+    "aliases": [
+      "Z f",
+      "Zf",
+      "尼康 Z f",
+      "尼康 Zf"
+    ],
+    "source": "Nikon · Nikon Z f 官方规格",
+    "url": "https://www.nikonusa.com/p/z-f/1763/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "传感器": "FX 全画幅背照式 CMOS，约 2450 万有效像素",
+      "拍摄模式": "自动、P、S、A、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–64000，可扩展至等效 50–204800；HLG 时最低为 400",
+      "照片快门": "快门拨盘 1/8000–4 秒；主指令拨盘 1/8000–30 秒，M 档可延长至 900 秒；支持 B 门和 T 门",
+      "照片格式": "JPEG、NEF（RAW）",
+      "机身防抖": "五轴机身防抖，具体效果随镜头和设置变化"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "FUJIFILM",
+    "model": "FUJIFILM X-E5",
+    "aliases": [
+      "X-E5",
+      "XE5",
+      "富士 X-E5"
+    ],
+    "source": "FUJIFILM · X-E5 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/cameras/x-e5/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "传感器": "APS-C X-Trans CMOS 5 HR，约 4020 万有效像素",
+      "拍摄模式": "P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 125–12800，可扩展至 64、80、100、25600、51200",
+      "照片快门": "机械快门最快 1/4000 秒；电子快门最快 1/180000 秒；S/M 档最慢 15 分钟，机械 B 门最长约 60 分钟",
+      "照片格式": "JPEG、HEIF、RAW（RAF）",
+      "机身防抖": "五轴机身传感器位移防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "FUJIFILM",
+    "model": "FUJIFILM X-T30 III",
+    "aliases": [
+      "X-T30 III",
+      "XT30III",
+      "X-T30 3",
+      "富士 X-T30 III"
+    ],
+    "source": "FUJIFILM · X-T30 III 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/cameras/x-t30-iii/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "传感器": "APS-C X-Trans CMOS 4，约 2610 万有效像素",
+      "拍摄模式": "自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 160–12800，可扩展至 80、100、125、25600、51200",
+      "照片快门": "机械快门最快 1/4000 秒；电子快门最快 1/32000 秒；S/M 档最慢 15 分钟，机械 B 门最长约 60 分钟",
+      "照片格式": "JPEG、HEIF、RAW（RAF）",
+      "机身防抖": "无机身传感器位移防抖；电子防抖仅限视频"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "FUJIFILM X-T30 III 官方快速上手",
+        "url": "https://www.fujifilm-x.com/en-gb/learning-centre/quick-start-guide-fujifilm-x-t30-iii/"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "FUJIFILM",
+    "model": "FUJIFILM X-M5",
+    "aliases": [
+      "X-M5",
+      "XM5",
+      "富士 X-M5",
+      "富士 XM5"
+    ],
+    "source": "FUJIFILM X-M5 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/cameras/x-m5/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "传感器": "APS-C X-Trans CMOS 4，约 2610 万有效像素",
+      "拍摄模式": "自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 160–12800，扩展挡位 80、100、125、25600、51200",
+      "照片快门": "机械快门最快 1/4000 秒；电子快门最快 1/32000 秒；S/M 档最慢 15 分钟，机械 B 门最长约 60 分钟",
+      "照片格式": "JPEG、HEIF、RAW（RAF）",
+      "机身防抖": "无机身传感器位移防抖；电子防抖仅限视频"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "FUJIFILM X-M5 官方使用手册",
+        "url": "https://fujifilm-dsc.com/zhs/manual/x-m5/x-m5_manual_zhs_s_f.pdf"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "FUJIFILM",
+    "model": "FUJIFILM X-T50",
+    "aliases": [
+      "X-T50",
+      "XT50",
+      "富士 X-T50",
+      "富士 XT50"
+    ],
+    "source": "FUJIFILM X-T50 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/cameras/x-t50/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "传感器": "APS-C X-Trans CMOS 5 HR，约 4020 万有效像素",
+      "拍摄模式": "自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 125–12800，扩展挡位 64、80、100、25600、51200",
+      "照片快门": "机械快门最快 1/4000 秒；电子快门最快 1/180000 秒；S/M 档最慢 15 分钟，机械 B 门最长约 60 分钟",
+      "照片格式": "JPEG、HEIF、RAW（RAF）",
+      "机身防抖": "五轴传感器位移"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "FUJIFILM X-T50 官方使用手册",
+        "url": "https://app.fujifilm-dsc.com/zhs/manual/x-t50/taking_photo/shooting_mode/"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "FUJIFILM",
+    "model": "FUJIFILM X-S20",
+    "aliases": [
+      "X-S20",
+      "XS20",
+      "富士 X-S20",
+      "富士 XS20"
+    ],
+    "source": "FUJIFILM X-S20 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/cameras/x-s20/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "传感器": "APS-C X-Trans CMOS 4，约 2610 万有效像素",
+      "拍摄模式": "自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 160–12800，扩展挡位 80、100、125、25600、51200",
+      "照片快门": "机械快门最快 1/4000 秒；电子快门最快 1/32000 秒；S/M 档最慢 15 分钟，机械 B 门最长约 60 分钟",
+      "照片格式": "JPEG、HEIF、RAW（RAF）",
+      "机身防抖": "五轴传感器位移"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "FUJIFILM X-S20 官方使用手册",
+        "url": "https://fujifilm-dsc.com/zhs/manual/x-s20/about_this_camera/parts/"
+      }
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "FUJIFILM",
+    "model": "FUJIFILM X-T5",
+    "aliases": [
+      "X-T5",
+      "XT5",
+      "富士 X-T5",
+      "富士 XT5"
+    ],
+    "source": "FUJIFILM X-T5 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/cameras/x-t5/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "传感器": "APS-C X-Trans CMOS 5 HR，约 4020 万有效像素",
+      "拍摄模式": "P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 125–12800，扩展挡位 64、80、100、25600、51200",
+      "照片快门": "机械快门最快 1/8000 秒；电子快门最快 1/180000 秒；S/M 档最慢 15 分钟，机械 B 门最长约 60 分钟",
+      "照片格式": "JPEG、HEIF、RAW（RAF）",
+      "机身防抖": "五轴传感器位移"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "brand": "FUJIFILM",
+    "model": "FUJIFILM X100VI",
+    "aliases": [
+      "X100VI",
+      "X100 VI",
+      "富士 X100VI",
+      "富士 X100 VI"
+    ],
+    "source": "FUJIFILM X100VI 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/cameras/x100vi/specifications/",
+    "specs": {
+      "传感器": "APS-C X-Trans CMOS 5 HR，约 4020 万有效像素",
+      "拍摄模式": "P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 125–12800，扩展挡位 64、80、100、25600、51200",
+      "照片快门": "镜间机械快门最快 1/4000 秒；电子快门最快 1/180000 秒；S/M 档最慢 15 分钟",
+      "照片格式": "JPEG、HEIF、RAW（RAF）",
+      "机身防抖": "五轴传感器位移",
+      "内置镜头": "固定 23 mm f/2（等效 35 mm）",
+      "内置滤镜": "4 档 ND"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "model": "Apple iPhone 15 Pro",
+    "aliases": [
+      "iPhone 15 Pro",
+      "苹果 15 Pro",
+      "苹果 iPhone 15 Pro"
+    ],
+    "source": "Apple · iPhone 15 Pro 技术规格",
+    "url": "https://support.apple.com/en-us/111829",
+    "specs": {
+      "可用镜头": "超广角、主摄、3× 长焦",
+      "焦段": "等效 13、24、77 mm；2× 为主摄提供的 48 mm 取景",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.78、3× 长焦 f/2.8",
+      "后摄像素": "主摄 4800 万；超广角和长焦各 1200 万",
+      "拍摄模式": "自动模式（Apple 原生相机的拍照模式）",
+      "拍摄功能": "夜间模式、人像、微距、连拍；主摄传感器位移防抖，3× 长焦光学防抖",
+      "照片格式": "HEIF、JPEG、DNG（Apple ProRAW）",
+      "视频": "4K Dolby Vision 最高 60 fps；ProRes 4K 60 fps 需外部录制；支持 Log",
+      "操作能力": "RAW"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机使用手册",
+        "url": "https://support.apple.com/en-euro/guide/iphone/iph3dc593597/ios"
+      }
+    },
+    "brand": "Apple",
+    "series": "iPhone Pro",
+    "generation": 15
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "model": "Apple iPhone 15 Pro Max",
+    "aliases": [
+      "iPhone 15 Pro Max",
+      "苹果 15 Pro Max",
+      "苹果 iPhone 15 Pro Max"
+    ],
+    "source": "Apple · iPhone 15 Pro Max 技术规格",
+    "url": "https://support.apple.com/en-us/111828",
+    "specs": {
+      "可用镜头": "超广角、主摄、5× 长焦",
+      "焦段": "等效 13、24、120 mm；2× 为主摄提供的 48 mm 取景",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.78、5× 长焦 f/2.8",
+      "后摄像素": "主摄 4800 万；超广角和长焦各 1200 万",
+      "拍摄模式": "自动模式（Apple 原生相机的拍照模式）",
+      "拍摄功能": "夜间模式、人像、微距、连拍；主摄和 5× 长焦均支持传感器位移防抖",
+      "照片格式": "HEIF、JPEG、DNG（Apple ProRAW）",
+      "视频": "4K Dolby Vision 最高 60 fps；ProRes 4K 60 fps 需外部录制；支持 Log",
+      "操作能力": "RAW"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机使用手册",
+        "url": "https://support.apple.com/en-euro/guide/iphone/iph3dc593597/ios"
+      }
+    },
+    "brand": "Apple",
+    "series": "iPhone Pro",
+    "generation": 15
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "model": "Sony α7 IV",
+    "aliases": [
+      "Sony A7 IV",
+      "索尼 A7 IV",
+      "A7 IV",
+      "Alpha 7 IV",
+      "A7M4",
+      "索尼 A7M4",
+      "ILCE-7M4"
+    ],
+    "source": "Sony Support · ILCE-7M4 Specifications",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "传感器": "35 mm 全画幅背照式 CMOS，约 3300 万有效像素",
+      "拍摄模式": "自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–51200；扩展 50–204800；自动 100–12800，范围可设",
+      "照片快门": "1/8000–30 秒，支持 B 门",
+      "对焦": "混合自动对焦；照片支持人、动物和鸟类眼部识别",
+      "机身防抖": "五轴传感器位移；效果受镜头和设置影响",
+      "连拍": "Hi+ 最高约 10 张/秒，受文件格式等条件影响",
+      "外接闪光": "Sony 多接口热靴；标称同步全画幅 1/250 秒，APS-C 1/320 秒",
+      "照片格式": "JPEG、HEIF、RAW"
+    },
+    "brand": "Sony"
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "brand": "DJI",
+    "model": "DJI Osmo 360",
+    "aliases": [
+      "Osmo 360",
+      "大疆 Osmo 360",
+      "Osmo 360 一代"
+    ],
+    "source": "DJI · Osmo 360 官方规格",
+    "url": "https://www.dji.com/360/specs",
+    "specs": {
+      "传感器": "1/1.1 英寸 CMOS",
+      "最大光圈": "f/1.9",
+      "对焦范围": "0.35 m 至无穷远",
+      "照片模式": "360° 全景照片、单镜头拍摄",
+      "照片分辨率": "360° 全景 15520 × 7760；单镜头 6400 × 4800",
+      "照片 ISO": "100–51200",
+      "照片快门": "电子快门 1/8000–30 秒",
+      "照片格式": "JPEG",
+      "视频": "360° 全景视频最高 8K 50 fps；单镜头常规视频最高 5K 60 fps",
+      "视频防抖": "RockSteady 3.0 或 HorizonSteady，受模式、视场和帧率限制",
+      "防水规格": "官方标称裸机 10 m；凸出式鱼眼镜头水下可能出现畸变或拼接错误"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "brand": "DJI",
+    "model": "DJI Osmo Nano",
+    "aliases": [
+      "Osmo Nano",
+      "DJI Nano",
+      "大疆 Nano"
+    ],
+    "source": "DJI · Osmo Nano 官方规格",
+    "url": "https://www.dji.com/nano/specs",
+    "specs": {
+      "传感器": "1/1.3 英寸 CMOS",
+      "视场角": "143°",
+      "最大光圈": "f/2.8",
+      "对焦范围": "0.35 m 至无穷远",
+      "照片模式": "单张、定时、连拍",
+      "照片分辨率": "6880 × 5160",
+      "照片 ISO": "100–25600",
+      "照片快门": "电子快门 1/8000–30 秒",
+      "照片格式": "JPEG、RAW",
+      "视频": "常规视频最高 4K 16:9 60 fps；慢动作最高 4K 120 fps",
+      "视频防抖": "RockSteady 3.0 或 HorizonBalancing，受模式、画幅和帧率限制",
+      "防水规格": "官方标称相机裸机 10 m，配多功能图传模块时为 IPX4 防泼溅"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "brand": "DJI",
+    "model": "DJI Osmo Action 6",
+    "aliases": [
+      "Osmo Action 6",
+      "Action 6",
+      "大疆 Action 6"
+    ],
+    "source": "DJI · Osmo Action 6 官方规格",
+    "url": "https://www.dji.com/cn/osmo-action-6/specs",
+    "specs": {
+      "传感器": "1/1.1 英寸 CMOS",
+      "视场角": "155°",
+      "镜头光圈": "f/2.0–f/4.0",
+      "对焦范围": "f/4.0 时 0.2 m 至无穷远",
+      "照片分辨率": "最高 7168 × 5376",
+      "照片 ISO": "100–25600",
+      "照片快门": "电子快门 1/8000–30 秒",
+      "照片格式": "JPEG、RAW",
+      "视频": "最高 8K 16:9 30 fps（受设置限制）；4K 最高 120 fps",
+      "视频防抖": "RockSteady 3.0/3.0+、HorizonBalancing、HorizonSteady；受分辨率、帧率及模式限制",
+      "防水规格": "官方标称裸机 20 m，配指定防水壳 60 m；按厂家要求密封"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "brand": "DJI",
+    "model": "DJI Osmo 360 II",
+    "aliases": [
+      "Osmo 360 II",
+      "Osmo 360 2",
+      "大疆 Osmo 360 二代"
+    ],
+    "source": "DJI · Osmo 360 II 官方规格",
+    "url": "https://www.dji.com/360-2/specs",
+    "specs": {
+      "传感器": "双 1/1.1 英寸方形 CMOS",
+      "照片模式": "360° 全景照片、单镜头拍摄",
+      "照片分辨率": "360° 全景照片最高 1.2 亿像素",
+      "视频": "360° 全景视频最高 8K 60 fps；支持 AI 超级夜景 2.0",
+      "操作能力": "全景取景与后期重新构图，支持 DJI Mimo 或 DJI Studio"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "model": "DJI Osmo Action 4",
+    "aliases": [
+      "Osmo Action 4",
+      "DJI Action 4",
+      "Action 4",
+      "大疆 Action 4",
+      "大疆 Osmo Action 4"
+    ],
+    "source": "DJI · Osmo Action 4 Specifications",
+    "url": "https://www.dji.com/osmo-action-4/specs",
+    "specs": {
+      "视场角": "155°",
+      "最大光圈": "f/2.8",
+      "对焦范围": "0.4 m 至无穷远",
+      "传感器": "1/1.3 英寸 CMOS",
+      "照片分辨率": "3648 × 2736",
+      "照片模式": "单张、定时",
+      "照片 ISO": "100–12800",
+      "照片快门": "电子快门 1/8000–30 秒",
+      "照片格式": "JPEG、RAW",
+      "视频": "4K 16:9 最高 120 fps；视频 ISO 100–12800",
+      "视频防抖": "RockSteady 3.0/3.0+ 和水平校正；模式、分辨率和帧率有限制",
+      "防水规格": "官方标称裸机 18 m，配指定防水壳 60 m；按厂家要求密封",
+      "拍摄模式": "自动模式、专业模式（照片 PRO 可以选自动曝光或手动曝光）"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "DJI · Osmo Action 4 使用手册",
+        "url": "https://dl.djicdn.com/downloads/DJI_Osmo_Action_4/UM/20230802/DJI_Osmo_Action_4_User_Manual_v1.0_en.pdf#page=13"
+      }
+    },
+    "brand": "DJI"
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF",
+    "series": "套头",
+    "model": "RF24-50mm F4.5-6.3 IS STM",
+    "aliases": [
+      "RF 24-50mm F4.5-6.3 IS STM",
+      "RF 24-50",
+      "Canon RF24-50mm F4.5-6.3 IS STM",
+      "佳能 RF24-50mm F4.5-6.3 IS STM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://www.canon.com.cn/product/rf2450f4563/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "全画幅",
+      "焦段": "24–50 mm",
+      "最大光圈": "f/4.5–6.3",
+      "滤镜口径": "58 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.30 m（24 mm）"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF",
+    "series": "套头",
+    "model": "RF24-105mm F4-7.1 IS STM",
+    "aliases": [
+      "RF 24-105mm F4-7.1 IS STM",
+      "RF 24-105 f/4-7.1 STM",
+      "Canon RF24-105mm F4-7.1 IS STM",
+      "佳能 RF24-105mm F4-7.1 IS STM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://www.canon.com.cn/product/rf24105f471isstm/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "全画幅",
+      "焦段": "24–105 mm",
+      "最大光圈": "f/4–7.1",
+      "滤镜口径": "67 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.20 m（24 mm，自动对焦）"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF-S",
+    "series": "套头",
+    "model": "RF-S18-45mm F4.5-6.3 IS STM",
+    "aliases": [
+      "RF-S 18-45mm F4.5-6.3 IS STM",
+      "RF-S 18-45",
+      "Canon RF-S18-45mm F4.5-6.3 IS STM",
+      "佳能 RF-S18-45mm F4.5-6.3 IS STM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://www.canon.com.cn/product/rfs1845f4563/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "APS-C（RF-S）",
+      "焦段": "18–45 mm",
+      "最大光圈": "f/4.5–6.3",
+      "滤镜口径": "49 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.20 m（18 mm，自动对焦）"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF-S",
+    "series": "套头",
+    "model": "RF-S18-150mm F3.5-6.3 IS STM",
+    "aliases": [
+      "RF-S 18-150mm F3.5-6.3 IS STM",
+      "RF-S 18-150",
+      "Canon RF-S18-150mm F3.5-6.3 IS STM",
+      "佳能 RF-S18-150mm F3.5-6.3 IS STM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://www.canon.com.cn/product/rfs18150f3563/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "APS-C（RF-S）",
+      "焦段": "18–150 mm",
+      "最大光圈": "f/3.5–6.3",
+      "滤镜口径": "55 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.17 m（18–35 mm）"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF",
+    "series": "定焦",
+    "model": "RF16mm F2.8 STM",
+    "aliases": [
+      "RF 16mm F2.8 STM",
+      "RF 16 f/2.8",
+      "Canon RF16mm F2.8 STM",
+      "佳能 RF16mm F2.8 STM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://www.canon.com.cn/product/rf16f28/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "全画幅",
+      "焦段": "16 mm",
+      "最大光圈": "f/2.8",
+      "滤镜口径": "43 mm",
+      "镜头防抖": "无",
+      "最近对焦距离": "0.13 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF",
+    "series": "定焦",
+    "model": "RF35mm F1.8 MACRO IS STM",
+    "aliases": [
+      "RF 35mm F1.8 MACRO IS STM",
+      "RF 35 f/1.8 Macro",
+      "Canon RF35mm F1.8 MACRO IS STM",
+      "佳能 RF35mm F1.8 MACRO IS STM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://www.canon.com.cn/product/rf35f18isstm/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "全画幅",
+      "焦段": "35 mm",
+      "最大光圈": "f/1.8",
+      "滤镜口径": "52 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.17 m",
+      "最大放大倍率": "0.5×"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF",
+    "series": "定焦",
+    "model": "RF50mm F1.8 STM",
+    "aliases": [
+      "RF 50mm F1.8 STM",
+      "RF 50 f/1.8",
+      "Canon RF50mm F1.8 STM",
+      "佳能 RF50mm F1.8 STM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://www.canon.com.cn/product/rf50f18stm/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "全画幅",
+      "焦段": "50 mm",
+      "最大光圈": "f/1.8",
+      "滤镜口径": "43 mm",
+      "镜头防抖": "无",
+      "最近对焦距离": "0.30 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF",
+    "series": "定焦",
+    "model": "RF85mm F2 MACRO IS STM",
+    "aliases": [
+      "RF 85mm F2 MACRO IS STM",
+      "RF 85 f/2 Macro",
+      "Canon RF85mm F2 MACRO IS STM",
+      "佳能 RF85mm F2 MACRO IS STM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://www.canon.com.cn/product/rf85f2isstm/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "全画幅",
+      "焦段": "85 mm",
+      "最大光圈": "f/2",
+      "滤镜口径": "67 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.35 m",
+      "最大放大倍率": "0.5×"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF",
+    "series": "变焦",
+    "model": "RF24-70mm F2.8 L IS USM",
+    "aliases": [
+      "RF 24-70mm F2.8 L IS USM",
+      "RF 24-70 f/2.8 L",
+      "Canon RF24-70mm F2.8 L IS USM",
+      "佳能 RF24-70mm F2.8 L IS USM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://m.canon.com.cn/product/rf2470f28lis/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "全画幅",
+      "焦段": "24–70 mm",
+      "最大光圈": "f/2.8",
+      "滤镜口径": "82 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.21 m（24 mm）"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF",
+    "series": "变焦",
+    "model": "RF24-105mm F4 L IS USM",
+    "aliases": [
+      "RF 24-105mm F4 L IS USM",
+      "RF 24-105 f/4 L",
+      "Canon RF24-105mm F4 L IS USM",
+      "佳能 RF24-105mm F4 L IS USM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://m.canon.com.cn/product/rf24105f4lis/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "全画幅",
+      "焦段": "24–105 mm",
+      "最大光圈": "f/4",
+      "滤镜口径": "77 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.45 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF",
+    "series": "变焦",
+    "model": "RF70-200mm F4 L IS USM",
+    "aliases": [
+      "RF 70-200mm F4 L IS USM",
+      "RF 70-200 f/4 L",
+      "Canon RF70-200mm F4 L IS USM",
+      "佳能 RF70-200mm F4 L IS USM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://m.canon.com.cn/product/rf70200f4lis/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "全画幅",
+      "焦段": "70–200 mm",
+      "最大光圈": "f/4",
+      "滤镜口径": "77 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.60 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Canon",
+    "mount": "Canon RF-S",
+    "series": "变焦",
+    "model": "RF-S10-18mm F4.5-6.3 IS STM",
+    "aliases": [
+      "RF-S 10-18mm F4.5-6.3 IS STM",
+      "RF-S 10-18",
+      "Canon RF-S10-18mm F4.5-6.3 IS STM",
+      "佳能 RF-S10-18mm F4.5-6.3 IS STM"
+    ],
+    "source": "Canon 官方产品规格",
+    "url": "https://www.canon.com.cn/product/rfs1018f4563/spec.html",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头画幅": "APS-C（RF-S）",
+      "焦段": "10–18 mm",
+      "最大光圈": "f/4.5–6.3",
+      "滤镜口径": "49 mm",
+      "镜头防抖": "有",
+      "最近对焦距离": "0.14 m（自动对焦）"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "套头",
+    "model": "E PZ 16-50mm F3.5-5.6 OSS",
+    "aliases": [
+      "SELP1650",
+      "E PZ 16-50mm F3.5-5.6 OSS",
+      "E PZ 16-50mm F3.5-5.6 OSS I",
+      "Sony 16-50 OSS 一代",
+      "索尼 16-50 OSS 一代",
+      "Sony E PZ 16-50mm F3.5-5.6 OSS"
+    ],
+    "source": "Sony Support · SELP1650 技术规格",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/selp1650/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "APS-C",
+      "焦段": "16–50 mm",
+      "最大光圈": "f/3.5–5.6",
+      "滤镜口径": "40.5 mm",
+      "APS-C 等效焦段": "24–75 mm",
+      "最近对焦距离": "0.25 m（广角端）；0.30 m（长焦端）",
+      "镜头防抖": "OSS 光学防抖",
+      "变焦方式": "电动变焦"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "套头",
+    "model": "E PZ 16-50mm F3.5-5.6 OSS II",
+    "aliases": [
+      "SELP16502",
+      "E PZ 16-50mm F3.5-5.6 OSS II",
+      "E PZ 16-50mm F3.5-5.6 OSS Ⅱ",
+      "Sony 16-50 OSS II",
+      "索尼 16-50 OSS 二代",
+      "Sony E PZ 16-50mm F3.5-5.6 OSS II"
+    ],
+    "source": "Sony Support · SELP16502 技术规格",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/selp16502/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "APS-C",
+      "焦段": "16–50 mm",
+      "最大光圈": "f/3.5–5.6",
+      "滤镜口径": "40.5 mm",
+      "APS-C 等效焦段": "24–75 mm",
+      "最近对焦距离": "0.25 m（广角端）；0.30 m（长焦端）",
+      "镜头防抖": "OSS 光学防抖",
+      "变焦方式": "电动变焦"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "套头",
+    "model": "E 18-135mm F3.5-5.6 OSS",
+    "aliases": [
+      "SEL18135",
+      "E 18-135mm F3.5-5.6 OSS",
+      "Sony E 18-135 OSS",
+      "索尼 E 18-135 OSS",
+      "索尼 18-135mm F3.5-5.6",
+      "Sony E 18-135mm F3.5-5.6 OSS"
+    ],
+    "source": "Sony Support · SEL18135 技术规格",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel18135/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "APS-C",
+      "焦段": "18–135 mm",
+      "最大光圈": "f/3.5–5.6",
+      "滤镜口径": "55 mm",
+      "APS-C 等效焦段": "27–202.5 mm",
+      "最近对焦距离": "0.45 m",
+      "镜头防抖": "OSS 光学防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "套头",
+    "model": "FE 28-60mm F4-5.6",
+    "aliases": [
+      "SEL2860",
+      "FE 28-60mm F4-5.6",
+      "Sony FE 28-60 F4-5.6",
+      "索尼 FE 28-60mm F4-5.6",
+      "Sony FE 28-60mm F4-5.6"
+    ],
+    "source": "Sony Support · SEL2860 技术规格",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel2860/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "全画幅",
+      "焦段": "28–60 mm",
+      "最大光圈": "f/4–5.6",
+      "滤镜口径": "40.5 mm",
+      "APS-C 等效焦段": "42–90 mm",
+      "最近对焦距离": "0.30 m（广角端）；0.45 m（长焦端）",
+      "镜头防抖": "无镜头防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "套头",
+    "model": "FE 28-70mm F3.5-5.6 OSS",
+    "aliases": [
+      "SEL2870",
+      "FE 28-70mm F3.5-5.6 OSS",
+      "FE 28-70mm F3.5-5.6 OSS I",
+      "Sony FE 28-70 OSS 一代",
+      "索尼 FE 28-70 OSS 一代",
+      "Sony FE 28-70mm F3.5-5.6 OSS"
+    ],
+    "source": "Sony Support · SEL2870 技术规格",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel2870/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "全画幅",
+      "焦段": "28–70 mm",
+      "最大光圈": "f/3.5–5.6",
+      "滤镜口径": "55 mm",
+      "APS-C 等效焦段": "42–105 mm",
+      "最近对焦距离": "0.30 m（广角端）；0.45 m（长焦端）",
+      "镜头防抖": "OSS 光学防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "套头",
+    "model": "FE 28-70mm F3.5-5.6 OSS II",
+    "aliases": [
+      "SEL28702",
+      "FE 28-70mm F3.5-5.6 OSS II",
+      "FE 28-70mm F3.5-5.6 OSS Ⅱ",
+      "Sony FE 28-70 OSS II",
+      "索尼 FE 28-70 OSS 二代",
+      "Sony FE 28-70mm F3.5-5.6 OSS II"
+    ],
+    "source": "Sony Support · SEL28702 技术规格",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel28702/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "全画幅",
+      "焦段": "28–70 mm",
+      "最大光圈": "f/3.5–5.6",
+      "滤镜口径": "55 mm",
+      "APS-C 等效焦段": "42–105 mm",
+      "最近对焦距离": "0.30 m（广角端）；0.45 m（长焦端）",
+      "镜头防抖": "OSS 光学防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "model": "FE 85mm F1.8",
+    "aliases": [
+      "SEL85F18",
+      "FE 85mm F1.8",
+      "索尼 FE 85mm F1.8",
+      "索尼 85mm F1.8",
+      "85mm F1.8",
+      "Sony FE 85mm F1.8"
+    ],
+    "source": "Sony Support · SEL85F18 Specifications",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel85f18/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "焦段": "85 mm",
+      "最大光圈": "f/1.8",
+      "滤镜口径": "67 mm",
+      "最近对焦距离": "0.8 m",
+      "镜头画幅": "35 mm 全画幅；APS-C 等效视角约 127.5 mm",
+      "最小光圈": "f/22",
+      "最大放大倍率": "0.13×",
+      "镜头防抖": "无镜头防抖，可搭配有防抖功能的机身",
+      "重量": "371 g"
+    },
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "定焦"
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "定焦",
+    "model": "E 35mm F1.8 OSS",
+    "aliases": [
+      "SEL35F18",
+      "E 35mm F1.8 OSS",
+      "Sony E 35 F1.8 OSS",
+      "索尼 E 35mm F1.8 OSS",
+      "Sony E 35mm F1.8 OSS"
+    ],
+    "source": "Sony Support · SEL35F18 技术规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-lenses-sel/sel35f18/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "APS-C",
+      "焦段": "35 mm",
+      "最大光圈": "f/1.8",
+      "滤镜口径": "49 mm",
+      "APS-C 等效焦段": "52.5 mm",
+      "最近对焦距离": "0.30 m",
+      "镜头防抖": "OSS 光学防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "定焦",
+    "model": "FE 35mm F1.8",
+    "aliases": [
+      "SEL35F18F",
+      "FE 35mm F1.8",
+      "Sony FE 35 F1.8",
+      "索尼 FE 35mm F1.8",
+      "Sony FE 35mm F1.8"
+    ],
+    "source": "Sony Support · SEL35F18F 技术规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-lenses-sel/sel35f18f/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "全画幅",
+      "焦段": "35 mm",
+      "最大光圈": "f/1.8",
+      "滤镜口径": "55 mm",
+      "APS-C 等效焦段": "52.5 mm",
+      "最近对焦距离": "0.22 m",
+      "镜头防抖": "无镜头防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "定焦",
+    "model": "FE 50mm F1.8",
+    "aliases": [
+      "SEL50F18F",
+      "FE 50mm F1.8",
+      "Sony FE 50 F1.8",
+      "索尼 FE 50mm F1.8",
+      "Sony FE 50mm F1.8"
+    ],
+    "source": "Sony Support · SEL50F18F 技术规格",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel50f18f/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "全画幅",
+      "焦段": "50 mm",
+      "最大光圈": "f/1.8",
+      "滤镜口径": "49 mm",
+      "APS-C 等效焦段": "75 mm",
+      "最近对焦距离": "0.45 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "model": "FE 24-70mm F2.8 GM II",
+    "aliases": [
+      "SEL2470GM2",
+      "索尼 24-70 GM2",
+      "索尼 2470GM2",
+      "24-70 GM II",
+      "Sony FE 24-70mm F2.8 GM II"
+    ],
+    "source": "Sony Support · SEL2470GM2 技术规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/sel2470gm2/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "35 mm 全画幅",
+      "焦段": "24–70 mm",
+      "APS-C 等效焦段": "36–105 mm",
+      "最大光圈": "恒定 f/2.8",
+      "最小光圈": "f/22",
+      "滤镜口径": "82 mm",
+      "最近对焦距离": "0.21 m（24 mm）；0.30 m（70 mm）",
+      "最大放大倍率": "0.32×",
+      "镜头防抖": "无镜头防抖，可搭配有防抖功能的机身",
+      "重量": "695 g"
+    },
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "变焦"
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "model": "FE 24-70mm F2.8 GM",
+    "aliases": [
+      "SEL2470GM",
+      "索尼 24-70 GM 一代",
+      "索尼 2470GM",
+      "Sony FE 24-70mm F2.8 GM"
+    ],
+    "source": "Sony · SEL2470GM 技术规格",
+    "url": "https://www.sony.com/en-om/electronics/camera-lenses/sel2470gm/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "35 mm 全画幅",
+      "焦段": "24–70 mm",
+      "APS-C 等效焦段": "36–105 mm",
+      "最大光圈": "恒定 f/2.8",
+      "最小光圈": "f/22",
+      "滤镜口径": "82 mm",
+      "最近对焦距离": "0.38 m",
+      "最大放大倍率": "0.24×",
+      "镜头防抖": "无镜头防抖，可搭配有防抖功能的机身",
+      "重量": "886 g"
+    },
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "变焦"
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "变焦",
+    "model": "FE 20-70mm F4 G",
+    "aliases": [
+      "SEL2070G",
+      "FE 20-70mm F4 G",
+      "Sony FE 20-70 F4 G",
+      "索尼 FE 20-70mm F4 G",
+      "Sony FE 20-70mm F4 G"
+    ],
+    "source": "Sony Support · SEL2070G 技术规格",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel2070g/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "全画幅",
+      "焦段": "20–70 mm",
+      "最大光圈": "f/4",
+      "滤镜口径": "72 mm",
+      "APS-C 等效焦段": "30–105 mm",
+      "最近对焦距离": "0.30 m（广角端，AF）；0.25 m（长焦端，AF）",
+      "镜头防抖": "无镜头防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Sony",
+    "mount": "Sony E",
+    "series": "变焦",
+    "model": "FE 70-200mm F4 Macro G OSS II",
+    "aliases": [
+      "SEL70200G2",
+      "FE 70-200mm F4 Macro G OSS II",
+      "FE 70-200mm F4 Macro G OSS Ⅱ",
+      "Sony 70-200 F4 G II",
+      "索尼 70-200 F4 G 二代",
+      "Sony FE 70-200mm F4 Macro G OSS II"
+    ],
+    "source": "Sony Support · SEL70200G2 技术规格",
+    "url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel70200g2/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "镜头画幅": "全画幅",
+      "焦段": "70–200 mm",
+      "最大光圈": "f/4",
+      "滤镜口径": "72 mm",
+      "APS-C 等效焦段": "105–300 mm",
+      "最近对焦距离": "0.26–0.42 m",
+      "镜头防抖": "OSS 光学防抖",
+      "最大放大倍率": "0.5×"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "套头",
+    "model": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+    "aliases": [
+      "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
+      "Z DX 16-50",
+      "尼康 Z DX 16-50",
+      "Nikon NIKKOR Z DX 16-50mm f/3.5-6.3 VR"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://www.nikonusa.com/p/nikkor-z-dx-16-50mm-f35-63-vr/20084/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "APS-C",
+      "焦段": "16–50 mm",
+      "最大光圈": "f/3.5–6.3",
+      "滤镜口径": "46 mm",
+      "最近对焦距离": "0.20 m（24 mm）",
+      "功能": "镜头 VR 防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "套头",
+    "model": "NIKKOR Z 24-50mm f/4-6.3",
+    "aliases": [
+      "NIKKOR Z 24-50mm f/4-6.3",
+      "Z 24-50",
+      "尼康 Z 24-50",
+      "Nikon NIKKOR Z 24-50mm f/4-6.3"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://imaging.nikon.com/imaging/lineup/lens/z-mount/z_24-50mmf4-63/",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "全画幅",
+      "焦段": "24–50 mm",
+      "最大光圈": "f/4–6.3",
+      "滤镜口径": "52 mm",
+      "最近对焦距离": "0.35 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "套头",
+    "model": "NIKKOR Z 24-70mm f/4 S",
+    "aliases": [
+      "NIKKOR Z 24-70mm f/4 S",
+      "Z 24-70 F4",
+      "尼康 Z 24-70 F4",
+      "Nikon NIKKOR Z 24-70mm f/4 S"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://www.nikonusa.com/p/nikkor-z-24-70mm-f4-s/20072/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "全画幅",
+      "焦段": "24–70 mm",
+      "最大光圈": "f/4",
+      "滤镜口径": "72 mm",
+      "最近对焦距离": "0.30 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "定焦",
+    "model": "NIKKOR Z 28mm f/2.8",
+    "aliases": [
+      "NIKKOR Z 28mm f/2.8",
+      "Z 28 F2.8",
+      "尼康 Z 28 F2.8",
+      "Nikon NIKKOR Z 28mm f/2.8"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://imaging.nikon.com/imaging/lineup/lens/z-mount/z_28mmf28/",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "全画幅",
+      "焦段": "28 mm",
+      "最大光圈": "f/2.8",
+      "滤镜口径": "52 mm",
+      "最近对焦距离": "0.19 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "定焦",
+    "model": "NIKKOR Z 40mm f/2",
+    "aliases": [
+      "NIKKOR Z 40mm f/2",
+      "Z 40 F2",
+      "尼康 Z 40 F2",
+      "Nikon NIKKOR Z 40mm f/2"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://www.nikonusa.com/p/nikkor-z-40mm-f2/20102/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "全画幅",
+      "焦段": "40 mm",
+      "最大光圈": "f/2",
+      "滤镜口径": "52 mm",
+      "最近对焦距离": "0.29 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "定焦",
+    "model": "NIKKOR Z 50mm f/1.8 S",
+    "aliases": [
+      "NIKKOR Z 50mm f/1.8 S",
+      "Z 50 F1.8",
+      "尼康 Z 50 F1.8",
+      "Nikon NIKKOR Z 50mm f/1.8 S"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://imaging.nikon.com/imaging/lineup/lens/z-mount/z_50mmf18s/",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "全画幅",
+      "焦段": "50 mm",
+      "最大光圈": "f/1.8",
+      "滤镜口径": "62 mm",
+      "最近对焦距离": "0.40 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "定焦",
+    "model": "NIKKOR Z 85mm f/1.8 S",
+    "aliases": [
+      "NIKKOR Z 85mm f/1.8 S",
+      "Z 85 F1.8",
+      "尼康 Z 85 F1.8",
+      "Nikon NIKKOR Z 85mm f/1.8 S"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://www.nikonusa.com/p/nikkor-z-85mm-f18-s/20090/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "全画幅",
+      "焦段": "85 mm",
+      "最大光圈": "f/1.8",
+      "滤镜口径": "67 mm",
+      "最近对焦距离": "0.80 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "变焦",
+    "model": "NIKKOR Z DX 18-140mm f/3.5-6.3 VR",
+    "aliases": [
+      "NIKKOR Z DX 18-140mm f/3.5-6.3 VR",
+      "Z DX 18-140",
+      "尼康 Z DX 18-140",
+      "Nikon NIKKOR Z DX 18-140mm f/3.5-6.3 VR"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://www.nikonusa.com/p/nikkor-z-dx-18-140mm-f35-63-vr/20104/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "APS-C",
+      "焦段": "18–140 mm",
+      "最大光圈": "f/3.5–6.3",
+      "滤镜口径": "62 mm",
+      "最近对焦距离": "0.20 m（18 mm）至 0.40 m（140 mm）",
+      "功能": "镜头 VR 防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "变焦",
+    "model": "NIKKOR Z 24-120mm f/4 S",
+    "aliases": [
+      "NIKKOR Z 24-120mm f/4 S",
+      "Z 24-120 F4",
+      "尼康 Z 24-120 F4",
+      "Nikon NIKKOR Z 24-120mm f/4 S"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "全画幅",
+      "焦段": "24–120 mm",
+      "最大光圈": "f/4",
+      "滤镜口径": "77 mm",
+      "最近对焦距离": "0.35 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "Nikon",
+    "mount": "Nikon Z",
+    "series": "变焦",
+    "model": "NIKKOR Z 70-180mm f/2.8",
+    "aliases": [
+      "NIKKOR Z 70-180mm f/2.8",
+      "Z 70-180 F2.8",
+      "尼康 Z 70-180 F2.8",
+      "Nikon NIKKOR Z 70-180mm f/2.8"
+    ],
+    "source": "Nikon 官方规格",
+    "url": "https://www.nikonusa.com/p/nikkor-z-70-180mm-f28/20120/overview",
+    "specs": {
+      "卡口": "Nikon Z",
+      "镜头画幅": "全画幅",
+      "焦段": "70–180 mm",
+      "最大光圈": "f/2.8",
+      "滤镜口径": "67 mm",
+      "最近对焦距离": "0.27 m（70 mm）至 0.85 m（180 mm）"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "套头",
+    "model": "FUJINON XC13-33mmF3.5-6.3 OIS",
+    "aliases": [
+      "XC13-33mmF3.5-6.3 OIS",
+      "XC13-33",
+      "富士 XC13-33",
+      "FUJIFILM FUJINON XC13-33mmF3.5-6.3 OIS"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/en-gb/products/lenses/xc13-33mmf35-63-ois/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "13–33 mm",
+      "最大光圈": "f/3.5–6.3",
+      "滤镜口径": "49 mm",
+      "最近对焦距离": "0.20 m",
+      "功能": "镜头 OIS 防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "套头",
+    "model": "FUJINON XC15-45mmF3.5-5.6 OIS PZ",
+    "aliases": [
+      "XC15-45mmF3.5-5.6 OIS PZ",
+      "XC15-45",
+      "富士 XC15-45",
+      "FUJIFILM FUJINON XC15-45mmF3.5-5.6 OIS PZ"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/global/products/lenses/xc15-45mmf35-56-ois-pz/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "15–45 mm",
+      "最大光圈": "f/3.5–5.6",
+      "滤镜口径": "52 mm",
+      "最近对焦距离": "0.13 m（广角端）至 0.35 m（长焦端）",
+      "功能": "电动变焦，镜头 OIS 防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "套头",
+    "model": "FUJINON XF16-50mmF2.8-4.8 R LM WR",
+    "aliases": [
+      "XF16-50mmF2.8-4.8 R LM WR",
+      "XF16-50",
+      "富士 XF16-50",
+      "FUJIFILM FUJINON XF16-50mmF2.8-4.8 R LM WR"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/lenses/xf16-50mmf28-48-r-lm-wr/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "16–50 mm",
+      "最大光圈": "f/2.8–4.8",
+      "滤镜口径": "58 mm",
+      "最近对焦距离": "0.24 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "套头",
+    "model": "FUJINON XF18-55mmF2.8-4 R LM OIS",
+    "aliases": [
+      "XF18-55mmF2.8-4 R LM OIS",
+      "XF18-55",
+      "富士 XF18-55",
+      "FUJIFILM FUJINON XF18-55mmF2.8-4 R LM OIS"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/lenses/xf18-55mmf28-4-r-lm-ois/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "18–55 mm",
+      "最大光圈": "f/2.8–4",
+      "滤镜口径": "58 mm",
+      "最近对焦距离": "微距对焦范围起点为 0.30 m（广角端）和 0.40 m（长焦端）",
+      "功能": "镜头 OIS 防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "定焦",
+    "model": "FUJINON XF23mmF2 R WR",
+    "aliases": [
+      "XF23mmF2 R WR",
+      "XF23 F2",
+      "富士 XF23 F2",
+      "FUJIFILM FUJINON XF23mmF2 R WR"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/lenses/xf23mmf2-r-wr/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "23 mm",
+      "最大光圈": "f/2",
+      "滤镜口径": "43 mm",
+      "最近对焦距离": "0.22 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "定焦",
+    "model": "FUJINON XF35mmF2 R WR",
+    "aliases": [
+      "XF35mmF2 R WR",
+      "XF35 F2",
+      "富士 XF35 F2",
+      "FUJIFILM FUJINON XF35mmF2 R WR"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/lenses/xf35mmf2-r-wr/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "35 mm",
+      "最大光圈": "f/2",
+      "滤镜口径": "43 mm",
+      "最近对焦距离": "0.35 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "定焦",
+    "model": "FUJINON XF56mmF1.2 R WR",
+    "aliases": [
+      "XF56mmF1.2 R WR",
+      "XF56 F1.2 WR",
+      "富士 XF56 F1.2 WR",
+      "FUJIFILM FUJINON XF56mmF1.2 R WR"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/lenses/xf56mmf12-r-wr/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "56 mm",
+      "最大光圈": "f/1.2",
+      "滤镜口径": "67 mm",
+      "最近对焦距离": "0.50 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "变焦",
+    "model": "FUJINON XF16-55mmF2.8 R LM WR II",
+    "aliases": [
+      "XF16-55mmF2.8 R LM WR II",
+      "XF16-55 F2.8 II",
+      "富士 XF16-55 F2.8 II",
+      "FUJIFILM FUJINON XF16-55mmF2.8 R LM WR II"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/lenses/xf16-55mmf28-r-lm-wr-ii/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "16–55 mm",
+      "最大光圈": "f/2.8",
+      "滤镜口径": "72 mm",
+      "最近对焦距离": "0.30 m"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "变焦",
+    "model": "FUJINON XF18-135mmF3.5-5.6 R LM OIS WR",
+    "aliases": [
+      "XF18-135mmF3.5-5.6 R LM OIS WR",
+      "XF18-135",
+      "富士 XF18-135",
+      "FUJIFILM FUJINON XF18-135mmF3.5-5.6 R LM OIS WR"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/lenses/xf18-135mmf35-56-r-lm-ois-wr/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "18–135 mm",
+      "最大光圈": "f/3.5–5.6",
+      "滤镜口径": "67 mm",
+      "最近对焦距离": "0.45 m（微距对焦范围起点）",
+      "功能": "镜头 OIS 防抖"
+    }
+  },
+  {
+    "category": "镜头",
+    "kind": "可换镜头",
+    "brand": "FUJIFILM",
+    "mount": "FUJIFILM X",
+    "series": "变焦",
+    "model": "FUJINON XF70-300mmF4-5.6 R LM OIS WR",
+    "aliases": [
+      "XF70-300mmF4-5.6 R LM OIS WR",
+      "XF70-300",
+      "富士 XF70-300",
+      "FUJIFILM FUJINON XF70-300mmF4-5.6 R LM OIS WR"
+    ],
+    "source": "FUJIFILM 官方规格",
+    "url": "https://www.fujifilm-x.com/zh-cn/products/lenses/xf70-300mmf4-56-r-lm-ois-wr/specifications/",
+    "specs": {
+      "卡口": "FUJIFILM X",
+      "镜头画幅": "APS-C",
+      "焦段": "70–300 mm",
+      "最大光圈": "f/4–5.6",
+      "滤镜口径": "67 mm",
+      "最近对焦距离": "0.83 m",
+      "功能": "镜头 OIS 防抖"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "model": "Apple iPhone 16",
+    "aliases": [
+      "iPhone 16",
+      "苹果 16"
+    ],
+    "source": "Apple · iPhone 16 技术规格",
+    "url": "https://support.apple.com/en-us/121029",
+    "specs": {
+      "可用镜头": "超广角、主摄",
+      "焦段": "等效 13、26 mm；2× 为主摄提供的 52 mm 取景",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.6",
+      "后摄像素": "主摄 4800 万；超广角 1200 万",
+      "拍摄模式": "自动模式（Apple 原生相机的拍照模式）",
+      "拍摄功能": "夜间模式、人像、微距、连拍；主摄传感器位移防抖",
+      "照片格式": "HEIF、JPEG",
+      "视频": "4K Dolby Vision 最高 60 fps"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机使用手册",
+        "url": "https://support.apple.com/en-euro/guide/iphone/iph3dc593597/ios"
+      }
+    },
+    "brand": "Apple",
+    "series": "iPhone",
+    "generation": 16
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "model": "Apple iPhone 16 Pro",
+    "aliases": [
+      "iPhone 16 Pro",
+      "苹果 16 Pro"
+    ],
+    "source": "Apple · iPhone 16 Pro 技术规格",
+    "url": "https://support.apple.com/en-us/121031",
+    "specs": {
+      "可用镜头": "超广角、主摄、5× 长焦",
+      "焦段": "等效 13、24、120 mm；2× 为主摄提供的 48 mm 取景",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.78、5× 长焦 f/2.8",
+      "后摄像素": "主摄、超广角各 4800 万；长焦 1200 万",
+      "拍摄模式": "自动模式（Apple 原生相机的拍照模式）",
+      "拍摄功能": "夜间模式、人像、微距、连拍；主摄和 5× 长焦均支持传感器位移防抖",
+      "照片格式": "HEIF、JPEG、DNG（Apple ProRAW）",
+      "视频": "主摄 4K Dolby Vision 最高 120 fps；ProRes 4K 120 fps 需外部录制；支持 Log",
+      "操作能力": "RAW"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机使用手册",
+        "url": "https://support.apple.com/en-euro/guide/iphone/iph3dc593597/ios"
+      }
+    },
+    "brand": "Apple",
+    "series": "iPhone Pro",
+    "generation": 16
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "手机",
+    "model": "Apple iPhone 16 Pro Max",
+    "aliases": [
+      "iPhone 16 Pro Max",
+      "苹果 16 Pro Max"
+    ],
+    "source": "Apple · iPhone 16 Pro Max 技术规格",
+    "url": "https://support.apple.com/en-us/121032",
+    "specs": {
+      "可用镜头": "超广角、主摄、5× 长焦",
+      "焦段": "等效 13、24、120 mm；2× 为主摄提供的 48 mm 取景",
+      "镜头光圈": "超广角 f/2.2、主摄 f/1.78、5× 长焦 f/2.8",
+      "后摄像素": "主摄、超广角各 4800 万；长焦 1200 万",
+      "拍摄模式": "自动模式（Apple 原生相机的拍照模式）",
+      "拍摄功能": "夜间模式、人像、微距、连拍；主摄和 5× 长焦均支持传感器位移防抖",
+      "照片格式": "HEIF、JPEG、DNG（Apple ProRAW）",
+      "视频": "主摄 4K Dolby Vision 最高 120 fps；ProRes 4K 120 fps 需外部录制；支持 Log",
+      "操作能力": "RAW"
+    },
+    "spec_sources": {
+      "拍摄模式": {
+        "source": "Apple · iPhone 相机使用手册",
+        "url": "https://support.apple.com/en-euro/guide/iphone/iph3dc593597/ios"
+      }
+    },
+    "brand": "Apple",
+    "series": "iPhone Pro",
+    "generation": 16
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "model": "Sony α6400",
+    "aliases": [
+      "Sony A6400",
+      "索尼 A6400",
+      "A6400",
+      "Alpha 6400",
+      "ILCE-6400"
+    ],
+    "source": "Sony Support · ILCE-6400 技术规格",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-6000-series/ilce-6400/specifications",
+    "specs": {
+      "卡口": "Sony E",
+      "传感器": "APS-C CMOS，约 2420 万有效像素",
+      "拍摄模式": "自动、P、A、S、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "100–32000；可扩展至 102400；自动 100–6400，范围可设",
+      "照片快门": "1/4000–30 秒，支持 B 门",
+      "对焦": "425 点相位检测和 425 点反差检测，支持眼部 AF",
+      "机身防抖": "无，可搭配具有防抖功能的镜头",
+      "连拍": "Hi+ 最高约 11 张/秒",
+      "照片格式": "JPEG、RAW（ARW）",
+      "闪光": "内置闪光灯；Sony 多接口热靴；标称同步 1/160 秒"
+    },
+    "brand": "Sony"
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "相机",
+    "model": "Canon EOS R50",
+    "aliases": [
+      "EOS R50",
+      "佳能 R50",
+      "佳能 EOS R50",
+      "Canon R50",
+      "R50"
+    ],
+    "source": "Canon USA · EOS R50 技术规格",
+    "url": "https://www.usa.canon.com/support/p/eos-r50",
+    "specs": {
+      "卡口": "Canon RF",
+      "镜头兼容": "RF、RF-S；EF 和 EF-S 需 EF–EOS R 转接环",
+      "传感器": "APS-C CMOS，约 2420 万有效像素",
+      "拍摄模式": "场景智能自动、P、Tv、Av、M",
+      "操作能力": "RAW、曝光补偿、手动 ISO、手动快门",
+      "照片 ISO": "标准 100–32000，可扩展到 51200；高光色调优先及 HDR PQ 下有限制",
+      "照片快门": "电子前帘 1/4000–30 秒；全电子 1/8000–30 秒",
+      "对焦": "全像素双核 CMOS AF，支持人物和眼部检测",
+      "机身防抖": "无",
+      "照片格式": "JPEG、HEIF、RAW、C-RAW",
+      "外接闪光": "多功能热靴；传统热靴配件需确认 AD-E1 转接；电子前帘同步 1/250 秒"
+    },
+    "brand": "Canon"
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "model": "DJI Osmo Action 5 Pro",
+    "aliases": [
+      "Osmo Action 5 Pro",
+      "DJI Action 5 Pro",
+      "Action 5 Pro",
+      "大疆 Action 5 Pro",
+      "大疆 Osmo Action 5 Pro"
+    ],
+    "source": "DJI · Osmo Action 5 Pro 技术规格",
+    "url": "https://www.dji.com/uk/osmo-action-5-pro/specs",
+    "specs": {
+      "传感器": "1/1.3 英寸 CMOS",
+      "视场角": "155°",
+      "最大光圈": "f/2.8",
+      "对焦范围": "0.35 m 至无穷远",
+      "照片分辨率": "7296 × 5472",
+      "照片模式": "单张、定时、连拍",
+      "照片 ISO": "100–25600",
+      "照片快门": "电子快门 1/8000–30 秒",
+      "照片格式": "JPEG、RAW",
+      "视频": "4K 4:3 或 16:9 最高 120 fps；视频 ISO 100–51200",
+      "视频防抖": "RockSteady 3.0/3.0+ 和水平校正；模式、分辨率和帧率有限制",
+      "防水规格": "官方标称裸机 20 m，配指定防水壳 60 m；按厂家要求密封"
+    },
+    "brand": "DJI"
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "brand": "GoPro",
+    "model": "GoPro MAX",
+    "aliases": [
+      "MAX",
+      "GoPro MAX 2025",
+      "MAX 2025",
+      "CHDHZ-203"
+    ],
+    "source": "GoPro · MAX 官方规格",
+    "url": "https://gopro.com/en/us/shop/cameras/learn/max/CHDHZ-203-master.html",
+    "specs": {
+      "照片模式": "360° 全景照片、单镜头拍摄、PowerPano",
+      "照片分辨率": "360° 全景约 1660 万像素",
+      "视频": "360° 全景视频拼接后最高 5.6K；单镜头最高 1440p",
+      "视频防抖": "Max HyperSmooth、水平校正",
+      "操作能力": "支持 Quik App 拍后重新构图",
+      "防水规格": "官方标称 5 m，厂商未将其作为水下拍摄设备",
+      "接口": "折叠安装脚、1/4-20 安装螺纹（2025 款）"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "brand": "GoPro",
+    "model": "GoPro HERO",
+    "aliases": [
+      "HERO",
+      "HERO 4K",
+      "GoPro HERO 2024",
+      "CHDHF-131"
+    ],
+    "source": "GoPro · HERO 官方规格",
+    "url": "https://gopro.com/en/bs/shop/cameras/buy/hero/CHDHF-131-master.html?option-id=CHDHF-131-master&tab=tech-specs",
+    "specs": {
+      "照片分辨率": "1200 万像素",
+      "拍摄模式": "自动模式",
+      "视频": "常规视频最高 4K 30 fps；慢动作最高 2.7K 60 fps",
+      "视频防抖": "在 GoPro Quik App 中应用",
+      "防水规格": "官方标称裸机 5 m",
+      "操作能力": "支持单张照片及从视频提取照片"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "brand": "GoPro",
+    "model": "GoPro LIT HERO",
+    "aliases": [
+      "LIT HERO",
+      "LITHERO",
+      "CHDHF-132"
+    ],
+    "source": "GoPro · LIT HERO 官方规格",
+    "url": "https://gopro.com/en/cl/shop/cameras/buy/lit-hero/CHDHF-132-master.html?option-id=LITHSB-HIK&tab=tech-specs",
+    "specs": {
+      "传感器": "1/2.8 英寸 CMOS",
+      "最大光圈": "f/2.3",
+      "焦段": "等效 15 mm",
+      "照片分辨率": "4000 × 3000",
+      "照片格式": "JPEG",
+      "拍摄模式": "自动模式（照片快门、感光度和白平衡自动）",
+      "视频": "最高 4K 16:9 60 fps 或 4K 4:3 30 fps",
+      "视频防抖": "后期应用",
+      "防水规格": "官方标称裸机 5 m",
+      "拍摄功能": "内置 LED 补光灯",
+      "接口": "折叠安装脚、1/4-20 安装螺纹、磁吸锁扣"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "brand": "GoPro",
+    "model": "GoPro HERO13 Black",
+    "aliases": [
+      "HERO13 Black",
+      "Hero 13 Black",
+      "GoPro Hero 13",
+      "CHDHX-131"
+    ],
+    "source": "GoPro · HERO13 Black 官方规格",
+    "url": "https://gopro.com/en/us/shop/cameras/buy/hero13black/CHDHX-131-master.html?option-id=HERO13SB-SB&tab=tech-specs",
+    "specs": {
+      "传感器": "1/1.9 英寸 CMOS",
+      "最大光圈": "f/2.5",
+      "焦段": "等效 12–39 mm（数码镜头总范围；照片可用宽视角或线性）",
+      "照片分辨率": "最高 5568 × 4872",
+      "照片模式": "标准、连拍、夜景",
+      "照片格式": "JPEG、GPR（RAW）",
+      "夜景照片快门": "自动，或 2、5、10、15、20、30 秒",
+      "视频": "最高 5.3K 60 fps、4K 120 fps、2.7K 240 fps",
+      "视频防抖": "HyperSmooth 6.0；最高帧率下部分规格仅支持水平校正",
+      "防水规格": "官方标称裸机 10 m",
+      "接口": "折叠安装脚、1/4-20 安装螺纹"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "brand": "GoPro",
+    "model": "GoPro MAX2",
+    "aliases": [
+      "MAX2",
+      "MAX 2",
+      "GoPro MAX 2",
+      "CHDHZ-311"
+    ],
+    "source": "GoPro · MAX2 官方规格",
+    "url": "https://gopro.com/en/us/shop/cameras/learn/max2/CHDHZ-311-master.html",
+    "specs": {
+      "照片模式": "360° 全景照片、POV 照片",
+      "照片分辨率": "360° 全景照片最高约 2900 万像素",
+      "视频": "360° 全景视频最高 8K",
+      "操作能力": "支持在 Quik App 中重新构图；配可更换镜片"
+    }
+  },
+  {
+    "category": "拍摄设备",
+    "kind": "运动相机",
+    "model": "GoPro HERO12 Black",
+    "aliases": [
+      "GoPro HERO12",
+      "HERO12 Black",
+      "HERO 12 Black"
+    ],
+    "source": "GoPro · HERO12 Black 技术规格",
+    "url": "https://gopro.com/en/us/shop/cameras/hero12-black/CHDHX-121-master.html",
+    "specs": {
+      "传感器": "1/1.9 英寸 CMOS",
+      "最大光圈": "f/2.5",
+      "焦段": "等效 12–39 mm（数码镜头总范围；照片可用宽视角或线性）",
+      "照片分辨率": "5568 × 4872",
+      "照片模式": "标准、连拍、夜景",
+      "照片格式": "JPEG、GPR RAW",
+      "夜景照片快门": "自动，或 2、5、10、15、20、30 秒",
+      "视频": "最高 5.3K 60 fps、4K 120 fps、2.7K 240 fps",
+      "视频防抖": "HyperSmooth 6.0；最高帧率下部分模式仅支持水平校正",
+      "防水规格": "官方标称裸机 10 m，配指定防水壳 60 m",
+      "接口": "折叠安装脚、1/4-20 螺纹接口"
+    },
+    "brand": "GoPro"
+  },
+  {
+    "category": "滤镜",
+    "kind": "ND镜",
+    "model": "NiSi HUC IR ND64 67 mm",
+    "aliases": [
+      "NiSi ND64 67mm",
+      "耐司 ND64 67mm",
+      "NIR-ND1.8-67"
+    ],
+    "source": "NiSi · 67 mm HUC IR ND64 技术规格",
+    "url": "https://nisiopticsusa.com/product/nisi-67mm-huc-ir-neutral-density-filter-nd64-1-8-6-stop/",
+    "specs": {
+      "滤镜口径": "67 mm",
+      "类型": "固定 ND64",
+      "减光档数": "6 档",
+      "光密度": "1.8",
+      "安装方式": "螺纹旋入"
+    },
+    "brand": "NiSi"
+  },
+  {
+    "category": "滤镜",
+    "kind": "CPL镜",
+    "model": "NiSi True Color Pro Nano CPL 67 mm",
+    "aliases": [
+      "NiSi CPL 67mm",
+      "耐司 True Color CPL 67mm"
+    ],
+    "source": "NiSi · 67 mm True Color Pro Nano CPL 技术规格",
+    "url": "https://nisiopticsusa.com/product/nisi-67mm-true-color-pro-nano-cpl-circular-polarizing-filter/",
+    "specs": {
+      "滤镜口径": "67 mm",
+      "类型": "圆形偏振镜",
+      "安装方式": "螺纹旋入",
+      "用途": "压低水面、玻璃等非金属表面的反光"
+    },
+    "brand": "NiSi"
+  },
+  {
+    "category": "滤镜",
+    "kind": "柔光镜",
+    "model": "NiSi Circular Black Mist 1/4 67 mm",
+    "aliases": [
+      "NiSi Black Mist 1/4 67mm",
+      "耐司黑柔 1/4 67mm",
+      "NIR-67-BLKMIST25"
+    ],
+    "source": "NiSi · 67 mm Circular Black Mist 1/4 技术规格",
+    "url": "https://nisiopticsusa.com/product/nisi-67mm-circular-black-mist-1-4/",
+    "specs": {
+      "滤镜口径": "67 mm",
+      "柔光强度": "1/4",
+      "安装方式": "螺纹旋入",
+      "用途": "柔化高光、降低对比度"
+    },
+    "brand": "NiSi"
+  },
+  {
+    "category": "支撑",
+    "kind": "三脚架",
+    "model": "Manfrotto Befree Advanced MKBFRTA4BK-BH",
+    "aliases": [
+      "MKBFRTA4BK-BH",
+      "曼富图 Befree Advanced 旋锁铝合金"
+    ],
+    "source": "Manfrotto · MKBFRTA4BK-BH 技术规格",
+    "url": "https://www.manfrotto.com/global-uk/befree-advanced-aluminum-travel-tripod-twist-ball-head-mkbfrta4bk-bh/",
+    "specs": {
+      "承重": "9 kg（UNI/PdR 105:2021 安全承重）",
+      "最高高度": "150 cm；中轴降下时 127 cm",
+      "折叠长度": "40 cm",
+      "重量": "1.49 kg",
+      "云台与快装板": "494 球形云台、200PL-PRO 快装板",
+      "接口": "快装板使用 1/4″ 螺丝连接设备，也可用 3/8″ 转接件",
+      "脚架结构": "铝合金，四节旋锁"
+    },
+    "spec_sources": {
+      "接口": {
+        "source": "Manfrotto · 200PL-PRO 快装板技术规格",
+        "url": "https://www.manfrotto.com/global-en/camera-video-supports/accessories/200pl-plate-aluminium-rc2-and-arca-swiss-compatible-200pl-pro/"
+      }
+    },
+    "brand": "Manfrotto"
+  },
+  {
+    "category": "灯光",
+    "kind": "闪光灯",
+    "model": "Godox V1-S",
+    "aliases": [
+      "V1S",
+      "神牛 V1-S",
+      "神牛 V1S"
+    ],
+    "source": "Godox · V1-S 原厂说明书",
+    "url": "https://www.godox.com/static/upload/file/20241031/1730366989936857.pdf",
+    "specs": {
+      "接口": "Sony 版热靴",
+      "功能": "TTL、手动、前后帘同步及高速同步；具体功能依机身",
+      "闪光能量": "全功率 76 Ws",
+      "闪光覆盖": "28–105 mm",
+      "无线系统": "Godox X（2.4 GHz）",
+      "回电时间": "约 1.5 秒",
+      "兼容参考": "原厂兼容表列出 Sony α7 IV；具体控制以机身和固件为准"
+    },
+    "spec_sources": {
+      "兼容参考": {
+        "source": "Godox · Sony 闪光灯兼容表",
+        "url": "https://godox.com/static/upload/file/20240812/1723442254159605.pdf"
+      }
+    },
+    "brand": "Godox"
+  }
+]

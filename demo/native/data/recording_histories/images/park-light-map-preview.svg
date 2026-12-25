@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="225" viewBox="0 0 900 225" role="img" aria-labelledby="title desc">
+  <title id="title">人像三光位俯视图</title>
+  <desc id="desc">相机在每格下方。面光的太阳在相机一侧，侧逆光的太阳在人物后侧，剪影的太阳在人物背后。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 8 4 0 8Z" fill="#966016"/>
+    </marker>
+    <g id="subject">
+      <circle cx="141" cy="107" r="16" fill="#5878bc"/>
+      <path d="m135 119 6 10 6-10Z" fill="#5878bc"/>
+      <text x="167" y="116">人物</text>
+    </g>
+    <g id="camera">
+      <path d="M141 140v21" fill="none" stroke="#7189b5" stroke-width="2"/>
+      <path d="M123 173h7l3-5h14l3 5h9a4 4 0 0 1 4 4v15a4 4 0 0 1-4 4h-36a4 4 0 0 1-4-4v-15a4 4 0 0 1 4-4Z" fill="#1f3b9b"/>
+      <circle cx="141" cy="184" r="5" fill="#dce6f7"/>
+      <text x="168" y="193">相机</text>
+    </g>
+  </defs>
+  <g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" fill="#344966">
+    <g>
+      <rect width="292" height="225" rx="14" fill="#eaf1ff"/>
+      <text x="16" y="37" font-size="21" font-weight="650" fill="#17243a">面光</text>
+      <path d="m75 165 49-44" stroke="#966016" stroke-width="3" marker-end="url(#arrow)"/>
+      <circle cx="65" cy="175" r="12" fill="#e6be70"/>
+      <text x="65" y="211" text-anchor="middle" fill="#76501c">太阳</text>
+      <use href="#subject"/><use href="#camera"/>
+    </g>
+    <g transform="translate(304)">
+      <rect width="292" height="225" rx="14" fill="#edf2fc"/>
+      <text x="16" y="37" font-size="21" font-weight="650" fill="#17243a">侧逆光</text>
+      <path d="m77 75 44 22" stroke="#966016" stroke-width="3" marker-end="url(#arrow)"/>
+      <circle cx="63" cy="68" r="12" fill="#e6be70"/>
+      <text x="58" y="111" text-anchor="middle" fill="#76501c">太阳</text>
+      <use href="#subject"/><use href="#camera"/>
+    </g>
+    <g transform="translate(608)">
+      <rect width="292" height="225" rx="14" fill="#e7edf9"/>
+      <text x="16" y="37" font-size="21" font-weight="650" fill="#17243a">剪影</text>
+      <path d="M141 67v19" stroke="#966016" stroke-width="3" marker-end="url(#arrow)"/>
+      <circle cx="141" cy="50" r="12" fill="#e6be70"/>
+      <text x="165" y="58" fill="#76501c">太阳</text>
+      <use href="#subject"/><use href="#camera"/>
+    </g>
+  </g>
+</svg>

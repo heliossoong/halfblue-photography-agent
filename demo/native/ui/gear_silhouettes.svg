@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden;pointer-events:none">
+  <defs>
+    <linearGradient id="gear-metal" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f7f8fa"/>
+      <stop offset=".48" stop-color="#dce1e6"/>
+      <stop offset="1" stop-color="#b4bdc6"/>
+    </linearGradient>
+    <linearGradient id="gear-glass" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#c6ced6"/>
+      <stop offset=".47" stop-color="#85919d"/>
+      <stop offset="1" stop-color="#535e6a"/>
+    </linearGradient>
+
+    <symbol id="gear-glyph-phone" viewBox="0 0 112 80">
+      <g transform="rotate(12 56 40)" stroke="#495460" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M42 8h27q6 0 6 6v51q0 6-6 7H44q-6 0-6-6V15q0-6 4-7Z" fill="#a3adb8"/>
+        <rect x="37" y="7" width="35" height="63" rx="6" fill="url(#gear-metal)"/>
+        <path d="M42 9h22m-24 8v44" fill="none" stroke="#fff" stroke-width="1.2"/>
+        <rect x="41" y="12" width="17.5" height="18.5" rx="4" fill="#c2cad2" stroke-width="1.1"/>
+        <g fill="url(#gear-glass)" stroke-width="1.2">
+          <circle cx="46" cy="17" r="3.4"/><circle cx="46" cy="25.5" r="3.4"/><circle cx="53.6" cy="21.4" r="3.4"/>
+        </g>
+        <circle cx="53.5" cy="15" r="1.25" fill="#f7f8fa" stroke="none"/>
+        <path d="M73.5 26v10" fill="none" stroke-width="1"/>
+      </g>
+    </symbol>
+
+    <symbol id="gear-glyph-camera" viewBox="0 0 112 80">
+      <g stroke="#495460" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="m15 32 4-6 17-1 7-9 20-1 8 8 18 1q5 0 7 5l1 29-5 6-71-1q-6-1-6-6Z" fill="url(#gear-metal)"/>
+        <path d="M17 32h19l7-9h21l7 7h19q4 0 4 5v24q0 5-5 5H21q-6 0-6-6V37q0-5 2-5Z" fill="#d2d9df"/>
+        <path d="m43 23 2-5h16l3 5" fill="#89949f" stroke-width="1.2"/>
+        <path d="M17 34q4-4 12-3l4 5-2 27H22q-7 0-7-6V38Z" fill="url(#gear-glass)"/>
+        <path d="M20 36q4-2 7-1m-6 4v16" fill="none" stroke="#bdc6cf" stroke-width="1"/>
+        <path d="M19 27v-3q0-2 3-2h8q2 0 2 2v2" fill="#b4bdc5" stroke-width="1.2"/>
+        <path d="M73 23v-3h10v4" fill="#8895a0" stroke-width="1.2"/>
+        <ellipse cx="57" cy="46" rx="19.5" ry="18.3" fill="#929da8"/>
+        <ellipse cx="60.7" cy="48" rx="18.7" ry="18" fill="url(#gear-metal)"/>
+        <ellipse cx="60.7" cy="48" rx="13.2" ry="12.7" fill="url(#gear-glass)"/>
+        <ellipse cx="60.7" cy="48" rx="7.5" ry="7.2" fill="#586673" stroke-width="1.2"/>
+        <path d="M51.4 43q2.8-4.4 7.1-4.5" fill="none" stroke="#e0e6eb" stroke-width="1.4"/>
+        <rect x="79.5" y="33" width="8" height="3" rx="1" stroke-width="1.1" fill="#eff2f5"/>
+      </g>
+    </symbol>
+
+    <symbol id="gear-glyph-action_camera" viewBox="0 0 112 80">
+      <g stroke="#495460" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="m21 25 6-7q2-2 6-2h49q7 0 9 7l1 34-7 7-58-1q-6 0-6-6Z" fill="url(#gear-metal)"/>
+        <rect x="19" y="23" width="67" height="42" rx="7" fill="#aeb8c1"/>
+        <path d="M22 42h60v16q0 4-4 4H28q-6 0-6-5Z" fill="#c7ced5" stroke="none"/>
+        <rect x="25" y="31" width="23" height="21" rx="3" fill="url(#gear-glass)"/>
+        <path d="m29 46 11-11" stroke="#c8d1da" stroke-width="1.2"/>
+        <rect x="55" y="25" width="25" height="24" rx="5" fill="#87939f"/>
+        <circle cx="67.5" cy="37" r="9.2" fill="#d8dfe5"/>
+        <circle cx="67.5" cy="37" r="6.5" fill="url(#gear-glass)"/>
+        <path d="M64.2 34q1.3-1.8 3.1-1.9" stroke="#e3e9ee" stroke-width="1.1"/>
+        <path d="M58 55h13m-13 3h9m-32-39h12" fill="none" stroke-width="1.1"/>
+      </g>
+    </symbol>
+
+    <symbol id="gear-glyph-lens" viewBox="0 0 112 80">
+      <g transform="rotate(-13 56 40)" stroke="#495460" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M20 27q-6 1-6 13t6 13l12 1V26Z" fill="#a5b0ba"/>
+        <path d="M26 23q-8 1-8 17t8 17l17 1V22Z" fill="url(#gear-metal)"/>
+        <path d="M38 20q-10 1-10 20t10 20h19V20Z" fill="#a7b2bd"/>
+        <path d="M52 19q-9 1-9 21t9 21h25V19Z" fill="url(#gear-metal)"/>
+        <path d="M72 16q-11 1-11 24t11 24h10V16Z" fill="#98a3ae"/>
+        <ellipse cx="79" cy="40" rx="13" ry="24" fill="url(#gear-metal)"/>
+        <ellipse cx="79" cy="40" rx="9.6" ry="19.4" fill="#b7c1ca" stroke-width="1.2"/>
+        <ellipse cx="79" cy="40" rx="7.1" ry="15.5" fill="url(#gear-glass)" stroke-width="1.3"/>
+        <path d="M75.4 33q1-5 3.2-6.2" stroke="#e6ebef" fill="none" stroke-width="1.3"/>
+        <g fill="none" stroke-width="1">
+          <path d="M33 25q-7 14 0 30m4-31q-7 16 0 32m4-32q-7 16 0 32"/>
+          <path d="M48 24q-5 13-3 24" stroke="#f4f6f8"/>
+          <path d="M51 30h7v3h-7Z" fill="#f0f3f5"/>
+          <path d="M65.5 23q-6 15-2 32m6-34q-6 16-3 34"/>
+        </g>
+      </g>
+    </symbol>
+
+    <symbol id="gear-glyph-filter" viewBox="0 0 112 80">
+      <g transform="rotate(-23 56 40)" stroke="#495460" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="56" cy="43" rx="38" ry="21" fill="#a1acb7"/>
+        <ellipse cx="56" cy="39" rx="38" ry="21" fill="url(#gear-metal)"/>
+        <ellipse cx="56" cy="39" rx="32" ry="16.6" fill="#9ba8b5"/>
+        <ellipse cx="56" cy="39.8" rx="30.3" ry="14.7" fill="url(#gear-glass)" stroke-width="1"/>
+        <path d="m40 42 15-12m-10 14 18-14" fill="none" stroke="#d9e2e9" stroke-width="1.3"/>
+        <path d="m26 53 1 2m4 1 1 2m4 0 1 2m5 0 1 2m5-1 1 2m6-1 1 2m5-2 1 2m5-3 1 2m5-3 1 2" fill="none" stroke-width="1"/>
+      </g>
+    </symbol>
+
+    <symbol id="gear-glyph-support" viewBox="0 0 112 80">
+      <g stroke="#495460" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="m54 34 4-1 5 34-4 2Z" fill="#99a6b1"/>
+        <path d="m52 34 4 2-23 35-5 1 1-4Z" fill="url(#gear-metal)"/>
+        <path d="m58 33 4 1 22 34 1 4-5-1Z" fill="url(#gear-metal)"/>
+        <path d="M54 28h6v27h-6Z" fill="#a7b2bc"/>
+        <path d="m44 49 4 2-2 4-4-2Zm25 2 3-2 2 4-3 2Zm-11 6 4-1 1 4-4 1Z" fill="#778390" stroke-width="1.1"/>
+        <path d="m34 68 7-11m37 9-6-10" fill="none" stroke-width="1"/>
+        <rect x="49" y="27" width="15" height="10" rx="3" fill="url(#gear-metal)"/>
+        <path d="M54 20h6v8h-6Z" fill="#a6b0bb"/>
+        <circle cx="56" cy="19.5" r="6" fill="url(#gear-glass)"/>
+        <path d="M45 11h20l3 2v3H45Z" fill="url(#gear-metal)"/>
+        <path d="m62 23 12 4m-3-2 5 2" fill="none" stroke-width="2.6"/>
+        <circle cx="49" cy="29" r="2.7" fill="#85919d" stroke-width="1.2"/>
+      </g>
+    </symbol>
+
+    <symbol id="gear-glyph-light" viewBox="0 0 112 80">
+      <g stroke="#495460" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M49 29h17l4 6-3 27-6 4-17-2 1-29Z" fill="url(#gear-metal)"/>
+        <path d="m46 35 17 2-3 27-16-1Z" fill="#9ca8b3"/>
+        <path d="m49 41 11 1-.6 7-11-1Z" fill="url(#gear-glass)" stroke-width="1.2"/>
+        <path d="m50 52 7 1" stroke="#dce3e9" stroke-width="1.2"/>
+        <path d="m49 64 10 1-1 3-10-1Zm-3 4 15 1-1 3-15-1Z" fill="#99a5b1" stroke-width="1.2"/>
+        <circle cx="57" cy="30" r="7" fill="#8d9aa6"/>
+        <path d="m31 14 7-5 29 6q5 1 5 5l-2 9-9 5-30-8Z" fill="url(#gear-metal)"/>
+        <path d="m31 14 31 7-2 13-30-8Z" fill="#c8d1d9"/>
+        <path d="m35 17 22 5-1.4 7-21-5Z" fill="#edf1f4" stroke-width="1.1"/>
+        <path d="m39 19-.9 4m5.5-3-.9 4m5.5-3-.9 4m5.5-3-.9 4" stroke="#939faa" stroke-width="1"/>
+        <path d="m64 22 5-3m-5.7 9 5-3" stroke-width="1.1"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>

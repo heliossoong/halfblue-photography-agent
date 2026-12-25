@@ -1,0 +1,187 @@
+{
+  "origins": {
+    "深圳大学（粤海校区）": {
+      "aliases": [
+        "深圳大学粤海校区",
+        "深大粤海校区",
+        "粤海校区"
+      ],
+      "address": "深圳市南山区南海大道3688号",
+      "latitude": 22.5359023,
+      "longitude": 113.9314749,
+      "map_url": "https://www.openstreetmap.org/relation/13900447"
+    },
+    "深圳大学（丽湖校区）": {
+      "aliases": [
+        "深圳大学丽湖校区",
+        "深大丽湖校区",
+        "丽湖校区"
+      ],
+      "address": "深圳市南山区学苑大道1066号",
+      "latitude": 22.6009872,
+      "longitude": 113.987959,
+      "map_url": "https://www.openstreetmap.org/way/480227299"
+    },
+    "莲花村地铁站": {
+      "aliases": [
+        "莲花村站"
+      ],
+      "latitude": 22.5513659,
+      "longitude": 114.0626684,
+      "map_url": "https://www.openstreetmap.org/node/7828966427"
+    },
+    "少年宫地铁站": {
+      "aliases": [
+        "少年宫站"
+      ],
+      "latitude": 22.5512172,
+      "longitude": 114.0549848,
+      "map_url": "https://www.openstreetmap.org/node/9326930438"
+    },
+    "深圳湾公园地铁站": {
+      "aliases": [
+        "深圳湾公园站"
+      ],
+      "latitude": 22.5244887,
+      "longitude": 113.9879978,
+      "map_url": "https://www.openstreetmap.org/node/9062301243"
+    },
+    "后海地铁站": {
+      "aliases": [
+        "后海站"
+      ],
+      "latitude": 22.5212832,
+      "longitude": 113.938202,
+      "map_url": "https://www.openstreetmap.org/node/6503565368"
+    },
+    "后海地铁站L口": {
+      "aliases": [
+        "后海站L口",
+        "后海站L出口",
+        "后海地铁站L出口"
+      ],
+      "latitude": 22.5198093,
+      "longitude": 113.9389169,
+      "map_url": "https://www.openstreetmap.org/node/12558430573"
+    },
+    "深圳湾公园地铁站A口": {
+      "aliases": [
+        "深圳湾公园站A口",
+        "深圳湾公园站A出口",
+        "深圳湾公园地铁站A出口"
+      ],
+      "latitude": 22.5235124,
+      "longitude": 113.9863007,
+      "map_url": "https://www.openstreetmap.org/node/5187524604"
+    },
+    "莲花村地铁站D口": {
+      "aliases": [
+        "莲花村站D口",
+        "莲花村站D出口",
+        "莲花村地铁站D出口"
+      ],
+      "latitude": 22.5517192,
+      "longitude": 114.0620661,
+      "map_url": "https://www.openstreetmap.org/node/2887859110"
+    },
+    "桂湾地铁站": {
+      "aliases": [
+        "桂湾站"
+      ],
+      "latitude": 22.5344306,
+      "longitude": 113.8928669,
+      "map_url": "https://www.openstreetmap.org/node/6836123689"
+    },
+    "农林地铁站C口": {
+      "aliases": [
+        "农林地铁站",
+        "农林站",
+        "农林站C口",
+        "农林站C出口",
+        "农林地铁站C出口"
+      ],
+      "latitude": 22.5437022,
+      "longitude": 114.0138848,
+      "map_url": "https://www.openstreetmap.org/node/5187498618"
+    },
+    "市民中心地铁站": {
+      "aliases": [
+        "市民中心站"
+      ],
+      "latitude": 22.5444314,
+      "longitude": 114.0558554,
+      "map_url": "https://www.openstreetmap.org/node/9062016302"
+    }
+  },
+  "places": {
+    "kite": {
+      "name": "莲花山公园·风筝广场",
+      "address": "深圳市福田区，莲花山公园 / 风筝广场",
+      "latitude": 22.5526485,
+      "longitude": 114.0548292,
+      "map_url": "https://www.openstreetmap.org/way/617152039"
+    },
+    "summit": {
+      "name": "莲花山公园·山顶广场",
+      "address": "深圳市福田区，莲花山公园 / 山顶广场",
+      "latitude": 22.5557671,
+      "longitude": 114.0543249,
+      "map_url": "https://www.openstreetmap.org/node/1722037599"
+    },
+    "talent": {
+      "name": "深圳人才公园·人才星光桥",
+      "address": "深圳市南山区，深圳人才公园 / 人才星光桥",
+      "latitude": 22.5142733,
+      "longitude": 113.9466613,
+      "map_url": "https://www.openstreetmap.org/way/736632011"
+    },
+    "bridge": {
+      "name": "后海大桥·人才公园侧人行道",
+      "address": "深圳市南山区，后海大桥 / 人才公园侧人行道",
+      "latitude": 22.513202,
+      "longitude": 113.947357,
+      "map_url": "https://www.openstreetmap.org/way/1425093756"
+    },
+    "bay": {
+      "name": "深圳湾公园·中湾阅海广场",
+      "address": "深圳市南山区，深圳湾公园 / 中湾阅海广场",
+      "latitude": 22.5233211,
+      "longitude": 113.9855779,
+      "map_url": "https://www.openstreetmap.org/way/571629098"
+    },
+    "theatre": {
+      "name": "深圳湾公园·日出剧场",
+      "address": "深圳市南山区，深圳湾公园 / 日出剧场",
+      "latitude": 22.5022986,
+      "longitude": 113.9480072,
+      "map_url": "https://www.openstreetmap.org/way/571629065"
+    },
+    "qianhai": {
+      "name": "前海石公园·桂湾段滨海步道",
+      "address": "深圳市南山区，前海石公园桂湾段",
+      "latitude": 22.5342194,
+      "longitude": 113.8860853,
+      "map_url": "https://www.openstreetmap.org/way/774864189"
+    },
+    "xiangmi": {
+      "name": "香蜜公园·花香桥",
+      "address": "深圳市福田区农园路，香蜜公园花香湖",
+      "latitude": 22.5467332,
+      "longitude": 114.0176106,
+      "map_url": "https://www.openstreetmap.org/way/1083509558"
+    },
+    "civic": {
+      "name": "市民中心广场·中央广场",
+      "address": "深圳市福田区，市民广场中轴线",
+      "latitude": 22.544306,
+      "longitude": 114.0545454,
+      "map_url": "https://www.openstreetmap.org/way/183106115"
+    }
+  },
+  "meta": {
+    "checked_at": "2026-11-27T22:31:12+08:00",
+    "crs": "WGS84 / EPSG:4326；各字段为 latitude、longitude。",
+    "osm_attribution": "© OpenStreetMap contributors · ODbL 1.0",
+    "osm_license": "https://www.openstreetmap.org/copyright"
+  }
+}

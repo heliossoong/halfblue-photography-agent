@@ -1,0 +1,1592 @@
+/* Apple UI Design System – Verified: 8pt Grid, SF Pro Typography, Material-Depth, Natural Spring Motion */
+:root {
+  --photo-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", system-ui, sans-serif;
+  --photo-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", system-ui, sans-serif;
+  --photo-background: #f8faff;
+  --photo-surface: #fff;
+  --photo-theme: #1f3b9b;
+  --photo-theme-hover: #192f7e;
+  --photo-theme-soft: #eaf1ff;
+  --photo-text: #17243a;
+  --photo-muted: #506079;
+  --photo-line: #d6e0ef;
+  --photo-selected-line: #6e93de;
+  --photo-focus-ring: rgba(31, 59, 155, 0.23);
+  --photo-planning-top-background: #fdfdff;
+  --photo-planning-background: linear-gradient(180deg, var(--photo-planning-top-background), var(--photo-background) 340px);
+  --photo-body-size: 0.875rem;
+  --photo-material: rgba(255, 255, 255, 0.72);
+  --photo-material-border: 0.5px solid var(--photo-line);
+  --photo-radius-card: 20px;
+  --photo-radius-control: 12px;
+  --photo-radius-badge: 8px;
+  --photo-space-1: 8px;
+  --photo-space-2: 16px;
+  --photo-space-3: 24px;
+  --photo-space-4: 32px;
+  --photo-card-inset: var(--photo-space-3);
+  --photo-card-shadow: 0 4px 18px rgb(47 86 166 / 8%), 0 1px 4px rgb(47 86 166 / 4%);
+  --photo-control-height: 44px;
+  --photo-composer-width: 760px;
+  --photo-input-inset: 12px;
+  --photo-safe-top: env(safe-area-inset-top, 0px);
+  --photo-shell-width: 1184px;
+  --photo-shell-inset: var(--photo-space-4);
+  --photo-page-top: calc(var(--photo-safe-top) + 12px);
+  --chat-nav-bottom: calc(var(--photo-safe-top) + var(--photo-control-height) + 2 * var(--photo-space-1));
+  --photo-weather-card-size: 178px;
+  --photo-weather-card-small-size: 13px;
+  --photo-weather-grid-gap: 12px;
+  --photo-weather-grid-width: calc(2 * var(--photo-weather-card-size) + var(--photo-weather-grid-gap));
+  --photo-motion: 300ms cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.stApp {
+  background: var(--photo-page-background, var(--photo-background));
+  color: var(--photo-text);
+  font: 400 var(--photo-body-size)/1.5 var(--photo-font);
+  letter-spacing: -0.011em;
+  -webkit-font-smoothing: antialiased;
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is(p, li, label, input, textarea, button, select),
+.stApp [data-baseweb="select"] {
+  font-family: var(--photo-font);
+  letter-spacing: -0.011em;
+}
+
+.stApp :is([data-testid="stText"], [data-testid="stText"] :is(div, span)) {
+  font: 400 var(--photo-body-size)/1.5 var(--photo-font);
+  letter-spacing: -0.011em;
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is(h1, h2, h3, h4) {
+  margin: 0;
+  padding: 0;
+  color: var(--photo-text);
+  font-family: var(--photo-display);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.022em;
+}
+
+.stApp h1 { font-size: 28px; }
+.stApp h2 { font-size: 24px; }
+:is(.stApp, [data-testid="stPopoverBody"]) h3 { font-size: 21px; }
+.stApp h4 { font-size: 17px; }
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stMarkdownContainer"] {
+  margin-bottom: 0;
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stMarkdownContainer"] :is(p, li) {
+  font-size: var(--photo-body-size);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stMarkdownContainer"] p {
+  margin: 0;
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stMarkdownContainer"] p + p {
+  margin-top: var(--photo-space-1);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stMarkdownContainer"] :is(ul, ol) {
+  margin-block: 0;
+  padding-inline-start: var(--photo-space-3);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stCaptionContainer"] {
+  opacity: 1;
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is([data-testid="stCaptionContainer"], [data-testid="stWidgetLabel"]) p {
+  color: var(--photo-muted);
+  line-height: 1.5;
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stCaptionContainer"] p {
+  font-size: var(--photo-body-size);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stWidgetLabel"] {
+  margin: 0 0 var(--photo-space-1);
+}
+
+.stApp [data-testid="stMainBlockContainer"] {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--photo-shell-width);
+  padding: var(--photo-page-top) var(--photo-shell-inset) 48px;
+}
+
+.stApp [data-testid="stHeader"] {
+  display: none;
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stVerticalBlock"] {
+  gap: var(--photo-space-2);
+}
+
+/* The surface and control rules also cover native Streamlit popovers. */
+.stApp [class*="st-key-plan_detail_"],
+.stApp .st-key-field_view [data-testid="stForm"],
+[data-testid="stPopoverBody"] {
+  background: var(--photo-material);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: var(--photo-material-border);
+  border-radius: var(--photo-radius-card);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is(
+  [data-testid="stButton"], [data-testid="stFormSubmitButton"],
+  [data-testid="stPopover"], [data-testid="stDownloadButton"]
+) > button,
+:is(.stApp, [data-testid="stPopoverBody"]) button[data-testid="stPopoverButton"],
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stFileUploaderDropzone"] button {
+  box-sizing: border-box;
+  min-height: var(--photo-control-height);
+  padding: 0 var(--photo-space-2);
+  border: 1px solid var(--photo-line);
+  border-radius: var(--photo-radius-control);
+  background: var(--photo-surface);
+  color: var(--photo-text);
+  font: 500 var(--photo-body-size)/1.5 var(--photo-font);
+  box-shadow: none;
+  transition: background var(--photo-motion), border-color var(--photo-motion),
+    color var(--photo-motion), box-shadow var(--photo-motion), transform var(--photo-motion);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) button [data-testid="stMarkdownContainer"] p {
+  font: inherit;
+  letter-spacing: inherit;
+  overflow-wrap: normal;
+}
+
+.stApp :is(.st-key-generate_plan, .st-key-enter_field, .st-key-review_trial) button {
+  padding-inline: var(--photo-space-3);
+  border-color: var(--photo-theme);
+  background: var(--photo-theme);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(31, 59, 155, 0.12);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :is(.stApp, [data-testid="stPopoverBody"]) :is(
+    [data-testid="stButton"], [data-testid="stFormSubmitButton"],
+    [data-testid="stPopover"], [data-testid="stDownloadButton"], [data-testid="stFileUploaderDropzone"]
+  ) button:enabled:hover {
+    border-color: var(--photo-selected-line);
+    background: var(--photo-background);
+    color: var(--photo-text);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transform: scale(1.02);
+  }
+
+  .stApp :is(.st-key-generate_plan, .st-key-enter_field, .st-key-review_trial) button:enabled:hover {
+    border-color: var(--photo-theme-hover);
+    background: var(--photo-theme-hover);
+    color: #fff;
+  }
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) button:enabled:active {
+  transform: scale(0.96);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is(button, summary, a):focus-visible,
+.stApp .st-key-browse_toolbar :is([data-testid="stRadioOption"], [role="radiogroup"] > label):has(input:focus-visible) {
+  outline: 2px solid var(--photo-theme);
+  outline-offset: 2px;
+}
+
+.stApp :is(.st-key-generate_plan, .st-key-enter_field, .st-key-review_trial) button:focus-visible {
+  box-shadow: 0 0 0 3px var(--photo-focus-ring);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is(
+  [data-testid="stTextInputRootElement"], [data-testid="stTextAreaRootElement"],
+  [data-testid="stDateInputField"], [data-testid="stSelectbox"] :has(> input[role="combobox"]),
+  [data-baseweb="input"], [data-baseweb="textarea"], [data-baseweb="select"] > div
+) {
+  min-height: var(--photo-control-height);
+  border-color: var(--photo-line);
+  border-radius: var(--photo-radius-control);
+  background: var(--photo-surface);
+  box-shadow: none;
+  transition: border-color var(--photo-motion), box-shadow var(--photo-motion);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is(
+  [data-testid="stTextInputRootElement"], [data-testid="stTextAreaRootElement"],
+  [data-testid="stDateInputField"], [data-testid="stSelectbox"] :has(> input[role="combobox"]),
+  [data-baseweb="input"], [data-baseweb="textarea"], [data-baseweb="select"] > div
+):focus-within {
+  border-color: var(--photo-theme);
+  box-shadow: 0 0 0 2px var(--photo-focus-ring);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is(input, textarea, [data-baseweb="select"], [data-testid="stDateInputField"]) {
+  min-width: 0;
+  color: var(--photo-text);
+  font: 400 var(--photo-body-size)/1.5 var(--photo-font);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is(
+  [data-testid="stTextInputField"], [data-testid="stNumberInput"] input,
+  [data-testid="stSelectbox"] input[role="combobox"], textarea
+) {
+  padding-inline-start: var(--photo-input-inset);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"])
+  [data-testid="stMultiSelectTagsContainer"]:has(> input[role="combobox"]:only-child) {
+  /* Base Web leaves 4px of horizontal padding on the multiselect input. */
+  padding-inline-start: calc(var(--photo-input-inset) - 4px);
+}
+
+/* BaseWeb mounts dropdown options outside the form. */
+:is([data-testid="stSelectboxVirtualDropdown"], [data-baseweb="menu"]) [role="option"] {
+  font: 400 var(--photo-body-size)/1.5 var(--photo-font);
+  letter-spacing: -0.011em;
+}
+
+.stApp [data-testid="stDateInputField"] [role="spinbutton"] {
+  font: inherit;
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) :is(input, textarea)::placeholder {
+  color: var(--photo-muted);
+  opacity: 1;
+}
+
+.stApp .st-key-top_nav:not(:has(.photo-brand):has(.home-weather-header)),
+.stApp .st-key-planning_composer:not(:has(.planning-intro h1):has(.st-key-response_mode input)),
+.stApp [data-testid="stMainBlockContainer"] [data-testid="stSkeleton"] {
+  visibility: hidden;
+}
+
+body:not(:has(#halfblue-chat-state[data-view])) .stApp :is(.st-key-planning_page, .st-key-field_view, .st-key-gear_view) {
+  display: none !important;
+}
+
+:root[data-photo-preview-view]:not([data-photo-preview-view="plan"]) .stApp
+  :is(.st-key-planning_page, [data-testid="stLayoutWrapper"]:has(> .st-key-planning_page)),
+:root[data-photo-preview-view]:not([data-photo-preview-view="field"]) .stApp
+  :is(.st-key-field_view, [data-testid="stLayoutWrapper"]:has(> .st-key-field_view)),
+:root[data-photo-preview-view]:not([data-photo-preview-view="gear"]) .stApp
+  :is(.st-key-gear_view, [data-testid="stLayoutWrapper"]:has(> .st-key-gear_view)) {
+  display: none !important;
+}
+
+/* The revealed page is usable while the server is replacing its queued output. */
+:root[data-photo-preview-view] .stApp
+  :is(.st-key-planning_page, .st-key-field_view, .st-key-gear_view) [data-stale="true"] {
+  opacity: 1 !important;
+}
+
+:root[data-photo-preview-view="plan"] .stApp { --photo-page-background: var(--photo-planning-background); }
+:root[data-photo-preview-view]:not([data-photo-preview-view="plan"]) .stApp {
+  --photo-page-background: var(--photo-planning-top-background);
+}
+
+:root:is(
+  [data-photo-preview-view="plan"],
+  [data-photo-preview-view="gear"],
+  :not([data-photo-preview-view]):has(#halfblue-chat-state:is([data-view="plan"], [data-view="gear"]))
+) .stApp .st-key-top_nav {
+  --photo-nav-inline-inset: var(--photo-space-3);
+  position: fixed;
+  z-index: 1000;
+  inset: 0 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+  padding-block: calc(var(--photo-safe-top) + var(--photo-space-1)) var(--photo-space-1);
+  padding-inline: max(var(--photo-nav-inline-inset), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  @media (max-width: 768px) {
+    --photo-nav-inline-inset: var(--photo-shell-inset);
+  }
+  @media (max-width: 480px) {
+    padding-block: calc(var(--photo-safe-top) + var(--photo-space-1) - 2px) calc(var(--photo-space-1) + 2px);
+  }
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 -4px;
+    pointer-events: none;
+    background: rgb(248 250 255 / 64%);
+    -webkit-backdrop-filter: blur(20px) saturate(150%);
+    backdrop-filter: blur(20px) saturate(150%);
+    -webkit-mask-image: linear-gradient(#000 calc(100% - 14px), transparent);
+    mask-image: linear-gradient(#000 calc(100% - 14px), transparent);
+    @media (max-width: 768px) {
+      background-color: rgb(248 250 255 / 88%);
+    }
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      background-color: var(--photo-background);
+    }
+  }
+}
+
+.stApp .st-key-top_nav [data-testid="stHorizontalBlock"]:not(:where([data-testid="stHorizontalBlock"] [data-testid="stHorizontalBlock"])) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 4px;
+}
+
+.stApp .st-key-top_nav [data-testid="stColumn"] {
+  width: 100%;
+  min-width: 0;
+}
+
+.stApp .photo-brand {
+  display: flex;
+  align-items: center;
+  min-height: var(--photo-control-height);
+  white-space: nowrap;
+  color: var(--photo-text);
+  font: 600 19px/1.2 var(--photo-display);
+  letter-spacing: -0.022em;
+}
+
+.stApp .photo-wordmark {
+  font-family: Georgia, "Times New Roman", serif;
+  /* Align the visible lettering with the side icons. */
+  translate: 0 -3px;
+}
+.stApp .photo-brand-letter {
+  color: var(--photo-theme);
+  font-size: calc(36em / 22);
+  font-style: italic;
+  line-height: 1;
+  margin-inline: -0.5px -2px;
+}
+
+.stApp .st-key-top_nav [data-testid="stPopover"] {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.stApp .st-key-header_utilities {
+  --header-action-width: 36px;
+  position: relative;
+  /* Account for the optical inset around the settings glyph. */
+  inset-inline-end: calc((var(--photo-control-height) - var(--header-action-width)) / 2 - 9px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  gap: 0;
+  min-width: 0;
+  @media (max-width: 768px) {
+    /* The 18px settings glyph draws 14px of ink, centered in its existing button. */
+    inset-inline-end: calc((14px - var(--header-action-width)) / 2);
+  }
+  @media (max-width: 480px) { --header-action-width: 32px; }
+}
+.stApp .st-key-header_utilities > * {width: auto; min-width: 0; max-width: 100%; flex: 0 1 auto;}
+.stApp .st-key-header_utilities > :is(
+  .st-key-header_settings, .st-key-nav_plan, .st-key-view_my_devices,
+  :has(> :is(.st-key-header_settings, .st-key-nav_plan, .st-key-view_my_devices))
+) {flex: none;}
+.stApp .st-key-header_weather {
+  position: relative;
+  justify-content: center;
+  min-width: 0;
+  min-height: var(--photo-control-height);
+  max-width: min(100%, 190px);
+  gap: 0;
+  /* Align the first visible mark: the location pin, or the city text on narrow phones. */
+  @media (max-width: 768px) { inset-inline-start: -3px; }
+  @media (max-width: 480px) { inset-inline-start: -1px; }
+}
+.stApp .home-weather-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 4px;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--photo-text);
+  white-space: nowrap;
+  @media (max-width: 360px) {
+    gap: 1px;
+    font-size: 12.5px;
+  }
+}
+.stApp .st-key-top_nav :is(.home-weather-header-location, .st-key-header_utilities [data-testid="stIconMaterial"]) {
+  width: 1em;
+  height: 1em;
+  font: 400 18px/1 "Material Symbols Rounded";
+  font-feature-settings: "liga";
+  letter-spacing: normal;
+}
+.stApp .home-weather-header-location {
+  flex: none;
+  align-self: center;
+  margin-inline-end: 1px;
+  overflow: hidden;
+  color: var(--photo-muted);
+  @media (max-width: 360px) { margin-inline-end: 2px; }
+}
+@media (max-width: 480px) {
+  .stApp .st-key-top_nav .home-weather-header-location { display: none; }
+}
+.stApp .home-weather-header-city, .stApp .home-weather-header-sky {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.stApp .home-weather-header-sky {flex-shrink: 2;}
+.stApp .home-weather-header-temperature {flex: none; font-weight: inherit; font-variant-numeric: tabular-nums;}
+.stApp .st-key-header_utilities :is(.st-key-header_settings, .st-key-nav_plan, .st-key-view_my_devices) button {
+  width: var(--header-action-width);
+  height: var(--photo-control-height);
+  position: relative;
+  &, &:enabled:is(:hover, :active) {
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--photo-muted);
+    box-shadow: none;
+    transform: none;
+    transition: color 160ms ease-out;
+  }
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 50% auto auto 50%;
+    width: 32px;
+    height: 32px;
+    translate: -50% -50%;
+    border-radius: 50%;
+    background: var(--photo-theme-soft);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 160ms ease-out;
+  }
+  & [data-testid="stMarkdownContainer"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  & [data-testid="stIconMaterial"] {
+    position: absolute;
+    inset: 50% auto auto 50%;
+    translate: -50% -50%;
+    margin: 0;
+  }
+  & [data-has-shortcut] {gap: 0;}
+  &:focus-visible {
+    outline: 2px solid var(--photo-theme);
+    outline-offset: 1px;
+  }
+}
+.stApp .st-key-header_settings button > div > [aria-hidden="true"] {display: none;}
+.stApp .st-key-header_settings button [data-testid="stIconMaterial"] {rotate: 0deg;}
+.stApp .st-key-header_settings button[aria-expanded="true"] [data-testid="stIconMaterial"] {
+  rotate: 40deg;
+}
+.stApp .home-weather-cards {
+  --weather-card-size: var(--photo-weather-card-size);
+  container: planning-content / inline-size;
+  display: flow-root;
+  padding-block-start: var(--photo-weather-gap, var(--photo-space-2));
+  color: var(--photo-text);
+}
+.stApp .home-weather-cards-status {
+  margin: 0 0 8px;
+  color: var(--photo-muted);
+  font: 400 12px/1.5 var(--photo-font);
+}
+.stApp :is(.home-weather-cards-grid, .st-key-chat_history) {
+  width: min(100%, var(--photo-weather-grid-width));
+  margin-inline: auto;
+}
+.stApp .home-weather-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, var(--weather-card-size));
+  gap: var(--photo-weather-grid-gap);
+}
+/* Four 178px square cards plus three 16px gaps fit at the input's full width. */
+@container planning-content (min-width: 760px) {
+  .stApp :is(.home-weather-cards-grid, .st-key-chat_history) {width: 100%;}
+
+  .stApp .home-weather-cards-grid {
+    grid-template-columns: repeat(4, var(--weather-card-size));
+    gap: var(--photo-space-2);
+  }
+}
+.stApp .home-weather-card {
+  --weather-card-inset: var(--photo-space-2);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  inline-size: 100%;
+  aspect-ratio: 1;
+  min-width: 0;
+  min-block-size: 0;
+  padding: var(--weather-card-inset);
+  border: 0;
+  border-radius: var(--photo-radius-card);
+  background: var(--photo-surface);
+  box-shadow: var(--photo-card-shadow);
+  overflow-wrap: anywhere;
+}
+/* Use a single column when the content cannot fit the grid outside the phone layout. */
+@media (width < 390px), (width > 480px) {
+  @container planning-content (width < 368px) {
+    .stApp .home-weather-cards-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--photo-space-1);
+      /* Keep the two-row height for positioning the upper modules. */
+      margin-block-end: calc(-2 * (var(--weather-card-size) + var(--photo-space-1)));
+    }
+    .stApp .home-weather-card {
+      aspect-ratio: auto;
+      block-size: var(--weather-card-size);
+    }
+  }
+}
+.stApp .home-weather-card[data-kind="solar"] {
+  overflow: hidden;
+}
+.stApp .home-weather-card-title {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  color: var(--photo-muted);
+  font: 500 var(--photo-weather-card-small-size)/1.4 var(--photo-font);
+  letter-spacing: -0.011em;
+}
+.stApp .home-weather-card-icon {
+  flex: none;
+  inline-size: 1em;
+  block-size: 1em;
+  font: 400 1em/1 "Material Symbols Rounded";
+  font-feature-settings: "liga";
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+.stApp .home-weather-card-value {
+  margin: 5px 0;
+  color: var(--photo-text);
+  font: 500 32px/1.16 var(--photo-display);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+.stApp .home-weather-card-value:has(+ .home-weather-card-subtitle) {margin-block-end: 0;}
+.stApp .home-weather-card-subtitle {
+  margin: 0;
+  color: var(--photo-text);
+  font: 400 16px/1.25 var(--photo-font);
+}
+.stApp .home-weather-card-detail {
+  margin: auto 0 0;
+  padding-block-start: 2px;
+  color: var(--photo-muted);
+  font: 400 var(--photo-weather-card-small-size)/1.28 var(--photo-font);
+  text-wrap: balance;
+}
+.stApp .home-weather-card[data-kind="solar"] .home-weather-card-detail {
+  word-break: keep-all;
+}
+.stApp .home-weather-card[data-kind="precipitation"] .home-weather-card-detail {
+  text-wrap: wrap;
+}
+.stApp .home-weather-detail-amount {white-space: nowrap;}
+.stApp .home-weather-card-track {
+  position: relative;
+  flex: 0 0 4px;
+  margin-block: 6px;
+  block-size: 4px;
+  border-radius: 4px;
+}
+.stApp .home-weather-card[data-kind="uv"] .home-weather-card-track {
+  margin-block: auto;
+  background: linear-gradient(90deg, #50ad82 0%, #e5c549 33%, #e89148 59%, #d35660 78%, #885aa7 100%);
+}
+.stApp .home-weather-card[data-kind="uv"] .home-weather-card-subtitle {margin-block-end: 4px;}
+.stApp .home-weather-card[data-kind="uv"] .home-weather-card-detail {
+  margin-block-start: 0;
+  padding-block-start: 4px;
+}
+.stApp .home-weather-solar-chart {
+  display: block;
+  flex: 0 1 auto;
+  inline-size: calc(100% + var(--weather-card-inset) + var(--weather-card-inset));
+  max-inline-size: none;
+  block-size: auto;
+  aspect-ratio: 172 / 64;
+  min-block-size: 0;
+  margin-block: auto;
+  margin-inline: calc(-1 * var(--weather-card-inset));
+  object-fit: fill;
+}
+.stApp .home-weather-solar-chart + .home-weather-card-detail {margin-block-start: 0;}
+.stApp .home-weather-card-track::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: clamp(4px, var(--weather-marker), calc(100% - 4px));
+  width: 8px;
+  height: 8px;
+  border: 2px solid var(--photo-surface);
+  border-radius: 50%;
+  background: var(--photo-theme);
+  box-shadow: 0 0 0 1px var(--photo-selected-line);
+  transform: translate(-50%, -50%);
+}
+
+.stApp .st-key-planning_view [data-testid="stForm"] {
+  padding: 0;
+  border: 0;
+}
+
+.stApp [class*="st-key-plan_detail_"] {
+  padding: var(--photo-card-inset);
+}
+
+.stApp .st-key-capsule [data-testid="stTextInputRootElement"],
+.stApp .st-key-capsule [data-testid="stDateInputFieldsScroller"] :is(
+  :has(> [role="spinbutton"]), [role="spinbutton"]:first-child
+) {
+  padding-inline-start: 0;
+}
+
+.stApp .st-key-capsule [data-testid="stDateInputFieldsScroller"] {
+  padding-inline-start: var(--photo-input-inset);
+}
+
+.stApp .st-key-capsule [data-testid="stTextInputRootElement"] > :has(> [data-testid="stTextInputIcon"]) {
+  order: 1;
+}
+
+.stApp .st-key-capsule :is(
+  [data-testid="stTextInputRootElement"] > :has(> [data-testid="stTextInputIcon"]),
+  [data-testid="stDateInputCalendarButton"], [data-testid="stSelectbox"] button[aria-label="Open"]
+) {
+  display: grid;
+  place-items: center;
+  inline-size: var(--photo-control-height);
+  flex: 0 0 var(--photo-control-height);
+  margin-inline-end: 0;
+  padding: 0;
+  color: var(--photo-muted);
+}
+
+.stApp .st-key-browse_toolbar {
+  margin-top: var(--photo-space-2);
+}
+
+.stApp .st-key-browse_toolbar [role="radiogroup"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--photo-space-1);
+}
+
+.stApp .st-key-browse_toolbar :is([data-testid="stRadioOption"], [role="radiogroup"] > label) {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--photo-control-height);
+  margin: 0;
+  padding: 0 var(--photo-space-2);
+  border: 1px solid transparent;
+  border-radius: var(--photo-radius-control);
+  color: var(--photo-muted);
+  transition: background var(--photo-motion), border-color var(--photo-motion), color var(--photo-motion);
+}
+
+.stApp .st-key-browse_toolbar :is([data-testid="stRadioOption"][data-selected="true"], [role="radiogroup"] > label:has(input:checked)) {
+  border-color: var(--photo-theme);
+  background: var(--photo-theme-soft);
+  color: var(--photo-theme);
+}
+
+.stApp .st-key-browse_toolbar [role="radiogroup"] > label > div:first-child {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.stApp .st-key-browse_toolbar [data-testid="stRadioOption"] > div > div:first-child {
+  display: none;
+}
+
+.stApp .results-heading {
+  margin-top: var(--photo-space-2);
+}
+
+.stApp .results-heading > p {
+  margin-top: var(--photo-space-1);
+  color: var(--photo-muted);
+}
+
+.stApp .st-key-test_records {
+  margin-top: var(--photo-space-2);
+}
+
+.stApp [class*="st-key-plan_metrics_"] {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--photo-space-3);
+  align-items: start;
+  padding: var(--photo-space-2) 0;
+  border-block: 1px solid var(--photo-theme-soft);
+}
+.stApp [class*="st-key-plan_metrics_"] > :last-child [data-testid="stMetricValue"] > div {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.stApp .plan-items h4 {
+  font-size: 16px;
+  margin: 0 0 var(--photo-space-2);
+}
+
+.stApp .plan-items .plan-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--photo-body-size);
+  line-height: 1.5;
+}
+
+.stApp .plan-items li {
+  margin: 0;
+  padding-bottom: var(--photo-space-2);
+  overflow-wrap: anywhere;
+}
+
+.stApp .plan-items li:last-child {
+  padding-bottom: 0;
+}
+
+.stApp .plan-steps li {
+  position: relative;
+  padding-inline-start: var(--photo-space-3);
+}
+
+.stApp .plan-steps li::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  inset-inline-start: 3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--photo-theme);
+}
+
+.stApp .plan-steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 15px;
+  bottom: -7px;
+  inset-inline-start: 6.5px;
+  border-inline-start: 1px solid var(--photo-line);
+}
+
+.stApp [class*="st-key-plan_detail_"] p.plan-fallback {
+  padding: var(--photo-space-1) 12px;
+  border-radius: var(--photo-radius-control);
+  background: var(--photo-theme-soft);
+  font-size: var(--photo-body-size);
+}
+
+.stApp [class*="st-key-plan_detail_"] [data-testid="stMetricValue"] {
+  font: 600 24px/1.2 var(--photo-display);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.022em;
+}
+
+.stApp .st-key-field_view [data-testid="stForm"] {
+  padding: var(--photo-space-3);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stFileUploaderDropzone"],
+.stApp [data-testid="stExpander"] {
+  border-radius: var(--photo-radius-card);
+}
+
+.stApp [data-testid="stExpander"] summary {
+  min-height: var(--photo-control-height);
+}
+
+:is(.stApp, [data-testid="stPopoverBody"]) [data-testid="stAlertContainer"]:has(
+  > :is([data-testid="stAlertContentInfo"], [data-testid="stAlertContentSuccess"])
+) {
+  background: var(--photo-theme-soft);
+  color: var(--photo-theme);
+}
+
+[data-testid="stPopoverBody"] {
+  box-sizing: border-box;
+  max-width: min(440px, calc(100vw - 32px));
+  padding: var(--photo-space-2);
+  color: var(--photo-text);
+  font-family: var(--photo-font);
+  box-shadow: 0 16px 48px rgba(23, 36, 58, 0.14);
+}
+[data-testid="stPopoverBody"]:has(.st-key-settings_tabs) {
+  --settings-title: #222;
+  --settings-text: #444;
+  --settings-muted: #666;
+  --settings-line: #e5e5e5;
+  width: min(320px, calc(100vw - 16px));
+  min-width: 0 !important;
+  padding-block-start: 6px;
+  border: 0;
+  background: #fff;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+[data-testid="stPopoverBody"] .st-key-settings_tabs [role="tablist"] {
+  gap: 0;
+}
+[data-testid="stPopoverBody"] .st-key-settings_tabs [role="tablist"]::after {
+  content: none;
+}
+[data-testid="stPopoverBody"] .st-key-settings_tabs [role="tab"] {
+  flex: 1 1 0;
+  min-width: 0;
+  justify-content: center;
+  padding-inline: 4px;
+  color: var(--settings-title);
+  text-align: center;
+}
+.st-key-settings_tabs [role="tabpanel"]
+  :is([data-testid="stSlider"], [data-testid="stRadio"], [data-testid="stSelectbox"], [data-testid="stTextInput"])
+  > [data-testid="stWidgetLabel"] {
+  min-height: 32px;
+  align-items: center;
+  margin-block-end: 4px;
+}
+.st-key-settings_tabs [role="tabpanel"] :is(
+  h3,
+  :is([data-testid="stSlider"], [data-testid="stRadio"], [data-testid="stSelectbox"], [data-testid="stTextInput"])
+    > [data-testid="stWidgetLabel"] p
+) {
+  color: var(--settings-title);
+  font-size: var(--photo-body-size);
+  font-weight: 400;
+  line-height: 1.2;
+}
+.st-key-settings_tabs :is(.st-key-experience_mode, .st-key-response_tone, [class*="st-key-chat_response_mode_"])
+  [data-testid="stRadio"] > [data-testid="stWidgetLabel"] {
+  min-height: 20px;
+  margin-block-end: 3px;
+}
+.st-key-settings_tabs :is(.st-key-experience_mode, .st-key-response_tone, [class*="st-key-chat_response_mode_"]) [role="radiogroup"] {
+  min-height: 32px;
+}
+.st-key-settings_tabs [role="tabpanel"]
+  :is([role="radiogroup"], [data-testid="stCheckbox"], [data-testid="stCaptionContainer"]) p {
+  color: var(--settings-text);
+  font-size: var(--photo-body-size);
+  font-weight: 300;
+  line-height: 1.35;
+}
+.st-key-settings_tabs [role="tabpanel"] .st-key-settings_data_sources [data-testid="stCaptionContainer"] p {
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+.st-key-settings_tabs [data-testid="stCaptionContainer"] a {
+  color: inherit;
+}
+.st-key-settings_tabs [data-testid="stSliderThumbValue"] {
+  color: var(--settings-text);
+}
+
+[data-testid="stPopoverBody"] [data-baseweb="tab-list"] {
+  gap: var(--photo-space-2);
+}
+
+[data-testid="stPopoverBody"] :is([data-baseweb="tab"], [role="tab"]) {
+  min-height: var(--photo-control-height);
+}
+
+body:has(.st-key-experience_mode [data-testid="stTooltipHoverTarget"][aria-describedby])
+  [role="tooltip"] {
+  max-inline-size: min(292px, calc(100vw - 32px));
+}
+body:has(.st-key-experience_mode [data-testid="stTooltipHoverTarget"][aria-describedby])
+  [role="tooltip"] [data-testid="stTooltipContent"] p {
+  font-size: 0.8125rem;
+  white-space: normal;
+}
+
+@media (max-width: 1023px) {
+  :root { --photo-shell-inset: var(--photo-space-3); }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --photo-shell-inset: var(--photo-space-2);
+    --photo-card-inset: var(--photo-space-2);
+  }
+
+  .stApp [data-testid="stMainBlockContainer"] {
+    padding-bottom: var(--photo-space-4);
+  }
+
+  .stApp h1 { font-size: 24px; }
+  .stApp h2 { font-size: 22px; }
+
+  .stApp .photo-brand {
+    font-size: 16px;
+  }
+
+}
+
+@media (max-width: 640px) {
+  .stApp [class*="st-key-plan_metrics_"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--photo-space-2);
+  }
+
+  .stApp .st-key-field_view [data-testid="stForm"] {
+    padding: var(--photo-space-2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stApp *, [data-testid="stPopoverBody"] * {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  :is(.stApp, [data-testid="stPopoverBody"]) button {
+    transform: none !important;
+  }
+}
+
+.stApp .st-key-revision_editor {
+  margin-top: var(--photo-space-2);
+  padding: var(--photo-card-inset);
+  border: var(--photo-material-border);
+  border-radius: var(--photo-radius-card);
+  background: var(--photo-surface);
+}
+
+.stApp .st-key-revision_editor form,
+.stApp .st-key-revision_editor [data-testid="stForm"] {
+  padding: 0;
+}
+
+.stApp .st-key-update_plan {
+  width: fit-content;
+  margin-inline-start: auto;
+}
+
+.stApp .st-key-update_plan button {
+  color: #fff;
+  background: var(--photo-theme);
+  border-color: var(--photo-theme);
+}
+
+.stApp .st-key-revision_status {
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px var(--photo-space-2);
+  border-radius: var(--photo-radius-control);
+  background: var(--photo-theme-soft);
+}
+
+.stApp .st-key-experience_mode [role="radiogroup"] {
+  gap: var(--photo-space-2);
+}
+
+.stApp .st-key-experience_mode [role="radiogroup"] > label {
+  min-height: var(--photo-control-height);
+}
+
+.stApp .st-key-field_gear_summary {
+  padding: var(--photo-space-2);
+  border: var(--photo-material-border);
+  border-radius: var(--photo-radius-control);
+  background: var(--photo-material);
+  overflow-wrap: anywhere;
+}
+
+.stApp .st-key-field_gear_summary [data-testid="stVerticalBlock"] {
+  gap: var(--photo-space-1);
+}
+
+.stApp .st-key-field_gear_summary pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: inherit;
+}
+
+:root:is(
+  [data-photo-preview-view="plan"],
+  :not([data-photo-preview-view]):has(#halfblue-chat-state[data-view="plan"])
+):has(#halfblue-chat-state[data-chat-page="home"]) .stApp {
+  & [data-testid="stMain"] { scroll-padding-block-start: var(--chat-nav-bottom); }
+  & [data-testid="stMainBlockContainer"] {
+    /* Keep the original landing position after fixing the header. */
+    --photo-home-top: calc(var(--chat-nav-bottom) - 4px);
+    max-width: none;
+    padding-inline: 0;
+    padding-block: var(--photo-home-top) 0;
+    & > [data-testid="stVerticalBlock"] {
+      gap: 0;
+      & > [data-testid="stLayoutWrapper"]:has(> :is(.st-key-planning_page, .st-key-test_records)) {
+        box-sizing: border-box;
+        max-width: var(--photo-shell-width);
+        margin-inline: auto;
+        padding-inline: var(--photo-shell-inset);
+      }
+    }
+    & .st-key-planning_page { container: planning-home / inline-size; }
+  }
+}
+.stApp .st-key-planning_landing {
+  box-sizing: border-box;
+  padding-block-start: var(--photo-space-2);
+}
+
+/* Keep the composer's leading space while sharing the space below it around the weather. */
+.stApp .st-key-planning_landing:not(:has(.st-key-planning_error)) {
+  --photo-landing-default-lift: -16px;
+  --photo-weather-gap: max(var(--photo-space-2), env(safe-area-inset-bottom, 0px));
+  --photo-weather-space-share: calc(var(--photo-landing-space-below, 1.1) / 2);
+  display: flex;
+  flex-direction: column;
+  min-block-size: calc(100dvh - var(--photo-home-top) - 1px);
+  gap: 0;
+  padding-block: var(--photo-space-3) var(--photo-weather-gap);
+
+  &::after {
+    content: "";
+    flex: var(--photo-weather-space-share) 0 0px;
+  }
+
+  & > [data-testid="stLayoutWrapper"]:has(> .st-key-planning_first_screen) {
+    flex: calc(1 + var(--photo-weather-space-share)) 0 auto;
+  }
+
+  & .st-key-planning_first_screen {
+    gap: 0;
+  }
+
+  & .st-key-planning_first_screen > [data-testid="stLayoutWrapper"]:has(> .st-key-planning_view) {
+    flex: 1 0 auto;
+    flex-direction: column;
+
+    & > .st-key-planning_view {
+      flex: 0 0 auto;
+    }
+
+    &::before, &::after {
+      content: "";
+      flex: 1;
+    }
+
+    &::after {
+      flex-grow: var(--photo-weather-space-share);
+    }
+  }
+
+  & .st-key-planning_composer {
+    --photo-composer-top: 0px;
+    translate: 0 var(--photo-landing-lift, var(--photo-landing-default-lift));
+  }
+
+  & .home-weather-cards {
+    translate: 0 var(--photo-weather-shift, 0px);
+  }
+}
+
+@property --photo-glow-expansion {
+  /* Escape the angle brackets so Streamlit passes this stylesheet through its HTML filter. */
+  syntax: "\3c number\3e ";
+  inherits: false;
+  initial-value: 0;
+}
+.stApp :is(
+  .st-key-planning_composer,
+  .home-weather-cards,
+  [data-testid="stLayoutWrapper"]:has(> .st-key-chat_history)
+) {
+  width: min(100%, var(--photo-composer-width));
+  margin-inline: auto;
+}
+.stApp .st-key-planning_composer {
+  --photo-composer-top: clamp(64px, 14svh, 144px);
+  --photo-composer-row-gap: var(--photo-space-2);
+  --photo-glow-opacity: 1;
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  min-width: 0;
+  padding-block-start: var(--photo-composer-top);
+  gap: var(--photo-composer-row-gap);
+}
+/* Use the same available width for the input and both grids. */
+@container planning-home (348px <= width < 760px) {
+  .stApp :is(
+    .st-key-planning_composer,
+    .home-weather-cards,
+    [data-testid="stLayoutWrapper"]:has(> .st-key-chat_history)
+  ) {
+    width: calc(100% - 2 * (var(--photo-space-4) - var(--photo-shell-inset)));
+  }
+}
+@media (max-width: 480px) {
+  .stApp :is(
+    .st-key-planning_composer,
+    .home-weather-cards,
+    .home-weather-cards-grid,
+    .st-key-chat_history,
+    [data-testid="stLayoutWrapper"]:has(> .st-key-chat_history)
+  ) {
+    width: 100%;
+  }
+}
+@media (390px <= width <= 480px) {
+  .stApp :is(.home-weather-cards .home-weather-cards-grid, .st-key-chat_history, .st-key-planning_composer) {
+    width: var(--photo-weather-grid-width);
+    margin-inline: calc((100% - var(--photo-weather-grid-width)) / 2);
+  }
+  .stApp .st-key-planning_composer { max-width: none; }
+}
+/* The rendered guide and the glow update together after a mode change. */
+.stApp .st-key-planning_composer:has(.planning-intro[data-guide-mode="learning"]) {
+  --photo-glow-target: 1;
+}
+.stApp .st-key-planning_composer::before {
+  /* Derive the size and strength from one progress value for consistent interpolation. */
+  --photo-glow-expansion: var(--photo-glow-target, 0);
+  --photo-glow-half-width: calc(504px + 100px * var(--photo-glow-expansion));
+  --photo-glow-vertical: calc(116px + 40px * var(--photo-glow-expansion));
+  --photo-glow-gutter: calc(8px - 6px * var(--photo-glow-expansion));
+  --photo-glow-intensity: calc(1 + 0.22 * var(--photo-glow-expansion));
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-block: calc(var(--photo-composer-top) - var(--photo-glow-vertical)) calc(0px - var(--photo-glow-vertical));
+  inset-inline: calc(50% - min(var(--photo-glow-half-width), 50vw - var(--photo-glow-gutter)));
+  opacity: var(--photo-glow-opacity);
+  pointer-events: none;
+  background: radial-gradient(ellipse 50% 50% at center,
+    rgb(77 121 231 / calc(30% * var(--photo-glow-intensity))),
+    rgb(95 136 232 / calc(22% * var(--photo-glow-intensity))) 40%,
+    rgb(116 153 239 / calc(11% * var(--photo-glow-intensity))) 66%,
+    rgb(136 170 244 / calc(4% * var(--photo-glow-intensity))) 84%,
+    transparent 100%) center / 100% 100% no-repeat;
+}
+.stApp .planning-intro {padding-block-end: calc(44px - var(--photo-composer-row-gap));}
+.stApp .planning-intro h1 {
+  margin: 0;
+  padding: 0;
+  color: var(--photo-text);
+  text-align: center;
+  font: 300 min(32px, 9.5cqi)/1.18 var(--photo-display);
+  letter-spacing: 0.03em;
+}
+@media (max-width: 480px) {
+  .stApp .planning-intro h1 { font-size: calc(min(32px, 9.5cqi) - 1px); }
+}
+/* Keep the desktop heading size down to the four-weather-card breakpoint. */
+@container planning-home (min-width: 760px) {
+  .stApp .planning-intro h1 {font-size: 43px;}
+}
+.stApp :is(.st-key-planning_surface, .st-key-chat_composer_surface) {
+  gap: 6px;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 0;
+  border-radius: 32px;
+  background: var(--photo-surface, #fff);
+  box-shadow: 0 8px 36px color-mix(in srgb, var(--photo-theme) 8%, transparent),
+    0 2px 6px color-mix(in srgb, var(--photo-text) 4%, transparent);
+}
+.stApp .st-key-planning_composer [data-testid="stForm"] > [data-testid="stVerticalBlock"] {
+  gap: 12px;
+}
+.stApp .st-key-planning_composer :is(
+  .st-key-planning_composer_enhancer, [data-testid="stLayoutWrapper"]:has(> .st-key-planning_composer_enhancer)
+) {display: none;}
+.stApp .st-key-planning_row :is(
+  [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-planning_add),
+  [data-testid="stForm"] [data-testid="stHorizontalBlock"]
+) {
+  display: grid;
+  align-items: end;
+  gap: 4px;
+}
+.stApp .st-key-planning_row [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-planning_add) {
+  grid-template-columns: var(--photo-control-height) minmax(0, 1fr);
+}
+.stApp .st-key-planning_row [data-testid="stForm"] [data-testid="stHorizontalBlock"] {
+  grid-template-columns: minmax(0, 1fr) var(--photo-control-height);
+}
+.stApp .st-key-planning_row [data-testid="stColumn"] {min-width: 0; width: 100%;}
+.stApp :is(.st-key-planning_row, .st-key-chat_reply_row) :is(.st-key-goal_text, .st-key-revision_text) :is(
+  [data-testid="stTextAreaRootElement"], [data-baseweb="base-input"], [data-baseweb="textarea"]
+),
+.stApp :is(.st-key-planning_row, .st-key-chat_reply_row) :is(.st-key-goal_text, .st-key-revision_text) :is(
+  [data-testid="stTextAreaRootElement"], [data-baseweb="textarea"]
+):focus-within {
+  height: auto;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.stApp :is(.st-key-planning_row, .st-key-chat_reply_row) :is(.st-key-goal_text, .st-key-revision_text) textarea {
+  display: block;
+  box-sizing: border-box;
+  height: var(--composer-input-height, 44px);
+  min-height: 44px;
+  max-height: 132px;
+  padding: 11px 4px;
+  border: 0;
+  background: transparent;
+  color: var(--photo-text);
+  font: 400 calc(var(--photo-body-size) + 3px)/22px var(--photo-font);
+  letter-spacing: 0.015em;
+  outline: none;
+  resize: none;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.stApp :is(.st-key-planning_row, .st-key-chat_reply_row)[data-composer-multiline]
+  :is(.st-key-goal_text, .st-key-revision_text) textarea {
+  padding-inline: calc((var(--composer-action) - var(--composer-add-icon-size)) / 2);
+}
+.stApp :is(.st-key-goal_text, .st-key-revision_text) textarea:placeholder-shown {white-space: nowrap; text-overflow: ellipsis;}
+.stApp :is(.st-key-goal_text, .st-key-revision_text) textarea::placeholder {
+  color: var(--photo-muted);
+  font: inherit;
+  letter-spacing: inherit;
+}
+.stApp .st-key-planning_row .st-key-goal_text [data-testid="InputInstructions"] {
+  position: static;
+  color: var(--photo-muted);
+  font: 400 11px/1.35 var(--photo-font);
+}
+.stApp .st-key-planning_row .st-key-goal_text [data-testid="InputInstructions"]:empty {display: none;}
+.stApp :is(.st-key-planning_row, .st-key-chat_reply_row) :is(.st-key-planning_add, .st-key-chat_add, .st-key-generate_plan, .st-key-update_plan) button[data-testid] {
+  display: grid;
+  place-items: center;
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  width: var(--photo-control-height);
+  min-width: var(--photo-control-height);
+  height: var(--photo-control-height);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+.stApp :is(.st-key-planning_add, .st-key-chat_add, .st-key-generate_plan, .st-key-update_plan) button::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: var(--composer-circle-inset, 4px);
+  border-radius: inherit;
+  background-color: var(--photo-action-fill);
+  pointer-events: none;
+}
+.stApp :is(.st-key-planning_add, .st-key-chat_add, .st-key-generate_plan, .st-key-update_plan) button [data-testid="stMarkdownContainer"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.stApp :is(.st-key-planning_add, .st-key-chat_add) button > div > [aria-hidden="true"] {display: none;}
+.stApp :is(.st-key-planning_add, .st-key-chat_add, .st-key-generate_plan, .st-key-update_plan) button [data-testid="stIconMaterial"] {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  font-size: 22px;
+  line-height: 1;
+}
+.stApp :is(.st-key-planning_add, .st-key-chat_add) button {
+  --photo-action-fill: color-mix(in srgb, var(--photo-theme-soft) 55%, var(--photo-surface));
+  color: var(--photo-muted);
+}
+.stApp :is(.st-key-planning_add, .st-key-chat_add) button[aria-expanded="true"] {
+  --photo-action-fill: var(--photo-theme-soft);
+  --photo-add-turn: 45deg;
+  color: var(--photo-theme);
+}
+.stApp :is(.st-key-planning_add, .st-key-chat_add) button [data-testid="stIconMaterial"] {
+  width: var(--composer-add-icon-size);
+  height: var(--composer-add-icon-size);
+  font-size: 0;
+  transform: translate(-50%, -50%) rotate(var(--photo-add-turn, 0deg));
+}
+.stApp :is(.st-key-planning_add, .st-key-chat_add) button [data-testid="stIconMaterial"]::before,
+.stApp :is(.st-key-planning_add, .st-key-chat_add) button [data-testid="stIconMaterial"]::after {
+  content: "";
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 100%;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+}
+.stApp :is(.st-key-planning_add, .st-key-chat_add) button [data-testid="stIconMaterial"]::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+.stApp :is(.st-key-generate_plan, .st-key-update_plan) button:enabled {
+  --photo-action-fill: var(--photo-theme);
+  color: #fff;
+}
+.stApp :is(.st-key-generate_plan, .st-key-update_plan) button:disabled {
+  --photo-action-fill: var(--photo-line);
+  color: var(--photo-muted);
+}
+/* The hidden date field's wrapper must not occupy a row in the composer grid. */
+:is(.st-key-shoot_date_transport, [data-testid="stLayoutWrapper"]:has(> .st-key-shoot_date_transport)) {
+  display: none;
+}
+.stApp :is(.st-key-planning_add, .st-key-chat_add, .st-key-generate_plan, .st-key-update_plan) button:focus-visible {
+  outline: 2px solid var(--photo-theme);
+  outline-offset: 2px;
+}
+[data-testid="stPopoverBody"]:has(.st-key-planning_add_content, .st-key-chat_add_content) {
+  width: min(248px, calc(100vw - 32px));
+  min-width: 0 !important;
+  padding: 12px;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: 0 10px 28px rgb(23 36 58 / 9%);
+}
+:is(.st-key-planning_add_content, .st-key-chat_add_content)[data-testid="stVerticalBlock"] {
+  --photo-control-height: 38px;
+  --photo-line: #d1d1d1;
+  gap: 10px;
+  min-width: 0;
+}
+:is(.st-key-planning_add_content, .st-key-chat_add_content) [data-testid="stWidgetLabel"] {margin-bottom: 4px;}
+:is(.st-key-planning_add_content, .st-key-chat_add_content) [data-testid="stTextInput"] {--photo-input-inset: 6px;}
+:is(.st-key-planning_add_content, .st-key-chat_add_content) [data-testid="stTextInput"] :has(> [data-testid="InputInstructions"]) {
+  display: none;
+}
+:is(.st-key-planning_add_content, .st-key-chat_add_content) :is([data-testid="stTextInputRootElement"], [data-testid="stDateInputField"]) {
+  height: var(--photo-control-height);
+}
+:is(.st-key-planning_add_content, .st-key-chat_add_content) [data-testid="stFileUploaderDropzone"] {
+  min-height: 0;
+  gap: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+:is(.st-key-planning_add_content, .st-key-chat_add_content) [data-testid="stFileUploaderDropzoneInstructions"] {display: none;}
+:is(.st-key-planning_add_content, .st-key-chat_add_content) [data-testid="stFileUploaderDropzone"] button {
+  width: 100%;
+  justify-content: center;
+  font-weight: 400;
+}
+:is(.st-key-planning_add_content, .st-key-chat_add_content) [data-testid="stFileUploaderDropzone"] button:is(:hover, :active) {
+  transform: none;
+}
+.stApp .st-key-planning_view:has(:is(.st-key-planning_results, .st-key-planning_error)) .st-key-planning_composer {
+  --photo-composer-top: 16px;
+  --photo-glow-opacity: 0.45;
+}
+.stApp .planning-attachment {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f2f2f2;
+  color: #333;
+  font-weight: 400;
+}
+.stApp .st-key-planning_composer .st-key-response_mode {min-width: 0; margin-inline: auto;}
+.stApp .st-key-planning_composer .st-key-response_mode [role="radiogroup"] {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.stApp .st-key-planning_composer .st-key-response_mode [data-testid="stRadioOption"] {
+  --photo-mode-fill: transparent;
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--photo-control-height);
+  min-height: var(--photo-control-height);
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--photo-text);
+  font: 400 var(--photo-body-size)/1.45 var(--photo-font);
+  letter-spacing: 0.015em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.stApp .st-key-planning_composer .st-key-response_mode [data-testid="stRadioOption"]::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 4px 0;
+  border-radius: inherit;
+  background-color: var(--photo-mode-fill);
+  pointer-events: none;
+}
+.stApp .st-key-planning_composer .st-key-response_mode [data-testid="stRadioOption"] p {
+  font: inherit;
+  font-size: calc(var(--photo-body-size) + 1.5px);
+  letter-spacing: inherit;
+  color: var(--photo-text);
+  translate: 0.5px 0.75px;
+}
+.stApp .st-key-planning_composer .st-key-response_mode [data-testid="stRadioOption"] > div > div:first-child {display: none;}
+.stApp .st-key-planning_composer .st-key-response_mode [data-testid="stRadioOption"]:has(input:checked) {
+  --photo-mode-fill: var(--photo-surface);
+}
+:root:not([data-mode-pointer-focus]) .stApp .st-key-planning_composer
+  .st-key-response_mode [data-testid="stRadioOption"]:has(input:focus-visible)::before {
+  outline: 2px solid var(--photo-theme);
+  outline-offset: 1px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .stApp .st-key-header_utilities :is(.st-key-header_settings, .st-key-nav_plan, .st-key-view_my_devices) button:enabled:hover {
+    color: var(--photo-theme);
+    &::before {opacity: 1;}
+  }
+  .stApp .st-key-planning_composer .st-key-response_mode [data-testid="stRadioOption"]:has(input:enabled:not(:checked)):hover {
+    --photo-mode-fill: color-mix(in srgb, var(--photo-theme) 4%, transparent);
+  }
+  .stApp :is(.st-key-planning_add, .st-key-chat_add) button:enabled:hover {
+    --photo-action-fill: var(--photo-theme-soft);
+    color: var(--photo-theme);
+  }
+  .stApp :is(.st-key-generate_plan, .st-key-update_plan) button:enabled:hover {
+    --photo-action-fill: var(--photo-theme-hover);
+    color: #fff;
+  }
+}
+@media (max-width: 600px) {
+  .stApp {
+    --photo-landing-space-below: 0.75;
+  }
+  .stApp .st-key-planning_landing:not(:has(.st-key-planning_error)) {--photo-landing-default-lift: -12px;}
+  .stApp .st-key-planning_composer {--photo-composer-top: clamp(32px, 7svh, 64px);}
+}
+@media (max-height: 600px) {
+  .stApp .st-key-planning_composer {--photo-composer-top: 20px;}
+}
+@media (max-width: 450px) and (max-height: 650px) {
+  .stApp .st-key-planning_landing:not(:has(.st-key-planning_error)) {
+    --photo-weather-gap: max(8px, env(safe-area-inset-bottom, 0px));
+    --photo-landing-default-lift: -4px;
+    padding-block-start: 60px;
+
+    & .st-key-planning_composer {--photo-composer-row-gap: 6px;}
+    & .st-key-planning_composer [data-testid="stForm"] > [data-testid="stVerticalBlock"] {
+      gap: 6px;
+    }
+    & .st-key-planning_composer::before {
+      mask: linear-gradient(transparent, #000 18px) bottom / 100% calc(100% - var(--photo-glow-vertical) + 4px) no-repeat;
+    }
+  }
+}
+@media (max-width: 480px) {
+  .stApp .st-key-planning_landing {
+    min-block-size: calc(100dvh - var(--photo-home-top));
+
+    & .home-weather-cards-grid { margin-block-end: 0; }
+  }
+  .stApp .st-key-planning_landing:not(:has(.st-key-planning_error)) {
+    /* Center the composer in the space between the header and the weather. */
+    --photo-weather-gap: max(var(--photo-space-2), env(safe-area-inset-bottom, 0px));
+    padding-block: var(--photo-space-3) max(var(--photo-space-3), env(safe-area-inset-bottom, 0px));
+
+    &::after { content: none; }
+    & > [data-testid="stLayoutWrapper"]:has(> .st-key-planning_first_screen) { flex: 1 0 auto; }
+    & .st-key-planning_first_screen > [data-testid="stLayoutWrapper"]:has(> .st-key-planning_view)::after {
+      flex-grow: 1;
+    }
+    & :is(.st-key-planning_composer, .home-weather-cards) { translate: none; }
+  }
+}
+@keyframes planning-heading-in {
+  from {opacity: 0; transform: translateY(14px);}
+  to {opacity: 1; transform: none;}
+}
+@keyframes planning-glow-in {
+  from {background-size: 72% 72%;}
+  to {background-size: 100% 100%;}
+}
+@keyframes halfblue-popover-open {
+  from {opacity: 0; translate: 0 -6px;}
+  to {opacity: 1; translate: 0 0;}
+}
+@keyframes halfblue-popover-close {
+  from {opacity: 1; translate: 0 0;}
+  to {opacity: 0; translate: 0 -6px;}
+}
+[data-halfblue-popover-exit] {
+  z-index: 1100;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stApp .st-key-planning_composer {
+    --photo-intro-motion: 400ms cubic-bezier(0.2, 0.72, 0.3, 1);
+  }
+  .stApp :is(.st-key-planning_add, .st-key-chat_add, .st-key-generate_plan, .st-key-update_plan) button::before,
+  .stApp .st-key-planning_composer .st-key-response_mode [data-testid="stRadioOption"]::before {
+    transition: background-color 160ms ease-out;
+  }
+  .stApp .st-key-planning_composer:has(.st-key-response_mode input) .planning-intro:not([data-photo-revisited]) h1 {
+    animation: planning-heading-in var(--photo-intro-motion) both;
+  }
+  .stApp .st-key-planning_composer:has(.planning-intro:not([data-photo-revisited]) h1):has(.st-key-response_mode input)::before {
+    animation: planning-glow-in var(--photo-intro-motion);
+  }
+  .stApp .st-key-planning_composer::before {
+    transition: --photo-glow-expansion var(--photo-intro-motion);
+  }
+  .stApp :is(.st-key-planning_add, .st-key-chat_add) button [data-testid="stIconMaterial"] {
+    transition: transform 200ms ease-out;
+  }
+  .stApp .st-key-header_settings button [data-testid="stIconMaterial"] {
+    transition: rotate 220ms ease-out;
+  }
+  [data-testid="stPopoverBody"]:has(.st-key-planning_add_content, .st-key-chat_add_content, .st-key-settings_tabs) {
+    animation: halfblue-popover-open 180ms ease-out both;
+  }
+  [data-testid="stPopoverBody"][data-halfblue-popover-exit]:has(.st-key-planning_add_content, .st-key-chat_add_content, .st-key-settings_tabs) {
+    animation: halfblue-popover-close 150ms ease-in both;
+  }
+}

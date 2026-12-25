@@ -1,0 +1,1053 @@
+[
+  {
+    "id": "4ba4f8bdb7775c7598fa0ca6b5d4213b",
+    "title": "港中大（深圳）｜从晚霞到蓝调",
+    "updated_at": "2026-11-30T01:02:00+00:00",
+    "synthetic_example": true,
+    "input": {
+      "location_text": "深圳大学",
+      "target_date": "2026-11-28",
+      "radius_km": 10,
+      "device_type": "手机自动模式",
+      "device_model": "iPhone 18 Pro Max",
+      "device_capabilities": [
+        "RAW",
+        "手动快门",
+        "手动光圈",
+        "白平衡",
+        "直方图"
+      ],
+      "photography_level": "初阶",
+      "response_mode": "快捷模式",
+      "goal_text": "我最近想拿手机出去拍拍照，练练摄影。第一次该从哪儿开始？",
+      "reference_image_name": null,
+      "experience_mode": "新手模式",
+      "gear_plan": null,
+      "archived_replay": false,
+      "response_tone": "专业可靠"
+    },
+    "settings": [
+      "Mock 演示",
+      false
+    ],
+    "guided": false,
+    "selection": [
+      {
+        "id": "73afaf21a1b64f7988c0483df66fa23c",
+        "category": "拍摄设备",
+        "kind": "手机",
+        "model": "iPhone 18 Pro Max",
+        "specs": [
+          {
+            "name": "可用镜头",
+            "value": "4800 万像素超广角、主摄、4× 长焦",
+            "confirmed": true,
+            "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+            "url": "https://support.apple.com/zh-cn/148591"
+          },
+          {
+            "name": "焦段",
+            "value": "等效 13、24、100 mm；48 mm 与 200 mm 由主摄及长焦裁切获得",
+            "confirmed": true,
+            "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+            "url": "https://support.apple.com/zh-cn/148591"
+          },
+          {
+            "name": "镜头光圈",
+            "value": "超广角 f/2.2；主摄 f/1.48、f/1.8、f/2.8、f/4.0 四档可变光圈；长焦 f/2.8",
+            "confirmed": true,
+            "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+            "url": "https://support.apple.com/zh-cn/148591"
+          },
+          {
+            "name": "照片格式",
+            "value": "HEIF、JPEG、DNG（Apple ProRAW）",
+            "confirmed": true,
+            "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+            "url": "https://support.apple.com/zh-cn/148591"
+          },
+          {
+            "name": "拍摄模式",
+            "value": "自动模式、专业模式（iOS 27 原生相机 Pro 级控制选项）",
+            "confirmed": true,
+            "source": "Apple · 在 iPhone 上使用高级相机工具",
+            "url": "https://support.apple.com/zh-cn/guide/iphone/ipht182e41vsz41/27/ios/27"
+          },
+          {
+            "name": "拍摄功能",
+            "value": "人像、夜间、微距和连拍；主摄及长焦支持传感器位移防抖",
+            "confirmed": true,
+            "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+            "url": "https://support.apple.com/zh-cn/148591"
+          },
+          {
+            "name": "视频",
+            "value": "主摄 4K 杜比视界最高 120 fps；4K 120 fps ProRes 需外置存储",
+            "confirmed": true,
+            "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+            "url": "https://support.apple.com/zh-cn/148591"
+          },
+          {
+            "name": "操作能力",
+            "value": "RAW、手动快门、手动光圈、白平衡、直方图",
+            "confirmed": true,
+            "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+            "url": "https://support.apple.com/zh-cn/148591"
+          },
+          {
+            "name": "高级拍摄条件",
+            "value": "在原生相机启用 Pro 级控制后可调整快门、白平衡，主摄支持手动调光圈",
+            "confirmed": true,
+            "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+            "url": "https://support.apple.com/zh-cn/148591"
+          }
+        ],
+        "compatible_ids": [],
+        "custom_name": ""
+      }
+    ],
+    "preferences": {
+      "response_mode": "学习模式"
+    },
+    "active_version": 0,
+    "versions": [
+      {
+        "parent": null,
+        "snapshot": {
+          "planning_input": {
+            "location_text": "香港中文大学（深圳）图书馆附近",
+            "target_date": "2026-11-28",
+            "radius_km": 10.0,
+            "device_type": "手机自动模式",
+            "device_model": "iPhone 18 Pro Max",
+            "device_capabilities": [
+              "RAW",
+              "手动快门",
+              "手动光圈",
+              "白平衡",
+              "直方图"
+            ],
+            "photography_level": "初阶",
+            "response_mode": "快捷模式",
+            "goal_text": "用手机拍出校园晚霞的层次。",
+            "reference_image_name": null,
+            "experience_mode": "新手模式",
+            "gear_plan": {
+              "carried": [
+                {
+                  "id": "73afaf21a1b64f7988c0483df66fa23c",
+                  "category": "拍摄设备",
+                  "kind": "手机",
+                  "model": "iPhone 18 Pro Max",
+                  "specs": [
+                    {
+                      "name": "可用镜头",
+                      "value": "4800 万像素超广角、主摄、4× 长焦",
+                      "confirmed": true,
+                      "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+                      "url": "https://support.apple.com/zh-cn/148591"
+                    },
+                    {
+                      "name": "焦段",
+                      "value": "等效 13、24、100 mm；48 mm 与 200 mm 由主摄及长焦裁切获得",
+                      "confirmed": true,
+                      "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+                      "url": "https://support.apple.com/zh-cn/148591"
+                    },
+                    {
+                      "name": "镜头光圈",
+                      "value": "超广角 f/2.2；主摄 f/1.48、f/1.8、f/2.8、f/4.0 四档可变光圈；长焦 f/2.8",
+                      "confirmed": true,
+                      "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+                      "url": "https://support.apple.com/zh-cn/148591"
+                    },
+                    {
+                      "name": "照片格式",
+                      "value": "HEIF、JPEG、DNG（Apple ProRAW）",
+                      "confirmed": true,
+                      "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+                      "url": "https://support.apple.com/zh-cn/148591"
+                    },
+                    {
+                      "name": "拍摄模式",
+                      "value": "自动模式、专业模式（iOS 27 原生相机 Pro 级控制选项）",
+                      "confirmed": true,
+                      "source": "Apple · 在 iPhone 上使用高级相机工具",
+                      "url": "https://support.apple.com/zh-cn/guide/iphone/ipht182e41vsz41/27/ios/27"
+                    },
+                    {
+                      "name": "拍摄功能",
+                      "value": "人像、夜间、微距和连拍；主摄及长焦支持传感器位移防抖",
+                      "confirmed": true,
+                      "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+                      "url": "https://support.apple.com/zh-cn/148591"
+                    },
+                    {
+                      "name": "视频",
+                      "value": "主摄 4K 杜比视界最高 120 fps；4K 120 fps ProRes 需外置存储",
+                      "confirmed": true,
+                      "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+                      "url": "https://support.apple.com/zh-cn/148591"
+                    },
+                    {
+                      "name": "操作能力",
+                      "value": "RAW、手动快门、手动光圈、白平衡、直方图",
+                      "confirmed": true,
+                      "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+                      "url": "https://support.apple.com/zh-cn/148591"
+                    },
+                    {
+                      "name": "高级拍摄条件",
+                      "value": "在原生相机启用 Pro 级控制后可调整快门、白平衡，主摄支持手动调光圈",
+                      "confirmed": true,
+                      "source": "Apple 中国 · iPhone 18 Pro Max 技术规格",
+                      "url": "https://support.apple.com/zh-cn/148591"
+                    }
+                  ],
+                  "compatible_ids": [],
+                  "custom_name": ""
+                }
+              ],
+              "requested_primary_id": "73afaf21a1b64f7988c0483df66fa23c",
+              "primary_id": "73afaf21a1b64f7988c0483df66fa23c",
+              "selected_ids": [
+                "73afaf21a1b64f7988c0483df66fa23c"
+              ],
+              "suggested_device": null,
+              "suggestions": [],
+              "reason": "优先选择容易操作的拍法，先把取景和站位确定好。",
+              "shooting_mode": "自动",
+              "experience_mode": "新手模式",
+              "generated_by": "规则"
+            },
+            "archived_replay": false,
+            "response_tone": "专业可靠",
+            "candidate_dates": []
+          },
+          "candidates": [
+            {
+              "candidate_id": "mock:cuhksz-library",
+              "provider_id": "cuhksz-library",
+              "name": "香港中文大学（深圳）· 图书馆附近",
+              "address": "深圳市龙岗区龙翔大道 2001 号",
+              "latitude": 22.69,
+              "longitude": 114.21,
+              "distance_km": null,
+              "category": "校园",
+              "source": "https://admissions.cuhk.edu.cn/node/909",
+              "pending_checks": []
+            }
+          ],
+          "context": {
+            "sunset_time": "2026-11-28T17:37:28.451802+08:00",
+            "recommended_start": "2026-11-28T17:25:00+08:00",
+            "recommended_end": "2026-11-28T17:55:00+08:00",
+            "sunset_azimuth_deg": 247.2,
+            "cloud_cover_total_pct": 33,
+            "cloud_cover_low_pct": null,
+            "cloud_cover_mid_pct": null,
+            "cloud_cover_high_pct": null,
+            "precipitation_probability_pct": 0,
+            "visibility_m": null,
+            "wind_speed_kmh": null,
+            "source": "NOAA GEFS · 2026-11-28 深圳拍摄时段归档预报",
+            "fetched_at": "2026-11-28T15:33:00+08:00",
+            "uncertainty_notes": [
+              "总云量取 17 时提前一天的集合均值。降水概率为 14:00–20:00 六小时累计降水达到 0.1 mm 的成员比例。地面实际落光时间取决于遮挡。"
+            ],
+            "weather_code": null
+          },
+          "plan": {
+            "goal_interpretation": "从图书馆附近出发，用手机拍校园和晚霞。",
+            "candidate_ids": [
+              "mock:cuhksz-library"
+            ],
+            "recommended_candidate_id": "mock:cuhksz-library",
+            "timing": "2026-11-28 17:25–17:55 拍摄，日落约 17:37。",
+            "operation_steps": [
+              "17:25 带上充好电的手机，从香港中文大学（深圳）图书馆附近出发。",
+              "17:25–17:30 留五分钟准备，从开放步道找一处能望向西南方的位置。",
+              "17:30–17:37 预计日落前还有一段暖光，适合拍校园建筑。",
+              "17:37–17:55 留给日落后的余霞。云层透光时留意颜色变化，这段结束就可以收工。"
+            ],
+            "device_settings": [
+              "用已登记手机的自动模式开始。"
+            ],
+            "fallback_plan": "如果西南方被树木遮住，沿步道换一个开口。云层很厚时，可以在同一个时段观察天色变化。",
+            "sources": [
+              "https://admissions.cuhk.edu.cn/node/909",
+              "HalfBlue 本地太阳位置估算",
+              "Open-Meteo Previous Runs · NOAA GEFS 0.25°",
+              "NOAA GEFS 2026-11-27 18 UTC · 31 成员"
+            ],
+            "uncertainty_notes": [
+              "地面实际落光时间取决于遮挡。"
+            ],
+            "generated_by": "课堂录制 · 合成计划",
+            "window_reason": ""
+          },
+          "schema": 1,
+          "plan_settings": [
+            "Mock 演示",
+            false
+          ]
+        }
+      }
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "message_id": "412a2d82f4165540990e993e927d06f2",
+        "created_at": "2026-11-28T15:30:00+08:00",
+        "text": "我最近想拿手机出去拍拍照，练练摄影。第一次该从哪儿开始？"
+      },
+      {
+        "role": "assistant",
+        "message_id": "edb87dfe10015d1b8cfdafc10c379aa8",
+        "created_at": "2026-11-28T15:30:45+08:00",
+        "text": "你好 👋 今天先用手机自动模式，挑一个主题练就好。\n\n- **南山深南大道**适合拍车流。这里车多，公交地铁都方便。新手可以从开放的人行天桥练起，天黑后试试把车灯拍成线。\n- **福田平安金融中心**适合登高拍建筑。它是深圳最高的楼，云际观光层是俯瞰深圳天际线的经典机位。挑一栋楼当主体，用远处的楼群拉开层次。\n- **香港中文大学（深圳）**适合拍校园晚霞。如果你就在学校附近，这个最省路程。今天傍晚有机会看到晚霞，可以把校园楼顶和晚霞拍进同一张。",
+        "kind": "answer",
+        "photos": [
+          {
+            "src": "images/shenzhen-traffic.jpg",
+            "caption": "南山车流 · 练习效果参考 · 摄影 Chenyu Jiang",
+            "alt": "深圳南山夜景，红白车灯沿弯道拉成长线。",
+            "thumbnail": "images/shenzhen-traffic-card.jpg"
+          },
+          {
+            "src": "images/campus-A001.jpg",
+            "caption": "登高拍城市建筑 · 构图参考 · 用户提供",
+            "alt": "从高处俯看亮灯的楼群，右侧道路延向远方，背后是深蓝色天空和山影。",
+            "thumbnail": "images/campus-A001-card.jpg"
+          },
+          {
+            "src": "images/A01.jpg",
+            "caption": "龙岗 · 香港中文大学（深圳）｜校园晚霞 · 用户提供的地点参考",
+            "alt": "香港中文大学（深圳）的校门和校园建筑上方是粉紫色晚霞。"
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "message_id": "b4ef2fdc639756e0a6dc2f13e9336536",
+        "created_at": "2026-11-28T15:31:15+08:00",
+        "text": "我今天傍晚就在香港中文大学（深圳）。想从图书馆附近出发，用手机拍一张有层次的晚霞。到了先做什么？"
+      },
+      {
+        "role": "assistant",
+        "message_id": "0762a72a97f35989ae7e82a0821b98f9",
+        "created_at": "2026-11-28T15:33:00+08:00",
+        "text": "17:25 出发，赶得上日落前后两段光。把日落后那一刻钟也留出来，晚霞有时在太阳落下去之后才显色。",
+        "kind": "plan",
+        "plan_title": "手机拍港中大（深圳）晚霞",
+        "version": 0
+      },
+      {
+        "role": "user",
+        "message_id": "80ec0b41eb955fb8b721f811116d31f2",
+        "created_at": "2026-11-28T17:49:00+08:00",
+        "text": "我在体育馆楼上拍了这两张。该留哪一个角度？",
+        "photos": [
+          {
+            "src": "images/A02.jpg",
+            "caption": "17:37 · 窄幅试拍",
+            "alt": "较紧的画面中，中央大楼的尖顶伸向浅蓝与淡橙色的天空。"
+          },
+          {
+            "src": "images/A03.jpg",
+            "caption": "17:48 · 宽幅试拍",
+            "alt": "宽幅天空里的粉色云带横跨校园天际线，前景运动场较暗。"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "message_id": "b86c9b00e573550ca00d85e9d142b7c8",
+        "created_at": "2026-11-28T17:49:50+08:00",
+        "text": "我会留第二张。第一张的尖顶更突出，第二张把整条粉色云带都收进来了，更适合今天拍晚霞的目标。留在体育馆楼上，用 **1× 主摄**就好。\n\n打开**网格和水平仪**，让尖顶落在中线上，把看台边缘放平。现在楼身有点暗，17:52–17:55 留意球场的灯。如果灯亮了、天边还有颜色，就点一下亮云旁的天空，轻轻下拉曝光，再拍一张。",
+        "kind": "answer"
+      },
+      {
+        "role": "user",
+        "message_id": "19177d310d1e5219b17a829b59fcf285",
+        "created_at": "2026-11-28T17:53:54+08:00",
+        "text": "我又拍了一张，这次呢？",
+        "photos": [
+          {
+            "src": "images/A04.jpg",
+            "caption": "17:53 · 复拍，球场已亮灯",
+            "alt": "校园楼顶上方有紫红色云带，画面右侧的云染上橙色，球场亮起灯。"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "message_id": "76bbb57fe06b52bbb2327211d1c93855",
+        "created_at": "2026-11-28T17:54:14+08:00",
+        "text": "这张可以留！右边的橙色一直延伸到尖顶上方的粉紫色，亮起来的球场也把前景撑住了。今天拍出晚霞层次的目标完成了。还能多留 15 分钟吗？这个机位正好能试试**蓝调**，让蓝天和暖灯留在同一张里。",
+        "kind": "answer"
+      },
+      {
+        "role": "user",
+        "message_id": "852d232741f55d428b70d2580eeda5c2",
+        "created_at": "2026-11-28T17:54:35+08:00",
+        "text": "可以，但我只有十分钟。来得及吗？"
+      },
+      {
+        "role": "assistant",
+        "message_id": "e22372fcd60b579b942f87ce9ba57d51",
+        "created_at": "2026-11-28T17:55:30+08:00",
+        "text": "来得及，18:04 左右就能收工。你的 iPhone 18 Pro Max 用 1× 主摄就好。先在相机控制里把白平衡固定在 **4000 K**，试着把冷蓝的天空和暖灯留在一起。固定色温后，重新构图时颜色也会更一致。\n\n天暗到出现月亮图标时，打开**夜景模式**，让手机靠稳直到倒计时结束。它会合成多帧，暗处的噪点能少一些。还有时间的话，把主摄光圈调到 ƒ/4.0，找一盏小灯试拍，看看灯点周围有没有星芒。",
+        "kind": "answer"
+      },
+      {
+        "role": "user",
+        "message_id": "5efb689cd2545ad7b9898c56c5d5f7c5",
+        "created_at": "2026-11-28T17:56:25+08:00",
+        "text": "拍好了，这张怎么样？",
+        "photos": [
+          {
+            "src": "images/A05.jpg",
+            "caption": "17:56 · 蓝调原色，自动白平衡；前述设置为脚本练习建议",
+            "alt": "球场照明亮起，尖顶上方是蓝色天空，地平线旁还有一道橙红色余霞。"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "message_id": "16799829bdd85276b24337bead24775b",
+        "created_at": "2026-11-28T17:57:07+08:00",
+        "text": "这张可以留，天边还有一道橙光，蓝色天空和球场的暖灯也都看得清。想试点不一样的风格，可以先留一份原图，再试试胶片效果。选个柔和的胶片风格，把颗粒从最低往上加一点。放大看天空，刚能看见细细的纹理就够了。",
+        "kind": "answer"
+      },
+      {
+        "role": "user",
+        "message_id": "eb9e1d67587858928abe9aa966636cfb",
+        "created_at": "2026-11-28T18:01:00+08:00",
+        "text": "我试了一版。第二张是以前拍的，那个亮点为什么会有几道光？",
+        "photos": [
+          {
+            "src": "images/A06.jpg",
+            "caption": "风格对照 · 同一构图的颗粒版本",
+            "alt": "蓝色天空和橙红余霞下是亮灯的球场，暗部可看到细颗粒。"
+          },
+          {
+            "src": "images/A07.jpg",
+            "caption": "旧作 · 11 月 10 日的星芒",
+            "alt": "太阳从两座深色建筑间露出，细小光线从亮点向外延伸。"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "message_id": "f88e3962989751b5bfb913e97ecfe90b",
+        "created_at": "2026-11-28T18:01:50+08:00",
+        "text": "第一张的天空有了细颗粒，云带和暖灯还很清楚，这个强度可以留。第二张的亮点向外伸出几道细光，看起来是星芒。太阳从狭窄的楼缝露出来，就像一个很亮的小光点。光经过镜头光圈边缘时会发生衍射，缩小光圈时这些光线往往更明显。\n\n今天你已经从选角度、等灯亮，拍到蓝调，还试了自己的风格。下次可以把手机靠稳，固定机位和白平衡，只换一档光圈，看看同一盏小灯有什么变化。",
+        "kind": "answer"
+      }
+    ]
+  },
+  {
+    "id": "c3ea1b8a252e5ea5982d7e7d62dd0f80",
+    "title": "陌上花公园｜第一次人像互勉",
+    "updated_at": "2026-11-30T01:01:00+00:00",
+    "synthetic_example": true,
+    "input": {
+      "location_text": "深圳大学",
+      "target_date": "2026-11-28",
+      "radius_km": 10,
+      "device_type": "微单／相机",
+      "device_model": "Nikon Z5II",
+      "device_capabilities": [
+        "RAW",
+        "曝光补偿",
+        "手动 ISO",
+        "手动快门"
+      ],
+      "photography_level": "初阶",
+      "response_mode": "学习模式",
+      "goal_text": "她想去陌上花公园拍一组这样的照片，我们第一次互勉，怎么安排？",
+      "reference_image_name": "已附参考图",
+      "experience_mode": "新手模式",
+      "gear_plan": null,
+      "archived_replay": false,
+      "response_tone": "专业可靠"
+    },
+    "settings": [
+      "Mock 演示",
+      false
+    ],
+    "guided": true,
+    "selection": [
+      {
+        "id": "recording-camera",
+        "category": "拍摄设备",
+        "kind": "相机",
+        "model": "Nikon Z5II",
+        "specs": [
+          {
+            "name": "卡口",
+            "value": "Nikon Z",
+            "confirmed": true,
+            "source": "Nikon · Nikon Z5II 官方规格",
+            "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+          },
+          {
+            "name": "传感器",
+            "value": "FX 全画幅背照式 CMOS，约 2450 万有效像素",
+            "confirmed": true,
+            "source": "Nikon · Nikon Z5II 官方规格",
+            "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+          },
+          {
+            "name": "拍摄模式",
+            "value": "自动、P、S、A、M",
+            "confirmed": true,
+            "source": "Nikon · Nikon Z5II 官方规格",
+            "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+          },
+          {
+            "name": "操作能力",
+            "value": "RAW、曝光补偿、手动 ISO、手动快门",
+            "confirmed": true,
+            "source": "Nikon · Nikon Z5II 官方规格",
+            "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+          },
+          {
+            "name": "照片 ISO",
+            "value": "标准 100–64000，可扩展至等效 50–204800；HLG 时最低为 400",
+            "confirmed": true,
+            "source": "Nikon · Nikon Z5II 官方规格",
+            "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+          },
+          {
+            "name": "照片快门",
+            "value": "机械和电子快门 1/8000–30 秒；电子前帘最快 1/2000 秒；M 档可延长至 900 秒，支持 B 门和 T 门",
+            "confirmed": true,
+            "source": "Nikon · Nikon Z5II 官方规格",
+            "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+          },
+          {
+            "name": "照片格式",
+            "value": "JPEG、NEF（RAW）",
+            "confirmed": true,
+            "source": "Nikon · Nikon Z5II 官方规格",
+            "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+          },
+          {
+            "name": "机身防抖",
+            "value": "机身传感器位移防抖，效果随镜头和设置变化",
+            "confirmed": true,
+            "source": "Nikon · Nikon Z5II 官方规格",
+            "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+          }
+        ],
+        "compatible_ids": [],
+        "custom_name": ""
+      },
+      {
+        "id": "recording-zoom",
+        "category": "镜头",
+        "kind": "可换镜头",
+        "model": "NIKKOR Z 24-120mm f/4 S",
+        "specs": [
+          {
+            "name": "卡口",
+            "value": "Nikon Z",
+            "confirmed": true,
+            "source": "Nikon 官方规格",
+            "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+          },
+          {
+            "name": "镜头画幅",
+            "value": "全画幅",
+            "confirmed": true,
+            "source": "Nikon 官方规格",
+            "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+          },
+          {
+            "name": "焦段",
+            "value": "24–120 mm",
+            "confirmed": true,
+            "source": "Nikon 官方规格",
+            "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+          },
+          {
+            "name": "最大光圈",
+            "value": "f/4",
+            "confirmed": true,
+            "source": "Nikon 官方规格",
+            "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+          },
+          {
+            "name": "滤镜口径",
+            "value": "77 mm",
+            "confirmed": true,
+            "source": "Nikon 官方规格",
+            "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+          },
+          {
+            "name": "最近对焦距离",
+            "value": "0.35 m",
+            "confirmed": true,
+            "source": "Nikon 官方规格",
+            "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+          }
+        ],
+        "compatible_ids": [
+          "recording-camera"
+        ],
+        "custom_name": ""
+      },
+      {
+        "id": "recording-light",
+        "category": "灯光",
+        "kind": "常亮灯",
+        "model": "便携补光灯",
+        "specs": [],
+        "compatible_ids": [],
+        "custom_name": ""
+      },
+      {
+        "id": "recording-filter",
+        "category": "滤镜",
+        "kind": "柔光镜",
+        "model": "柔光镜",
+        "specs": [],
+        "compatible_ids": [
+          "recording-zoom"
+        ],
+        "custom_name": ""
+      }
+    ],
+    "preferences": {
+      "response_mode": "学习模式"
+    },
+    "active_version": 0,
+    "versions": [
+      {
+        "parent": null,
+        "snapshot": {
+          "planning_input": {
+            "location_text": "深圳大学",
+            "target_date": "2026-11-28",
+            "radius_km": 10.0,
+            "device_type": "微单／相机",
+            "device_model": "Nikon Z5II",
+            "device_capabilities": [
+              "RAW",
+              "曝光补偿",
+              "手动 ISO",
+              "手动快门"
+            ],
+            "photography_level": "初阶",
+            "response_mode": "学习模式",
+            "goal_text": "在草坡拍一组环境人像，让她和整片草地同框。",
+            "reference_image_name": "已附参考图",
+            "experience_mode": "新手模式",
+            "gear_plan": {
+              "carried": [
+                {
+                  "id": "recording-camera",
+                  "category": "拍摄设备",
+                  "kind": "相机",
+                  "model": "Nikon Z5II",
+                  "specs": [
+                    {
+                      "name": "卡口",
+                      "value": "Nikon Z",
+                      "confirmed": true,
+                      "source": "Nikon · Nikon Z5II 官方规格",
+                      "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+                    },
+                    {
+                      "name": "传感器",
+                      "value": "FX 全画幅背照式 CMOS，约 2450 万有效像素",
+                      "confirmed": true,
+                      "source": "Nikon · Nikon Z5II 官方规格",
+                      "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+                    },
+                    {
+                      "name": "拍摄模式",
+                      "value": "自动、P、S、A、M",
+                      "confirmed": true,
+                      "source": "Nikon · Nikon Z5II 官方规格",
+                      "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+                    },
+                    {
+                      "name": "操作能力",
+                      "value": "RAW、曝光补偿、手动 ISO、手动快门",
+                      "confirmed": true,
+                      "source": "Nikon · Nikon Z5II 官方规格",
+                      "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+                    },
+                    {
+                      "name": "照片 ISO",
+                      "value": "标准 100–64000，可扩展至等效 50–204800；HLG 时最低为 400",
+                      "confirmed": true,
+                      "source": "Nikon · Nikon Z5II 官方规格",
+                      "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+                    },
+                    {
+                      "name": "照片快门",
+                      "value": "机械和电子快门 1/8000–30 秒；电子前帘最快 1/2000 秒；M 档可延长至 900 秒，支持 B 门和 T 门",
+                      "confirmed": true,
+                      "source": "Nikon · Nikon Z5II 官方规格",
+                      "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+                    },
+                    {
+                      "name": "照片格式",
+                      "value": "JPEG、NEF（RAW）",
+                      "confirmed": true,
+                      "source": "Nikon · Nikon Z5II 官方规格",
+                      "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+                    },
+                    {
+                      "name": "机身防抖",
+                      "value": "机身传感器位移防抖，效果随镜头和设置变化",
+                      "confirmed": true,
+                      "source": "Nikon · Nikon Z5II 官方规格",
+                      "url": "https://www.nikonusa.com/p/z5ii/2018/overview"
+                    }
+                  ],
+                  "compatible_ids": [],
+                  "custom_name": ""
+                },
+                {
+                  "id": "recording-zoom",
+                  "category": "镜头",
+                  "kind": "可换镜头",
+                  "model": "NIKKOR Z 24-120mm f/4 S",
+                  "specs": [
+                    {
+                      "name": "卡口",
+                      "value": "Nikon Z",
+                      "confirmed": true,
+                      "source": "Nikon 官方规格",
+                      "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+                    },
+                    {
+                      "name": "镜头画幅",
+                      "value": "全画幅",
+                      "confirmed": true,
+                      "source": "Nikon 官方规格",
+                      "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+                    },
+                    {
+                      "name": "焦段",
+                      "value": "24–120 mm",
+                      "confirmed": true,
+                      "source": "Nikon 官方规格",
+                      "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+                    },
+                    {
+                      "name": "最大光圈",
+                      "value": "f/4",
+                      "confirmed": true,
+                      "source": "Nikon 官方规格",
+                      "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+                    },
+                    {
+                      "name": "滤镜口径",
+                      "value": "77 mm",
+                      "confirmed": true,
+                      "source": "Nikon 官方规格",
+                      "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+                    },
+                    {
+                      "name": "最近对焦距离",
+                      "value": "0.35 m",
+                      "confirmed": true,
+                      "source": "Nikon 官方规格",
+                      "url": "https://www.nikonusa.com/p/nikkor-z-24-120mm-f4-s/20105/overview"
+                    }
+                  ],
+                  "compatible_ids": [
+                    "recording-camera"
+                  ],
+                  "custom_name": ""
+                },
+                {
+                  "id": "recording-light",
+                  "category": "灯光",
+                  "kind": "常亮灯",
+                  "model": "便携补光灯",
+                  "specs": [],
+                  "compatible_ids": [],
+                  "custom_name": ""
+                },
+                {
+                  "id": "recording-filter",
+                  "category": "滤镜",
+                  "kind": "柔光镜",
+                  "model": "柔光镜",
+                  "specs": [],
+                  "compatible_ids": [
+                    "recording-zoom"
+                  ],
+                  "custom_name": ""
+                }
+              ],
+              "requested_primary_id": "recording-camera",
+              "primary_id": "recording-camera",
+              "selected_ids": [
+                "recording-camera",
+                "recording-zoom"
+              ],
+              "suggested_device": null,
+              "suggestions": [],
+              "reason": "这次用 M 档练习手动曝光，到场后随光线变化调整。",
+              "shooting_mode": "M",
+              "experience_mode": "新手模式",
+              "generated_by": "课堂录制 · 合成计划"
+            },
+            "archived_replay": false,
+            "response_tone": "专业可靠",
+            "candidate_dates": []
+          },
+          "candidates": [
+            {
+              "candidate_id": "mock:moshanghua-park",
+              "provider_id": "moshanghua-park",
+              "name": "陌上花公园",
+              "address": "深圳市宝安区石岩街道洲石路",
+              "latitude": 22.7,
+              "longitude": 113.9,
+              "distance_km": null,
+              "category": "公园",
+              "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/qsyq/content/post_10841324.html",
+              "pending_checks": []
+            }
+          ],
+          "context": {
+            "sunset_time": "2026-11-28T17:38:41.758359+08:00",
+            "recommended_start": "2026-11-28T16:00:00+08:00",
+            "recommended_end": "2026-11-28T17:30:00+08:00",
+            "sunset_azimuth_deg": 247.2,
+            "cloud_cover_total_pct": 29,
+            "cloud_cover_low_pct": null,
+            "cloud_cover_mid_pct": null,
+            "cloud_cover_high_pct": null,
+            "precipitation_probability_pct": 0,
+            "visibility_m": null,
+            "wind_speed_kmh": null,
+            "source": "NOAA GEFS · 2026-11-28 深圳拍摄时段归档预报",
+            "fetched_at": "2026-11-28T14:06:24+08:00",
+            "uncertainty_notes": [
+              "总云量取 17 时提前一天的集合均值。降水概率为 14:00–20:00 六小时累计降水达到 0.1 mm 的成员比例。地面实际落光时间取决于遮挡。"
+            ],
+            "weather_code": null
+          },
+          "plan": {
+            "goal_interpretation": "在约好的一个半小时里，拍一组能看见她和公园环境的人像。",
+            "candidate_ids": [
+              "mock:moshanghua-park"
+            ],
+            "recommended_candidate_id": "mock:moshanghua-park",
+            "timing": "2026-11-28 16:00–17:30 拍摄，日落约 17:38。",
+            "operation_steps": [
+              "16:00 带上 Nikon Z5II 和 NIKKOR Z 24-120mm f/4 S 镜头，在陌上花公园入口会合。选好的补光灯和柔光镜一起带上备用。",
+              "16:00–16:25 到草坡准备，确认太阳的方向。",
+              "16:25–17:00 光线还比较充足，适合拍人和环境同框的大景。",
+              "17:00–17:25 是行程中太阳角度最低的一段，适合尝试侧逆光。天空够亮时，也可以拍剪影。",
+              "17:25–17:30 收好器材，按约定离开公园。"
+            ],
+            "device_settings": [
+              "相机使用 M 档，按每段实际光线调整曝光。"
+            ],
+            "fallback_plan": "若树梢提前遮住太阳，就把最后一段提前。碰上阴天，仍按 17:30 离开的约定结束。",
+            "sources": [
+              "https://cgj.sz.gov.cn/xsmh/gysz/twf/qsyq/content/post_10841324.html",
+              "HalfBlue 本地太阳位置估算",
+              "Open-Meteo Previous Runs · NOAA GEFS 0.25°",
+              "NOAA GEFS 2026-11-27 18 UTC · 31 成员"
+            ],
+            "uncertainty_notes": [
+              "地面实际落光时间取决于遮挡。"
+            ],
+            "generated_by": "课堂录制 · 合成计划",
+            "window_reason": ""
+          },
+          "schema": 1,
+          "plan_settings": [
+            "Mock 演示",
+            false
+          ]
+        }
+      }
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "message_id": "9f002a7f4007595e93db68a2cd992a88",
+        "created_at": "2026-11-28T14:00:00+08:00",
+        "text": "她想去陌上花公园拍一组这样的照片，我们第一次互勉，怎么安排？",
+        "photos": [
+          {
+            "src": "images/under-tree.svg",
+            "alt": "构图示意 · 树下远景，人物较小，留出大片草地",
+            "caption": "构图示意 · 树下远景，人物较小，留出大片草地"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "message_id": "a470fde3f7b55be8abdb6dbe480b940d",
+        "created_at": "2026-11-28T14:00:50+08:00",
+        "text": "你们更想拍哪种？是背景虚化、突出人物的**半身写真**，是多留一些环境、让画面更开阔的**电影感人像**，还是自然松弛、像随手记录的**韩系日常**？",
+        "kind": "answer",
+        "photos": [
+          {
+            "src": "images/portrait.svg",
+            "alt": "构图示意 · 半身写真，突出人物",
+            "caption": "构图示意 · 半身写真，突出人物"
+          },
+          {
+            "src": "images/landscape.svg",
+            "alt": "构图示意 · 电影感环境人像，人物落在草坡上方",
+            "caption": "构图示意 · 电影感环境人像，人物落在草坡上方"
+          },
+          {
+            "src": "images/candid.svg",
+            "alt": "构图示意 · 韩系日常，人物倚在栏杆旁",
+            "caption": "构图示意 · 韩系日常，人物倚在栏杆旁"
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "message_id": "ec79570d921453fba8ee8273c2654210",
+        "created_at": "2026-11-28T14:01:15+08:00",
+        "text": "选大景电影感。她喜欢树下的构图，人小一点、草地多一点。"
+      },
+      {
+        "role": "assistant",
+        "message_id": "8cae11af20285151b0a1c76e92b4fc85",
+        "created_at": "2026-11-28T14:01:45+08:00",
+        "text": "那先把环境留进来。你们**几点能到、最晚几点走**？她喜欢站着摆姿势，还是走一走、蹲下来更自在？",
+        "kind": "answer"
+      },
+      {
+        "role": "user",
+        "message_id": "f424c4f283a350c9b12fb9f85c53dde2",
+        "created_at": "2026-11-28T14:02:24+08:00",
+        "text": "16:00 到 17:30。她一摆姿势就紧张，边走边聊、蹲下看看草都行。"
+      },
+      {
+        "role": "assistant",
+        "message_id": "de896f06f765542295f454e6417fa80b",
+        "created_at": "2026-11-28T14:06:24+08:00",
+        "text": "16:00 在陌上花公园会合，17:30 离开。把最后半小时留给低角度的光，到了再看草坡哪一侧有阳光。",
+        "kind": "plan",
+        "plan_title": "陌上花公园草坡环境人像",
+        "version": 0
+      },
+      {
+        "role": "user",
+        "message_id": "caf0485080c6514b905d42f9ceb80a94",
+        "created_at": "2026-11-28T14:07:00+08:00",
+        "text": "这支镜头该用哪个焦段？柔光镜要一直装着吗？还有，侧逆光到底怎么站？能用图画一下太阳、她和我的位置吗？"
+      },
+      {
+        "role": "assistant",
+        "message_id": "9cf57bbba1c9563b96e5502160ed82df",
+        "created_at": "2026-11-28T14:08:10+08:00",
+        "text": "看标着**侧逆光**的那张。你从相机的位置看过去，太阳在她身后偏一侧。你慢慢绕着她走，直到一边肩膀和发丝亮起来。**面光**时，太阳在你这一侧。拍**剪影**时，你和太阳分站在她两边。\n\n**35 mm** 能把她和草坡一起拍进去，想拍表情再换到 **70 mm**。柔光镜先收着，看到发丝有亮边时再装上试一张，比较眼睛是否依然清楚。\n\nM 档下，她走动时可以从 **1/250 秒、f/4** 左右试起，再按脸上的亮度调 ISO。到了发张试拍给我，我们按当时的光来改。",
+        "kind": "answer",
+        "photos": [
+          {
+            "src": "images/park-light-map.svg",
+            "caption": "光位示意 · 看太阳、模特和相机的相对位置",
+            "alt": "俯视图并列标出面光、侧逆光与逆光三种情况下太阳、模特和相机的相对位置。",
+            "thumbnail": "images/park-light-map-preview.svg",
+            "preview_panels": [
+              "images/park-light-front-preview.svg",
+              "images/park-light-rim-preview.svg",
+              "images/park-light-silhouette-preview.svg"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "message_id": "14ce457868115a95ace32be9d78eff2f",
+        "created_at": "2026-11-28T16:10:00+08:00",
+        "text": "第一张拍好了，你会先改哪里？",
+        "photos": [
+          {
+            "src": "images/shadow.svg",
+            "alt": "构图示意 · 首次试拍，右下角有摄影者的影子",
+            "caption": "构图示意 · 首次试拍，右下角有摄影者的影子"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "message_id": "c5cba139ed8c519091388fed39d67b3c",
+        "created_at": "2026-11-28T16:11:05+08:00",
+        "text": "草穗把视线带到了她身上，构图很好。右下角有一道你举着相机的影子。面对她，**往右绕两三步**，直到影子移出画面，再请她稍微转向你，让光落在一侧脸颊。太阳刺眼就让她轻轻眯眼，像在晒太阳一样。\n\n换到侧光后，看亮的那边脸颊。M 档先保持刚才的光圈和快门；如果亮侧发白，ISO 降一档。已经是最低 ISO，就把快门加快一档。",
+        "kind": "answer"
+      },
+      {
+        "role": "user",
+        "message_id": "a58f2d652c2f51bb9cc4dd8bd8026bdf",
+        "created_at": "2026-11-28T16:27:00+08:00",
+        "text": "这样呢？",
+        "photos": [
+          {
+            "src": "images/shade.svg",
+            "alt": "构图示意 · 复拍，人物抬手遮阳，右下角没有影子",
+            "caption": "构图示意 · 复拍，人物抬手遮阳，右下角没有影子"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "message_id": "680284be58ac56e3b84443a7494f9104",
+        "created_at": "2026-11-28T16:27:55+08:00",
+        "text": "可以留！右下角清爽了，她抬手遮光的动作也很自然。光还从同一侧来，先沿用刚才的曝光。请她在草边空地蹲下，你也**放低机位**。手头有一小束花的话，可以递给她当道具。\n\n如果蹲下后脸落进阴影，先把 ISO 提高一档，让快门速度保得住，再看眼睛是否清楚。",
+        "kind": "answer"
+      },
+      {
+        "role": "user",
+        "message_id": "3eff26dbde8855a190889a4f7126fb95",
+        "created_at": "2026-11-28T16:54:00+08:00",
+        "text": "趁还有一点光，还能试试什么？",
+        "photos": [
+          {
+            "src": "images/flowers.svg",
+            "alt": "构图示意 · 低机位，人物在草边蹲下，手持白花",
+            "caption": "构图示意 · 低机位，人物在草边蹲下，手持白花"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "message_id": "7c26941a9ccb532589cae2c19940d837",
+        "created_at": "2026-11-28T16:55:00+08:00",
+        "text": "这张她蹲在草边拿着花，侧光照亮了脸。趁天边还有光，可以换个方向试**剪影**。让她侧身，你移到她背光的一侧，找一块干净的亮天空衬出鼻尖和下巴。\n\n这次**以天空为准**。关掉补光灯，M 档保持光圈，先把 ISO 调低；天边还发白就加快快门，直到晚霞的颜色回来。她的脸暗下去，轮廓反而更好认。",
+        "kind": "answer"
+      },
+      {
+        "role": "user",
+        "message_id": "9d1a18fa461c5739a1411b29ba9339a7",
+        "created_at": "2026-11-28T17:23:00+08:00",
+        "text": "这张可以收工了吗？",
+        "photos": [
+          {
+            "src": "images/rim.svg",
+            "alt": "构图示意 · 逆光侧脸，太阳靠近脸部轮廓",
+            "caption": "构图示意 · 逆光侧脸，太阳靠近脸部轮廓"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "message_id": "9824a4d603b351d1b18bde45d104f788",
+        "created_at": "2026-11-28T17:23:45+08:00",
+        "text": "可以收工啦 📸 鼻尖和下巴从亮天空里分了出来，衣袖上还留着纹理，暖光也落在她脸旁边。最后记得跟她说：“谢谢你，今天辛苦了！”",
+        "kind": "answer"
+      }
+    ]
+  }
+]
