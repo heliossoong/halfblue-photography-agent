@@ -6,9 +6,28 @@ HalfBlue helps photographers plan a shoot around the available light and gear, t
 
 ## Campus sunset
 
-| 17:37 · Tight trial | 17:48 · Wide trial | 17:53 · Retake |
-| --- | --- | --- |
-| [![Campus spire in a tight sunset frame](demo/native/data/recording_histories/images/A02.jpg)](demo/native/data/recording_histories/images/A02.jpg) | [![Wider view of the pink cloud band above the campus](demo/native/data/recording_histories/images/A03.jpg)](demo/native/data/recording_histories/images/A03.jpg) | [![Lit sports field beneath the late sunset](demo/native/data/recording_histories/images/A04.jpg)](demo/native/data/recording_histories/images/A04.jpg) |
+<table>
+  <thead>
+    <tr>
+      <th width="33%" align="center">17:37 · Tight trial</th>
+      <th width="33%" align="center">17:48 · Wide trial</th>
+      <th width="33%" align="center">17:53 · Retake</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="demo/native/data/recording_histories/images/A02.jpg"><img src="assets/campus/tight-trial.jpg" width="248" alt="Campus spire in a tight sunset frame"></a>
+      </td>
+      <td align="center">
+        <a href="demo/native/data/recording_histories/images/A03.jpg"><img src="assets/campus/wide-trial.jpg" width="248" alt="Wider view of the pink cloud band above the campus"></a>
+      </td>
+      <td align="center">
+        <a href="demo/native/data/recording_histories/images/A04.jpg"><img src="assets/campus/retake.jpg" width="248" alt="Lit sports field beneath the late sunset"></a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 The scripted review picks the wide trial to keep the pink cloud band in frame. It suggests lining up the stands with the camera grid and lowering exposure slightly to hold sky detail. In the later photograph the field lights are on and the sky has changed color. The photos document the outing, and the script illustrates what to try before the next frame.
 
